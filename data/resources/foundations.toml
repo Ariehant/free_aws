@@ -1,0 +1,244 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-cloud-practitioner-essentials"
+title = "AWS Cloud Practitioner Essentials"
+url = "https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7"
+kind = "course"
+level = "beginner"
+minutes = 780
+access = "free"
+services = ["Amazon EC2", "Amazon S3", "Amazon VPC", "AWS IAM"]
+skills = ["cloud-concepts", "aws-core-services", "aws-global-infrastructure", "shared-responsibility", "billing-basics", "migration-strategies"]
+outcomes = ["Explain cloud computing and the main AWS services in plain terms", "Describe how security, pricing and support are divided between AWS and customers"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7"
+method = "official-page"
+supports = "Title, duration, languages and sign-in requirement, read on the course page"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7"
+method = "search-index"
+supports = "Access: free. The Japanese edition is listed at 7 hours and older AWS posts say 6; the English page says 13"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025)"
+
+[[resource]]
+id = "aws-cloud-quest-cloud-practitioner"
+title = "AWS Cloud Quest: Cloud Practitioner"
+url = "https://skillbuilder.aws/learn/FU5WCYVGKY/aws-cloud-quest-cloud-practitioner/JF9TKU68GT"
+kind = "game"
+level = "beginner"
+minutes = 720
+access = "free"
+services = ["Amazon S3", "Amazon EC2", "Amazon VPC"]
+skills = ["aws-core-services", "static-hosting", "ec2-basics"]
+outcomes = ["Complete guided console tasks in a provided AWS environment"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/FU5WCYVGKY/aws-cloud-quest-cloud-practitioner/JF9TKU68GT"
+method = "search-index"
+supports = "Title, duration and free access. A Ramp-Up Guide links this page beside a paid Cloud Quest role, so the listing itself was used"
+
+[[resource]]
+id = "aws-command-line-interface-aws-cli-getting-started"
+title = "AWS Command Line Interface (AWS CLI) Getting Started"
+url = "https://skillbuilder.aws/learn/HNQT94X934/aws-command-line-interface-aws-cli-getting-started/QHT6C7ZHDA"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS CLI"]
+skills = ["aws-cli-sdk"]
+outcomes = ["Set up secure CLI access and run routine tasks from a terminal"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/HNQT94X934/aws-command-line-interface-aws-cli-getting-started/QHT6C7ZHDA"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "aws-foundations-getting-started-with-the-aws-cloud-essentials"
+title = "AWS Foundations: Getting Started with the AWS Cloud Essentials"
+url = "https://skillbuilder.aws/learn/GTVN1YVH4J/aws-foundations-getting-started-with-the-aws-cloud-essentials/JE4XVHC56M"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS Lambda"]
+skills = ["cloud-concepts", "shared-responsibility", "aws-core-services"]
+outcomes = ["Summarise what AWS offers and who is responsible for what"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/GTVN1YVH4J/aws-foundations-getting-started-with-the-aws-cloud-essentials/JE4XVHC56M"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "aws-technical-essentials"
+title = "AWS Technical Essentials"
+url = "https://skillbuilder.aws/learn/K8C2FNZM6X/aws-technical-essentials/N7Q3SXQCDY"
+kind = "course"
+level = "beginner"
+minutes = 240
+access = "free"
+services = ["Amazon EC2", "Amazon VPC", "Amazon S3", "Amazon RDS", "Amazon CloudWatch"]
+skills = ["aws-core-services", "iam-basics", "ec2-basics", "vpc-basics", "monitoring-basics", "s3-basics"]
+outcomes = ["Choose basic compute, storage, network and database services for a small application", "Set up monitoring for a simple workload"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/K8C2FNZM6X/aws-technical-essentials/N7Q3SXQCDY"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025)"
+
+[[resource]]
+id = "docs-aws-regions-and-availability-zones"
+title = "AWS Regions and Availability Zones"
+url = "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions-availability-zones.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["aws-global-infrastructure"]
+outcomes = ["Explain the difference between a Region and an Availability Zone", "Pick a Region for a workload and defend the choice"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions-availability-zones.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-choosing-an-aws-compute-service"
+title = "Choosing an AWS compute service"
+url = "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-compute-service.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon EC2", "AWS Lambda", "Amazon ECS"]
+skills = ["service-selection"]
+outcomes = ["Compare compute options against stated requirements"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-compute-service.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-the-aws-cli"
+title = "Getting started with the AWS CLI"
+url = "https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS CLI"]
+skills = ["aws-cli-sdk"]
+outcomes = ["Install and configure the AWS CLI"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-root-user-best-practices-for-your-aws-account"
+title = "Root user best practices for your AWS account"
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["AWS IAM"]
+skills = ["aws-account-safety"]
+outcomes = ["Protect the root user and stop using it for daily work"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-cloud-computing"
+title = "What is cloud computing?"
+url = "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/what-is-cloud-computing.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["cloud-concepts"]
+outcomes = ["Define cloud computing and its delivery models"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/what-is-cloud-computing.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "job-roles-in-the-cloud"
+title = "Job Roles in the Cloud"
+url = "https://skillbuilder.aws/learn/VTPP3S2SG8/job-roles-in-the-cloud/DEMT7MTJ7W"
+kind = "course"
+level = "beginner"
+minutes = 30
+access = "free"
+skills = ["cloud-concepts"]
+outcomes = ["Compare common cloud roles and the skills each one needs"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "practice-exam-clf-c02"
+title = "Official Practice Exam: AWS Certified Cloud Practitioner (CLF-C02)"
+url = "https://skillbuilder.aws/learn/JSJ5VBDBRG/official-practice-exam-aws-certified-cloud-practitioner-clfc02--english/FHCY1FNYXJ"
+kind = "assessment"
+level = "beginner"
+minutes = 90
+access = "subscription"
+skills = ["cloud-concepts", "aws-core-services", "shared-responsibility", "billing-basics"]
+outcomes = ["Sit a full-length timed practice exam"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/JSJ5VBDBRG/official-practice-exam-aws-certified-cloud-practitioner-clfc02--english/FHCY1FNYXJ"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "practice-set-clf-c02"
+title = "Official Practice Question Set: AWS Certified Cloud Practitioner (CLF-C02)"
+url = "https://skillbuilder.aws/learn/E4W52ZKK6P/official-practice-question-set-aws-certified-cloud-practitioner-clfc02--english/RJSZKD3MG3"
+kind = "assessment"
+level = "beginner"
+access = "free"
+skills = ["cloud-concepts", "aws-core-services", "shared-responsibility", "billing-basics"]
+outcomes = ["Check readiness for CLF-C02 with 20 AWS-written questions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/E4W52ZKK6P/official-practice-question-set-aws-certified-cloud-practitioner-clfc02--english/RJSZKD3MG3"
+method = "search-index"
+supports = "Title, question count and free access"

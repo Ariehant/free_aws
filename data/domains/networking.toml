@@ -1,0 +1,114 @@
+schema_version = 1
+
+[domain]
+id = "networking"
+name = "Networking and content delivery"
+order = 12
+group = "Build and run"
+summary = "Private networks, traffic routing, and getting content to people quickly."
+aws_categories = ["Networking & Content Delivery", "Networking and Content Delivery"]
+keywords = ["vpc", "route 53", "cloudfront", "direct connect", "transit gateway", "load balancing", "networking", "network"]
+
+[[skill]]
+id = "vpc-basics"
+name = "Private networks with Amazon VPC"
+area = "Networks"
+level = "beginner"
+summary = "Subnets, route tables, gateways and security groups."
+check = "draw a network with public and private subnets and trace a packet through it"
+requires = ["aws-global-infrastructure", "aws-core-services"]
+
+[[skill]]
+id = "load-balancing"
+name = "Load balancing"
+area = "Traffic"
+level = "intermediate"
+summary = "Spreading requests over healthy targets."
+check = "choose between application and network load balancers and read target health"
+requires = ["vpc-basics"]
+
+[[skill]]
+id = "dns-cdn"
+name = "DNS and content delivery"
+area = "Traffic"
+level = "intermediate"
+summary = "Route 53 for names and CloudFront for fast, cached delivery."
+check = "put a site behind CloudFront with a certificate and explain a cache miss"
+requires = ["vpc-basics"]
+recommends = ["s3-basics"]
+
+[[skill]]
+id = "vpc-design"
+name = "Connecting many networks"
+area = "Networks"
+level = "intermediate"
+summary = "Peering, Transit Gateway, endpoints and address planning."
+check = "plan non-overlapping addresses and connect three networks"
+requires = ["vpc-basics"]
+
+[[skill]]
+id = "hybrid-connectivity"
+name = "Hybrid connectivity"
+area = "Networks"
+level = "advanced"
+summary = "Linking offices and data centres to AWS with VPN and Direct Connect."
+check = "design a redundant link between an office and AWS"
+requires = ["vpc-design"]
+
+[[skill]]
+id = "network-troubleshooting"
+name = "Network troubleshooting"
+area = "Operations"
+level = "advanced"
+summary = "Finding why two things cannot talk, using flow logs and reachability analysis."
+check = "work from a symptom to the exact blocking rule"
+requires = ["vpc-design"]
+recommends = ["monitoring-basics"]
+
+[[project]]
+id = "subnet-planner"
+title = "Subnet calculator and network plan"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["vpc-basics"]
+brief = "Write a small tool that splits an address range into subnets, then use it to plan a two-zone network."
+criteria = [
+  "Tool rejects overlapping or invalid ranges",
+  "Plan separates public and private subnets",
+  "Diagram matches the tool output",
+]
+artifacts = ["Tested command-line tool", "Network diagram"]
+free_option = "Entirely local: only arithmetic and a diagram."
+
+[[project]]
+id = "global-site"
+title = "Fast, secure site delivery"
+level = "intermediate"
+hours = 8
+cost = "low-cost"
+skills = ["dns-cdn"]
+brief = "Serve a static site through a content delivery network with HTTPS and compare speed with and without caching."
+criteria = [
+  "The origin cannot be reached directly",
+  "Response times are measured from two places",
+  "Explains the cache policy chosen",
+]
+artifacts = ["Infrastructure definition", "Measurement notes"]
+free_option = "Use a local reverse proxy with caching and measure hits and misses."
+
+[[project]]
+id = "network-detective"
+title = "Break and diagnose a network"
+level = "advanced"
+hours = 10
+cost = "billable"
+skills = ["network-troubleshooting", "vpc-design"]
+brief = "Build two connected networks, introduce five faults, and write how each was found."
+criteria = [
+  "Each fault has a symptom, evidence and fix",
+  "At least one fault is found from flow logs",
+  "A script checks connectivity after repair",
+]
+artifacts = ["Fault diary", "Connectivity test script"]
+free_option = "Reproduce the faults with Linux network namespaces."

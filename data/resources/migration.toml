@@ -1,0 +1,119 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-database-migration-service-aws-dms-getting-started"
+title = "AWS Database Migration Service (AWS DMS) Getting Started"
+url = "https://skillbuilder.aws/learn/ND246G8Y3W/aws-database-migration-service-aws-dms-getting-started/QK5CCBP464"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS DMS", "Amazon RDS"]
+skills = ["server-db-migration"]
+outcomes = ["Plan and run a small database migration"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/ND246G8Y3W/aws-database-migration-service-aws-dms-getting-started/QK5CCBP464"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-about-the-migration-strategies"
+title = "About the migration strategies"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["migration-strategies"]
+outcomes = ["Choose a strategy for each application and say why"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-application-portfolio-assessment-guide-for-aws-cloud-migration"
+title = "Application portfolio assessment guide for AWS Cloud migration"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/application-portfolio-assessment-guide/introduction.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["migration-assessment"]
+outcomes = ["Collect the data a migration plan needs"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/application-portfolio-assessment-guide/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-aws-database-migration-service"
+title = "Getting started with AWS Database Migration Service"
+url = "https://docs.aws.amazon.com/dms/latest/userguide/CHAP_GettingStarted.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS DMS"]
+skills = ["server-db-migration"]
+outcomes = ["Migrate a sample database"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/dms/latest/userguide/CHAP_GettingStarted.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-transform-mgn"
+title = "What Is AWS Transform MGN?"
+url = "https://docs.aws.amazon.com/mgn/latest/ug/what-is-mgn.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Transform MGN"]
+skills = ["server-db-migration"]
+outcomes = ["Explain how servers are replicated, tested and cut over"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/mgn/latest/ug/what-is-mgn.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "getting-started-with-aws-transform"
+title = "Getting Started with AWS Transform"
+url = "https://skillbuilder.aws/learn/YFPGA3F2KW/getting-started-with-aws-transform/6WYTNTB1EA"
+kind = "course"
+level = "beginner"
+access = "unverified"
+services = ["AWS Transform"]
+skills = ["modernization", "migration-assessment"]
+outcomes = ["Describe what AWS Transform automates in a modernisation project"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/YFPGA3F2KW/getting-started-with-aws-transform/6WYTNTB1EA"
+method = "search-index"
+supports = "Title and link only"
+
+[[resource]]
+id = "phased-approach-to-modernizing-applications-process"
+title = "Phased approach to modernizing applications: process"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-phased-approach/process.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["modernization"]
+outcomes = ["Plan modernisation in stages rather than one rewrite"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-phased-approach/process.html"
+method = "search-index"
+supports = "Title, link and public access, from the indexed copy of the page"

@@ -1,0 +1,94 @@
+schema_version = 1
+
+[domain]
+id = "health-life-sciences"
+name = "Healthcare and life sciences"
+order = 61
+group = "Research and industry"
+summary = "Handling health data and scientific workflows responsibly."
+aws_categories = ["Healthcare", "Life Sciences", "Healthcare and Life Sciences"]
+keywords = ["healthcare", "health", "life sciences", "genomics", "healthlake", "healthomics", "hipaa", "medical", "clinical"]
+
+[[skill]]
+id = "health-compliance"
+name = "Health data responsibility"
+area = "Concepts"
+level = "beginner"
+summary = "Privacy duties, eligible services and what a cloud provider does not do for you."
+check = "list what you must do yourself before storing patient data"
+requires = ["shared-responsibility"]
+
+[[skill]]
+id = "health-data-standards"
+name = "Health data platforms"
+area = "Data"
+level = "intermediate"
+summary = "FHIR records and medical images on AWS."
+check = "store and query records in a standard format"
+requires = ["health-compliance", "analytics-concepts"]
+
+[[skill]]
+id = "genomics-workflows"
+name = "Genomics workflows"
+area = "Research"
+level = "intermediate"
+summary = "Running bioinformatics pipelines at scale."
+check = "run a sequence pipeline and trace each output to its input"
+requires = ["health-compliance", "s3-basics"]
+
+[[skill]]
+id = "health-analytics"
+name = "Health analytics"
+area = "Data"
+level = "advanced"
+summary = "Combining de-identified sources for research and operations."
+check = "build an analysis that protects privacy and state its limits"
+requires = ["health-data-standards", "data-lake", "data-protection"]
+
+[[project]]
+id = "privacy-checklist"
+title = "Privacy checklist for a clinic app"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["health-compliance"]
+brief = "Write the checklist a small clinic should finish before storing patient data."
+criteria = [
+  "Separates the duties of the provider and the clinic",
+  "Covers access, retention and breach response",
+  "Cites public guidance",
+]
+artifacts = ["Checklist", "Data-flow diagram"]
+free_option = "A paper exercise; never use real patient data."
+
+[[project]]
+id = "synthetic-records"
+title = "Query synthetic health records"
+level = "intermediate"
+hours = 12
+cost = "low-cost"
+skills = ["health-data-standards"]
+brief = "Generate synthetic patients, store them in a standard format and answer three questions."
+criteria = [
+  "Only synthetic data is used",
+  "Records validate against the standard",
+  "Queries are documented",
+]
+artifacts = ["Loading code", "Query results"]
+free_option = "Synthea and an open-source FHIR server run locally."
+
+[[project]]
+id = "cohort-study"
+title = "Privacy-aware cohort analysis"
+level = "advanced"
+hours = 20
+cost = "low-cost"
+skills = ["health-analytics"]
+brief = "Build a de-identified cohort and test whether anyone could be re-identified."
+criteria = [
+  "Small groups are suppressed",
+  "Re-identification risk is measured",
+  "Access is logged",
+]
+artifacts = ["Pipeline code", "Risk report"]
+free_option = "Use synthetic data with local tools."

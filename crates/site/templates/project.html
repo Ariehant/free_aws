@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block main %}
+<p class="crumbs"><a href="{{ p.base }}/projects/">Project library</a></p>
+<h1>{{ x.title }}</h1>
+<p class="meta"><span>{{ x.level.label() }}</span> <span>about {{ x.hours }} h</span> <span class="badge {{ x.cost.slug() }}">{{ x.cost.label() }}</span></p>
+<p class="lead">{{ x.brief }}</p>
+{% if x.cost.slug() != "local" %}<p class="notice">This uses your own AWS account. Set a budget alert before you start and delete everything when you finish. Free training does not make the cloud resources free.</p>{% endif %}
+<h2>Without an AWS bill</h2><p>{{ x.free_option }}</p>
+<h2>Skills you will use</h2>
+<ul>{% for (id, name) in skills %}<li><a href="{{ p.base }}/skills/{{ id }}/">{{ name }}</a></li>{% endfor %}</ul>
+<h2>It is finished when</h2>
+<ul class="criteria needs-js" data-criteria="{{ x.id }}">{% for c in x.criteria %}<li><label><input type="checkbox"> {{ c }}</label></li>{% endfor %}</ul>
+<ul class="no-js">{% for c in x.criteria %}<li>{{ c }}</li>{% endfor %}</ul>
+<h2>What to put in your portfolio</h2>
+<ul>{% for a in x.artifacts %}<li>{{ a }}</li>{% endfor %}</ul>
+<p>Remove account numbers, keys and personal data before you publish anything.</p>
+<p class="controls needs-js"><label class="tick"><input type="checkbox" data-step="{{ json }}"> I have finished this project</label></p>
+{% endblock %}

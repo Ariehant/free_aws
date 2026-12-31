@@ -1,0 +1,185 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-q-business-getting-started"
+title = "Amazon Q Business Getting Started"
+url = "https://skillbuilder.aws/learn/XDC51QHE4W/amazon-q-business-getting-started/GTNUVSWBJ2"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "subscription"
+services = ["Amazon Q Business"]
+skills = ["ai-for-leaders"]
+outcomes = ["Describe an AI assistant over company data"]
+verified_on = "2026-12-31"
+status = "deprecated"
+status_note = "AWS listed Amazon Q Business as in maintenance on 30 June 2026. New customers cannot start using it."
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Marked as paid there"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/general/latest/gr/maintenance_services.html"
+method = "official-page"
+supports = "Service status"
+
+[[resource]]
+id = "aws-cloud-essentials-for-business-leaders"
+title = "AWS Cloud Essentials for Business Leaders"
+url = "https://skillbuilder.aws/learn/MCTSEY4ESQ/aws-cloud-essentials-for-business-leaders/D1YUHKGWEU"
+kind = "course"
+level = "beginner"
+minutes = 120
+access = "free"
+skills = ["cloud-business-value"]
+outcomes = ["Explain cloud value and risk to a leadership team"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "building-a-generative-ai-ready-organization"
+title = "Building a Generative AI-Ready Organization"
+url = "https://skillbuilder.aws/learn/8TQMK4EEBS/building-a-generative-aiready-organization/BYXUKTZR8P"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+skills = ["ai-for-leaders", "cloud-transformation"]
+outcomes = ["Plan the people and process changes AI needs"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "cloud-for-ceos"
+title = "Cloud for CEOs"
+url = "https://skillbuilder.aws/learn/ZDXWBVNRQ3/cloud-for-ceos/UWT8YDDNRT"
+kind = "course"
+level = "beginner"
+minutes = 12
+access = "free"
+skills = ["cloud-business-value"]
+outcomes = ["Discuss what cloud changes for a company"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "docs-an-overview-of-the-aws-cloud-adoption-framework"
+title = "An Overview of the AWS Cloud Adoption Framework"
+url = "https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/welcome.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["cloud-adoption", "cloud-transformation"]
+outcomes = ["Find capability gaps and turn them into a plan"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/welcome.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-six-advantages-of-cloud-computing"
+title = "Six advantages of cloud computing"
+url = "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["cloud-business-value", "cloud-concepts"]
+outcomes = ["Name the economic and operational advantages AWS claims for cloud"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "generative-ai-for-executives"
+title = "Generative AI for Executives"
+url = "https://skillbuilder.aws/learn/9EBNY921AD/generative-ai-for-executives/YF6GW2BT1E"
+kind = "course"
+level = "beginner"
+minutes = 48
+access = "free"
+skills = ["ai-for-leaders"]
+outcomes = ["Ask useful questions about an AI proposal"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "introduction-to-the-aws-cloud-adoption-framework-caf"
+title = "Introduction to the AWS Cloud Adoption Framework (CAF)"
+url = "https://skillbuilder.aws/learn/QBZU3QPADC/introduction-to-the-aws-cloud-adoption-framework-caf/7GFPVKU3F8"
+kind = "course"
+level = "beginner"
+minutes = 45
+access = "free"
+skills = ["cloud-adoption"]
+outcomes = ["Describe the framework's phases and perspectives"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/QBZU3QPADC/introduction-to-the-aws-cloud-adoption-framework-caf/7GFPVKU3F8"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "planning-a-generative-ai-project"
+title = "Planning a Generative AI Project"
+url = "https://skillbuilder.aws/learn/HU1FQRGDDZ/planning-a-generative-ai-project/SYR3SCPSHC"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+skills = ["ai-for-leaders"]
+outcomes = ["Scope a project and weigh its risks"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"

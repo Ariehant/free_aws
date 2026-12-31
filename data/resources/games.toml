@@ -1,0 +1,34 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-games-industry-lens"
+title = "Games Industry Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/games-industry-lens/games-industry-lens.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["game-cloud-concepts", "game-backend", "live-game-operations"]
+outcomes = ["Describe the parts of an online game and how they fail"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/games-industry-lens/games-industry-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-gamelift-servers"
+title = "What is Amazon GameLift Servers?"
+url = "https://docs.aws.amazon.com/gameliftservers/latest/developerguide/gamelift-intro.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon GameLift Servers"]
+skills = ["game-servers"]
+outcomes = ["Explain fleets, sessions and scaling for game servers"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/gameliftservers/latest/developerguide/gamelift-intro.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"

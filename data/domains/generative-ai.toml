@@ -1,0 +1,126 @@
+schema_version = 1
+
+[domain]
+id = "generative-ai"
+name = "Generative AI"
+order = 32
+group = "Data and AI"
+summary = "Building useful, safe applications on foundation models."
+aws_categories = ["Generative AI"]
+keywords = ["generative ai", "bedrock", "foundation model", "foundation models", "prompt", "amazon q", "llm", "agentic", "agents", "rag", "nova", "agentcore", "kiro"]
+notice = "Amazon Bedrock Agents Classic, Amazon Kendra and Amazon Q Business stopped taking new customers in 2026. Paths here use Bedrock AgentCore and Knowledge Bases."
+
+[[skill]]
+id = "genai-concepts"
+name = "Generative AI concepts"
+area = "Concepts"
+level = "beginner"
+summary = "What foundation models do, where they fail and what they cost."
+check = "explain tokens, context and hallucination with examples"
+requires = ["cloud-concepts"]
+recommends = ["ml-concepts"]
+
+[[skill]]
+id = "prompt-engineering"
+name = "Prompt engineering"
+area = "Practice"
+level = "beginner"
+summary = "Writing and testing instructions for a model."
+check = "improve a prompt and show the improvement on test cases"
+requires = ["genai-concepts"]
+
+[[skill]]
+id = "ai-assisted-development"
+name = "AI-assisted development"
+area = "Practice"
+level = "beginner"
+summary = "Using coding assistants while staying responsible for the result."
+check = "use an assistant to write tested code and spot a wrong suggestion"
+requires = ["genai-concepts"]
+
+[[skill]]
+id = "bedrock-basics"
+name = "Amazon Bedrock"
+area = "Platform"
+level = "intermediate"
+summary = "Calling and comparing foundation models through one service."
+check = "call two models from code and compare quality, speed and cost"
+requires = ["genai-concepts", "iam-basics"]
+recommends = ["aws-cli-sdk"]
+
+[[skill]]
+id = "rag"
+name = "Retrieval-augmented generation"
+area = "Applications"
+level = "intermediate"
+summary = "Grounding answers in your own documents."
+check = "build a question-answering tool that cites its sources"
+requires = ["bedrock-basics", "prompt-engineering"]
+recommends = ["s3-basics"]
+
+[[skill]]
+id = "genai-agents"
+name = "AI agents"
+area = "Applications"
+level = "advanced"
+summary = "Models that plan and call tools, within limits."
+check = "build an agent with safe tools and a clear stopping rule"
+requires = ["rag", "lambda-basics"]
+
+[[skill]]
+id = "genai-evaluation"
+name = "Evaluating and securing generative AI"
+area = "Production"
+level = "advanced"
+summary = "Measuring quality, blocking abuse and controlling cost."
+check = "run an evaluation set in a pipeline and block a prompt injection"
+requires = ["rag"]
+recommends = ["responsible-ai"]
+
+[[project]]
+id = "prompt-testbench"
+title = "Prompt test bench"
+level = "beginner"
+hours = 5
+cost = "local"
+skills = ["prompt-engineering"]
+brief = "Write twenty test cases for one task and measure how three prompts perform."
+criteria = [
+  "Cases are fixed before prompts are tuned",
+  "Results are scored by a written rule",
+  "Includes cases where the right answer is to refuse",
+]
+artifacts = ["Test set", "Results table"]
+free_option = "Use an open-weight model on your computer."
+
+[[project]]
+id = "cited-answers"
+title = "Answers with citations"
+level = "intermediate"
+hours = 14
+cost = "billable"
+skills = ["rag"]
+brief = "Build a question-answering tool over public documents that shows where each answer came from."
+criteria = [
+  "Every answer links to a source passage",
+  "It says so when the documents have no answer",
+  "Cost per question is reported",
+]
+artifacts = ["Application code", "Evaluation report"]
+free_option = "Use an open-weight model and a local vector index."
+
+[[project]]
+id = "bounded-agent"
+title = "Agent with limits"
+level = "advanced"
+hours = 24
+cost = "billable"
+skills = ["genai-agents", "genai-evaluation"]
+brief = "Build an agent that completes a real multi-step task using tools it cannot misuse."
+criteria = [
+  "Irreversible actions need approval",
+  "An injected instruction is ignored in tests",
+  "Steps and spend have hard limits",
+]
+artifacts = ["Agent code", "Safety test suite", "Trace of a full run"]
+free_option = "Run the agent on a local model with mock tools."

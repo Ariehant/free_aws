@@ -1,0 +1,227 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-kinesis-data-streams-getting-started"
+title = "Amazon Kinesis Data Streams: Getting Started"
+url = "https://skillbuilder.aws/learn/KHG5GEQU5X/amazon-kinesis-data-streams--getting-started/DQDTPWKNDC"
+kind = "course"
+level = "beginner"
+minutes = 50
+access = "free"
+services = ["Amazon Kinesis Data Streams"]
+skills = ["streaming-data"]
+outcomes = ["Create a stream and send records to it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/KHG5GEQU5X/amazon-kinesis-data-streams--getting-started/DQDTPWKNDC"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "amazon-quick-foundations-to-proficiency"
+title = "Amazon Quick: Foundations to Proficiency"
+url = "https://skillbuilder.aws/learning-plan/5RQKMXR9YD/amazon-quick--foundations-to-proficiency/VJ9CA9GMZN"
+kind = "learning-plan"
+level = "intermediate"
+minutes = 510
+access = "free"
+services = ["Amazon Quick Suite"]
+skills = ["data-visualization"]
+outcomes = ["Build, share and maintain dashboards"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Ramp Up Guide Amazon Quick Ramp-Up Guide (October 2026). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "amazon-redshift-getting-started"
+title = "Amazon Redshift Getting Started"
+url = "https://skillbuilder.aws/learn/U6RG471X6Z/amazon-redshift-getting-started/DXQWFPZ1TU"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Redshift"]
+skills = ["redshift"]
+outcomes = ["Load data into a warehouse and query it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/U6RG471X6Z/amazon-redshift-getting-started/DXQWFPZ1TU"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025)"
+
+[[resource]]
+id = "aws-data-streaming-demonstrated"
+title = "AWS Data Streaming Demonstrated"
+url = "https://skillbuilder.aws/learn/D5KCRHGVJ3/aws-data-streaming-demonstrated/8J9N6ZT5R4"
+kind = "assessment"
+level = "intermediate"
+minutes = 140
+access = "free"
+services = ["Amazon Kinesis Data Streams", "Amazon MSK"]
+skills = ["streaming-data"]
+outcomes = ["Prove streaming skills in a timed lab"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/D5KCRHGVJ3/aws-data-streaming-demonstrated/8J9N6ZT5R4"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "aws-glue-getting-started"
+title = "AWS Glue Getting Started"
+url = "https://skillbuilder.aws/learn/FJ1W4H4Y4J/aws-glue-getting-started/XTFXU583XT"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS Glue"]
+skills = ["data-lake"]
+outcomes = ["Catalogue and prepare data without managing servers"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/FJ1W4H4Y4J/aws-glue-getting-started/XTFXU583XT"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-data-analytics-lens"
+title = "Data Analytics Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/analytics-lens/analytics-lens.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["analytics-concepts", "data-platform"]
+outcomes = ["Describe the stages from raw data to a decision"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/analytics-lens/analytics-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-amazon-athena"
+title = "Get started with Amazon Athena"
+url = "https://docs.aws.amazon.com/athena/latest/ug/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Athena"]
+skills = ["athena-sql"]
+outcomes = ["Define a table over files in S3 and query it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/athena/latest/ug/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-amazon-redshift-serverless-data-warehouses"
+title = "Get started with Amazon Redshift Serverless data warehouses"
+url = "https://docs.aws.amazon.com/redshift/latest/gsg/new-user-serverless.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Redshift"]
+skills = ["redshift"]
+outcomes = ["Create a serverless warehouse and load sample data"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/redshift/latest/gsg/new-user-serverless.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-kinesis-data-streams"
+title = "What is Amazon Kinesis Data Streams?"
+url = "https://docs.aws.amazon.com/streams/latest/dev/introduction.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Kinesis Data Streams"]
+skills = ["streaming-data"]
+outcomes = ["Explain shards, producers and consumers"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/streams/latest/dev/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-sagemaker-unified-studio"
+title = "What is Amazon SageMaker Unified Studio?"
+url = "https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/what-is-sagemaker-unified-studio.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon SageMaker Unified Studio"]
+skills = ["data-platform"]
+outcomes = ["See how data discovery, governance and analysis fit together"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/what-is-sagemaker-unified-studio.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-lake-formation"
+title = "What is AWS Lake Formation?"
+url = "https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Lake Formation"]
+skills = ["data-lake", "data-platform"]
+outcomes = ["Explain central permissions for shared data"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "getting-started-with-administering-amazon-quick-suite"
+title = "Getting Started with Administering Amazon Quick Suite"
+url = "https://skillbuilder.aws/learn/J49G1UGU2N/getting-started-with-administering-amazon-quick-suite/XQA1NABHER"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Quick Suite"]
+skills = ["data-visualization"]
+outcomes = ["Set up users, data access and dashboards"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Ramp Up Guide Amazon Quick Ramp-Up Guide (October 2026). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"

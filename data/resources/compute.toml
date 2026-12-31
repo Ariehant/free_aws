@@ -1,0 +1,142 @@
+schema_version = 1
+
+[[resource]]
+id = "build-with-amazon-ec2"
+title = "Build with Amazon EC2"
+url = "https://skillbuilder.aws/learn/DMG1BSGQNN/build-with-amazon-ec2/B7FZRSJADX"
+kind = "course"
+level = "intermediate"
+minutes = 150
+access = "free"
+services = ["Amazon EC2"]
+skills = ["ec2-basics", "ec2-cost-performance"]
+outcomes = ["Configure, launch and securely reach an instance", "Choose settings for resilience and cost"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/DMG1BSGQNN/build-with-amazon-ec2/B7FZRSJADX"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-amazon-ec2-billing-and-purchasing-options"
+title = "Amazon EC2 billing and purchasing options"
+url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-purchasing-options.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon EC2"]
+skills = ["ec2-cost-performance", "cost-optimization"]
+outcomes = ["Compare On-Demand, Spot and commitment pricing"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-purchasing-options.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-amazon-ec2-instance-types"
+title = "Amazon EC2 instance types"
+url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-types.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon EC2"]
+skills = ["ec2-cost-performance"]
+outcomes = ["Read instance families and pick one for a workload"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-types.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-amazon-ec2"
+title = "Get started with Amazon EC2"
+url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+own_account = true
+services = ["Amazon EC2"]
+skills = ["ec2-basics"]
+outcomes = ["Launch and connect to an instance, then clean it up"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-amazon-ec2-auto-scaling"
+title = "Get started with Amazon EC2 Auto Scaling"
+url = "https://docs.aws.amazon.com/autoscaling/ec2/userguide/get-started-with-ec2-auto-scaling.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon EC2 Auto Scaling"]
+skills = ["ec2-auto-scaling"]
+outcomes = ["Create a group that replaces failed servers"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/autoscaling/ec2/userguide/get-started-with-ec2-auto-scaling.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-image-builder"
+title = "What is Image Builder? (EC2 Image Builder)"
+url = "https://docs.aws.amazon.com/imagebuilder/latest/userguide/what-is-image-builder.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["EC2 Image Builder"]
+skills = ["ec2-fleet-operations"]
+outcomes = ["Explain how to build, test and roll out patched images"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/imagebuilder/latest/userguide/what-is-image-builder.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-amazon-ec2"
+title = "Introduction to Amazon EC2"
+url = "https://skillbuilder.aws/learn/9VNGAHHAUU/introduction-to-amazon-ec2/AJZEJRN2BQ"
+kind = "lab"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon EC2"]
+skills = ["ec2-basics"]
+outcomes = ["Launch, resize, monitor and terminate a virtual server in a provided environment"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/9VNGAHHAUU/introduction-to-amazon-ec2/AJZEJRN2BQ"
+method = "search-index"
+supports = "Title, duration and free access. The listing was last updated in June 2024"
+
+[[resource]]
+id = "introduction-to-aws-auto-scaling"
+title = "Introduction to AWS Auto Scaling"
+url = "https://skillbuilder.aws/learn/U1SN4M74JS/introduction-to-aws-auto-scaling/KWG86X9CDR"
+kind = "course"
+level = "beginner"
+minutes = 17
+access = "free"
+services = ["AWS Auto Scaling"]
+skills = ["ec2-auto-scaling"]
+outcomes = ["Describe how scaling policies follow demand"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/U1SN4M74JS/introduction-to-aws-auto-scaling/KWG86X9CDR"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"

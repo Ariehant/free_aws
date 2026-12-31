@@ -1,0 +1,143 @@
+schema_version = 1
+
+[[resource]]
+id = "amplify-gen-2-quickstart"
+title = "Amplify Gen 2 quickstart"
+url = "https://docs.amplify.aws/javascript/start/quickstart/"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Amplify"]
+skills = ["amplify-fullstack"]
+outcomes = ["Create a typed back end with data and sign-in"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.amplify.aws/javascript/start/quickstart/"
+method = "search-index"
+supports = "Title, link and public access, from the indexed copy of the page"
+
+[[resource]]
+id = "aws-identity-and-access-management-cognito-getting-started"
+title = "AWS Identity and Access Management: Cognito Getting Started"
+url = "https://skillbuilder.aws/learn/49UPDB8UTA/aws-identity-and-access-management--cognito-getting-started/D1BRS1F1Z9"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Cognito"]
+skills = ["user-auth"]
+outcomes = ["Add sign-in to an application"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/49UPDB8UTA/aws-identity-and-access-management--cognito-getting-started/D1BRS1F1Z9"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-create-a-new-application-in-the-amazon-cognito-console"
+title = "Create a new application in the Amazon Cognito console"
+url = "https://docs.aws.amazon.com/cognito/latest/developerguide/getting-started-user-pools-application.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Cognito"]
+skills = ["user-auth"]
+outcomes = ["Create a user pool and sign a user in"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/cognito/latest/developerguide/getting-started-user-pools-application.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-tutorial-configuring-a-static-website-on-amazon-s3"
+title = "Tutorial: Configuring a static website on Amazon S3"
+url = "https://docs.aws.amazon.com/AmazonS3/latest/userguide/HostingWebsiteOnS3Setup.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+own_account = true
+services = ["Amazon S3"]
+skills = ["static-hosting"]
+outcomes = ["Publish a small website and take it down again"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonS3/latest/userguide/HostingWebsiteOnS3Setup.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-tutorial-deploy-a-website-with-aws-amplify"
+title = "Tutorial: Deploy a website with AWS Amplify"
+url = "https://docs.aws.amazon.com/amplify/latest/userguide/getting-started.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+own_account = true
+services = ["AWS Amplify"]
+skills = ["static-hosting"]
+outcomes = ["Deploy a site from a repository"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/amplify/latest/userguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-appsync"
+title = "What is AWS AppSync?"
+url = "https://docs.aws.amazon.com/appsync/latest/devguide/what-is-appsync.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS AppSync"]
+skills = ["realtime-apis"]
+outcomes = ["Decide when GraphQL or subscriptions fit"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/appsync/latest/devguide/what-is-appsync.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-appsync-events"
+title = "What is AWS AppSync Events?"
+url = "https://docs.aws.amazon.com/appsync/latest/eventapi/event-api-welcome.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS AppSync"]
+skills = ["realtime-apis"]
+outcomes = ["Publish messages to many connected clients"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/appsync/latest/eventapi/event-api-welcome.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "set-up-amplify-data"
+title = "Set up Amplify Data"
+url = "https://docs.amplify.aws/javascript/build-a-backend/data/set-up-data/"
+kind = "documentation"
+level = "advanced"
+access = "free"
+own_account = true
+services = ["AWS Amplify", "AWS AppSync"]
+skills = ["realtime-apis", "amplify-fullstack"]
+outcomes = ["Define a model and subscribe to changes"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.amplify.aws/javascript/build-a-backend/data/set-up-data/"
+method = "search-index"
+supports = "Title, link and public access, from the indexed copy of the page"

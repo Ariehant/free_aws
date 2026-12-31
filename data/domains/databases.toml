@@ -1,0 +1,112 @@
+schema_version = 1
+
+[domain]
+id = "databases"
+name = "Databases"
+order = 13
+group = "Build and run"
+summary = "Choosing, running and modelling data stores."
+aws_categories = ["Databases", "Database"]
+keywords = ["rds", "aurora", "dynamodb", "elasticache", "neptune", "documentdb", "database", "databases", "memorydb", "keyspaces"]
+
+[[skill]]
+id = "database-choice"
+name = "Choosing a database"
+area = "Concepts"
+level = "beginner"
+summary = "Relational, key-value, document, graph and cache: what each is good at."
+check = "pick a database type from how an application reads and writes"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "relational-rds"
+name = "Relational databases with Amazon RDS"
+area = "Relational"
+level = "intermediate"
+summary = "Running managed MySQL, PostgreSQL and others with backups and failover."
+check = "create a private database, connect an application and restore a snapshot"
+requires = ["database-choice", "vpc-basics"]
+
+[[skill]]
+id = "dynamodb-basics"
+name = "Key-value data with DynamoDB"
+area = "NoSQL"
+level = "intermediate"
+summary = "Tables, keys, indexes and capacity."
+check = "design a key that serves a query without scanning the table"
+requires = ["database-choice"]
+
+[[skill]]
+id = "purpose-built-databases"
+name = "Purpose-built databases"
+area = "NoSQL"
+level = "intermediate"
+summary = "Caches, graph, document and time-series stores."
+check = "say when a cache or graph database beats a relational one"
+requires = ["database-choice"]
+
+[[skill]]
+id = "aurora-operations"
+name = "Operating Amazon Aurora"
+area = "Relational"
+level = "advanced"
+summary = "Replicas, performance analysis, serverless capacity and global databases."
+check = "diagnose a slow query and choose between scaling up and adding replicas"
+requires = ["relational-rds"]
+
+[[skill]]
+id = "dynamodb-modeling"
+name = "Advanced DynamoDB modelling"
+area = "NoSQL"
+level = "advanced"
+summary = "Single-table design, transactions, streams and hot keys."
+check = "model five access patterns in one table and prove each one works"
+requires = ["dynamodb-basics"]
+
+[[project]]
+id = "database-chooser"
+title = "Database comparison notebook"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["database-choice"]
+brief = "Store the same small data set in a relational and a key-value database and compare how each answers three questions."
+criteria = [
+  "Three questions answered in both databases",
+  "States which was easier and why",
+  "Runs from a clean checkout with one command",
+]
+artifacts = ["Repository with sample data", "Comparison table"]
+free_option = "PostgreSQL and DynamoDB Local both run on your computer."
+
+[[project]]
+id = "library-api-data"
+title = "Data layer for a lending library"
+level = "intermediate"
+hours = 10
+cost = "low-cost"
+skills = ["relational-rds", "dynamodb-basics"]
+brief = "Build the data layer for lending books, with a relational store for records and a key-value store for sessions."
+criteria = [
+  "No query scans a whole table",
+  "A restore from backup is demonstrated",
+  "The database has no public address",
+]
+artifacts = ["Schema and access patterns", "Tested data-access code"]
+free_option = "PostgreSQL in a container plus DynamoDB Local."
+
+[[project]]
+id = "single-table-store"
+title = "Single-table design under load"
+level = "advanced"
+hours = 14
+cost = "low-cost"
+skills = ["dynamodb-modeling"]
+brief = "Model an order system in one DynamoDB table and test it under concurrent writes."
+criteria = [
+  "Every access pattern maps to one query",
+  "Concurrent orders never oversell stock",
+  "Load test shows no hot partition",
+]
+artifacts = ["Access-pattern document", "Load-test results"]
+free_option = "DynamoDB Local supports the same queries and transactions."

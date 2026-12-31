@@ -1,0 +1,159 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-cloudformation-getting-started"
+title = "AWS CloudFormation Getting Started"
+url = "https://skillbuilder.aws/learn/RH22P2RXU4/aws-cloudformation-getting-started/KEK5BT6HSE"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS CloudFormation"]
+skills = ["infrastructure-as-code"]
+outcomes = ["Create and update resources from a template"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/RH22P2RXU4/aws-cloudformation-getting-started/KEK5BT6HSE"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-blue-green-deployments-on-aws"
+title = "Blue/Green Deployments on AWS"
+url = "https://docs.aws.amazon.com/whitepapers/latest/blue-green-deployments/welcome.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS CodeDeploy"]
+skills = ["progressive-delivery"]
+outcomes = ["Compare ways to shift traffic and roll back"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/whitepapers/latest/blue-green-deployments/welcome.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-devops-guidance"
+title = "DevOps Guidance"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/devops-guidance/devops-guidance.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["devops-concepts"]
+outcomes = ["Compare a team's habits with AWS's DevOps guidance"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/devops-guidance/devops-guidance.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-cloudformation"
+title = "Getting started with CloudFormation"
+url = "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/GettingStarted.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS CloudFormation"]
+skills = ["infrastructure-as-code"]
+outcomes = ["Write a template, deploy it and delete the stack"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/GettingStarted.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-tutorial-create-a-simple-pipeline-s3-bucket"
+title = "Tutorial: Create a simple pipeline (S3 bucket) (AWS CodePipeline)"
+url = "https://docs.aws.amazon.com/codepipeline/latest/userguide/tutorials-simple-s3.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS CodePipeline", "AWS CodeDeploy"]
+skills = ["ci-cd"]
+outcomes = ["Build a two-stage pipeline"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/codepipeline/latest/userguide/tutorials-simple-s3.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-tutorial-create-your-first-aws-cdk-app"
+title = "Tutorial: Create your first AWS CDK app"
+url = "https://docs.aws.amazon.com/cdk/v2/guide/hello-world.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS CDK"]
+skills = ["aws-cdk"]
+outcomes = ["Create, deploy and destroy a CDK app"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/cdk/v2/guide/hello-world.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-working-with-deployment-configurations-in-codedeploy"
+title = "Working with deployment configurations in CodeDeploy"
+url = "https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-configurations.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS CodeDeploy"]
+skills = ["progressive-delivery"]
+outcomes = ["Configure canary and linear releases"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-configurations.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "getting-started-with-devops-on-aws"
+title = "Getting Started with DevOps on AWS"
+url = "https://skillbuilder.aws/learn/R4B13K95YQ/getting-started-with-devops-on-aws/38NHHYRV1R"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS CodePipeline"]
+skills = ["devops-concepts", "ci-cd"]
+outcomes = ["Describe DevOps practices and a basic delivery pipeline"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/R4B13K95YQ/getting-started-with-devops-on-aws/38NHHYRV1R"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "introduction-to-aws-cloudformation"
+title = "Introduction to AWS CloudFormation"
+url = "https://skillbuilder.aws/learn/D29H5HEJFM/introduction-to-aws-cloudformation/485ZYHEYK2"
+kind = "lab"
+level = "beginner"
+minutes = 45
+access = "subscription"
+services = ["AWS CloudFormation"]
+skills = ["infrastructure-as-code"]
+outcomes = ["Launch an application from a template in a provided environment"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/D29H5HEJFM/introduction-to-aws-cloudformation/485ZYHEYK2"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"

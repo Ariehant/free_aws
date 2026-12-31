@@ -1,0 +1,219 @@
+schema_version = 1
+
+[[resource]]
+id = "deploy-and-manage-ros-robots-with-aws-iot-greengrass-2-0-and-docker"
+title = "Deploy and Manage ROS Robots with AWS IoT Greengrass 2.0 and Docker"
+url = "https://aws.amazon.com/blogs/robotics/deploy-and-manage-ros-robots-with-aws-iot-greengrass-2-0-and-docker/"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS IoT Greengrass"]
+skills = ["robot-edge-deployment"]
+outcomes = ["Package a ROS 2 application and deploy it to a device"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/robotics/deploy-and-manage-ros-robots-with-aws-iot-greengrass-2-0-and-docker/"
+method = "search-index"
+supports = "Title and link. The example uses ROS 2 Foxy, which is past end of life; use a supported release"
+
+[[resource]]
+id = "docs-array-jobs-in-aws-batch"
+title = "Array jobs in AWS Batch"
+url = "https://docs.aws.amazon.com/batch/latest/userguide/array_jobs.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Batch"]
+skills = ["robot-simulation", "aws-batch"]
+outcomes = ["Fan one job out over many inputs, such as simulation scenarios"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/batch/latest/userguide/array_jobs.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-aws-iot-jobs"
+title = "AWS IoT Jobs"
+url = "https://docs.aws.amazon.com/iot/latest/developerguide/iot-jobs.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS IoT Device Management"]
+skills = ["robot-fleet-operations"]
+outcomes = ["Roll out an update in stages and stop it on failure"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/iot/latest/developerguide/iot-jobs.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-run-a-docker-container"
+title = "Run a Docker container (AWS IoT Greengrass)"
+url = "https://docs.aws.amazon.com/greengrass/v2/developerguide/run-docker-container.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS IoT Greengrass"]
+skills = ["robot-edge-deployment"]
+outcomes = ["Run a container as a managed component"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/greengrass/v2/developerguide/run-docker-container.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "embodied-ai-blog-series-part-1-getting-started-with-robot-learning-on-aws-batch"
+title = "Embodied AI Blog Series, Part 1: Getting Started with Robot Learning on AWS Batch"
+url = "https://aws.amazon.com/blogs/physical-ai/embodied-ai-blog-series-part-1/"
+kind = "documentation"
+level = "advanced"
+access = "free"
+own_account = true
+services = ["AWS Batch"]
+skills = ["robot-learning"]
+outcomes = ["Fine-tune a robot policy and test it in simulation"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/physical-ai/embodied-ai-blog-series-part-1/"
+method = "search-index"
+supports = "Title, link and public access, from the indexed copy of the page"
+
+[[resource]]
+id = "guidance-physical-ai-robotics"
+title = "Guidance for Physical AI for Robotics on AWS"
+url = "https://docs.aws.amazon.com/solutions/physical-ai-for-robotics-on-aws/"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Batch", "Amazon SageMaker AI", "AWS IoT Greengrass"]
+skills = ["robotics-cloud-concepts", "robot-learning", "robot-simulation"]
+outcomes = ["Trace a robot model from simulation to a robot"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/solutions/physical-ai-for-robotics-on-aws/"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws"
+title = "Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS"
+url = "https://aws.amazon.com/blogs/physical-ai/operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws/"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS IoT Core", "AWS IoT Greengrass"]
+skills = ["robot-connectivity"]
+outcomes = ["Bridge chosen ROS 2 topics to AWS IoT Core"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/physical-ai/operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws/"
+method = "search-index"
+supports = "Title, link and public access, from the indexed copy of the page"
+
+[[resource]]
+id = "robomaker-resources"
+title = "AWS RoboMaker Resources"
+url = "https://aws.amazon.com/robomaker/resources/"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS RoboMaker"]
+skills = ["robot-simulation"]
+verified_on = "2026-12-31"
+status = "deprecated"
+status_note = "AWS ended support for RoboMaker on 10 September 2025. AWS points simulation users to AWS Batch."
+replaced_by = "docs-array-jobs-in-aws-batch"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/robomaker/resources/"
+method = "search-index"
+supports = "Title and link"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/general/latest/gr/full_shutdown_services.html"
+method = "official-page"
+supports = "Service status, read in the AWS lifecycle tables"
+
+[[resource]]
+id = "ros2-jazzy-tutorials"
+title = "ROS 2 tutorials (Jazzy)"
+provider = "Open Robotics"
+url = "https://docs.ros.org/en/jazzy/Tutorials.html"
+kind = "workshop"
+level = "beginner"
+access = "free"
+services = ["ROS 2"]
+skills = ["ros2-basics"]
+outcomes = ["Use nodes, topics, services, parameters and actions", "Record and replay data"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.ros.org/en/jazzy/Tutorials.html"
+method = "search-index"
+supports = "Title, link and topics. Jazzy is supported until May 2029. AWS has no current ROS 2 course that could be found"
+
+[[resource]]
+id = "ros2-lyrical-publisher-subscriber"
+title = "Writing a simple publisher and subscriber in Python (ROS 2 Lyrical)"
+provider = "Open Robotics"
+url = "https://docs.ros.org/en/lyrical/ROS-Framework/client-libraries/Working-with-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["ROS 2"]
+skills = ["ros2-basics"]
+outcomes = ["Write two nodes that exchange messages"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.ros.org/en/lyrical/ROS-Framework/client-libraries/Working-with-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html"
+method = "search-index"
+supports = "Title and link. Lyrical is the newest long-term release, supported until May 2031"
+
+[[resource]]
+id = "scale-robot-reinforcement-learning-with-nvidia-isaac-lab-on-amazon-sagemaker-ai"
+title = "Scale Robot Reinforcement Learning with NVIDIA Isaac Lab on Amazon SageMaker AI"
+url = "https://aws.amazon.com/blogs/machine-learning/scale-robot-reinforcement-learning-with-nvidia-isaac-lab-on-amazon-sagemaker-ai/"
+kind = "documentation"
+level = "advanced"
+access = "free"
+own_account = true
+services = ["Amazon SageMaker AI"]
+skills = ["robot-learning", "robot-simulation"]
+outcomes = ["Choose hardware and job types for training in simulation"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/machine-learning/scale-robot-reinforcement-learning-with-nvidia-isaac-lab-on-amazon-sagemaker-ai/"
+method = "search-index"
+supports = "Title, link and public access, from the indexed copy of the page"
+
+[[resource]]
+id = "utilizing-aws-services-to-quickly-build-solutions-for-robotics-use-cases"
+title = "Utilizing AWS Services to Quickly Build Solutions for Robotics Use Cases"
+url = "https://aws.amazon.com/blogs/iot/utilizing-aws-services-to-quickly-build-solutions-for-robotics-use-cases/"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["AWS IoT Core"]
+skills = ["robotics-cloud-concepts"]
+outcomes = ["Match robot problems to cloud services"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/iot/utilizing-aws-services-to-quickly-build-solutions-for-robotics-use-cases/"
+method = "search-index"
+supports = "Title, link and public access, from the indexed copy of the page"

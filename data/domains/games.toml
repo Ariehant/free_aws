@@ -1,0 +1,94 @@
+schema_version = 1
+
+[domain]
+id = "games"
+name = "Game technology"
+order = 54
+group = "Applications"
+summary = "Servers, back ends and live operations for games."
+aws_categories = ["Game Tech", "Games", "Game Development"]
+keywords = ["game", "games", "gamelift", "game tech", "multiplayer"]
+
+[[skill]]
+id = "game-cloud-concepts"
+name = "Games in the cloud"
+area = "Concepts"
+level = "beginner"
+summary = "Where servers, matchmaking and player data fit."
+check = "sketch what happens between pressing play and joining a match"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "game-servers"
+name = "Hosting game servers"
+area = "Servers"
+level = "intermediate"
+summary = "Session hosting and scaling with Amazon GameLift Servers."
+check = "host sessions close to players and shut down idle servers"
+requires = ["game-cloud-concepts", "ec2-basics"]
+
+[[skill]]
+id = "game-backend"
+name = "Game back ends"
+area = "Back end"
+level = "intermediate"
+summary = "Player accounts, inventories and leaderboards."
+check = "build a leaderboard that cannot be trivially cheated"
+requires = ["game-cloud-concepts", "lambda-basics", "dynamodb-basics"]
+
+[[skill]]
+id = "live-game-operations"
+name = "Live game operations"
+area = "Operations"
+level = "advanced"
+summary = "Launches, telemetry and balancing cost against wait time."
+check = "plan a launch day with load tests and fallbacks"
+requires = ["game-servers", "game-backend", "monitoring-basics"]
+
+[[project]]
+id = "matchmaking-sketch"
+title = "Matchmaking simulator"
+level = "beginner"
+hours = 5
+cost = "local"
+skills = ["game-cloud-concepts"]
+brief = "Simulate matching players by skill and distance and chart waiting time against fairness."
+criteria = [
+  "Two matching rules are compared",
+  "Results come from many simulated players",
+  "The trade-off is explained",
+]
+artifacts = ["Simulator", "Charts"]
+free_option = "Any programming language on your computer."
+
+[[project]]
+id = "leaderboard-service"
+title = "Leaderboard service"
+level = "intermediate"
+hours = 12
+cost = "low-cost"
+skills = ["game-backend"]
+brief = "Build a leaderboard and inventory service for a small game."
+criteria = [
+  "Impossible scores are rejected",
+  "Top scores load without scanning",
+  "Retried requests grant items once",
+]
+artifacts = ["Service code", "Abuse tests"]
+free_option = "DynamoDB Local and the SAM CLI cover this."
+
+[[project]]
+id = "launch-day"
+title = "Launch-day rehearsal"
+level = "advanced"
+hours = 22
+cost = "billable"
+skills = ["live-game-operations"]
+brief = "Rehearse a launch: ramp up simulated players, break something and recover."
+criteria = [
+  "Wait time stays under a stated limit",
+  "A failed Region or fleet is handled",
+  "Cost per thousand players is reported",
+]
+artifacts = ["Load test", "Launch runbook"]
+free_option = "Simulate sessions in containers with an open-source game server framework."

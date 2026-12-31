@@ -1,0 +1,150 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-well-architected-foundations"
+title = "AWS Well-Architected Foundations"
+url = "https://skillbuilder.aws/learn/U89MJTNSM8/aws-wellarchitected-foundations/RCY5NFM8R9"
+kind = "course"
+level = "beginner"
+minutes = 180
+access = "free"
+services = ["AWS Well-Architected Tool"]
+skills = ["architecture-basics", "well-architected"]
+outcomes = ["Explain the six pillars and run a basic review"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/U89MJTNSM8/aws-wellarchitected-foundations/RCY5NFM8R9"
+method = "search-index"
+supports = "Title, duration and access. Listings disagree on level: one says fundamental, another intermediate"
+
+[[resource]]
+id = "docs-aws-multi-region-fundamentals"
+title = "AWS multi-Region fundamentals"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/aws-multi-region-fundamentals/aws-multi-region-fundamentals.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["complex-design", "disaster-recovery"]
+outcomes = ["Decide whether a workload really needs more than one Region"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/aws-multi-region-fundamentals/aws-multi-region-fundamentals.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-aws-well-architected-framework"
+title = "AWS Well-Architected Framework"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Well-Architected Tool"]
+skills = ["well-architected", "architecture-basics", "complex-design"]
+outcomes = ["Review a design against the framework's questions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-disaster-recovery-of-workloads-on-aws"
+title = "Disaster Recovery of Workloads on AWS"
+url = "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Backup", "AWS Elastic Disaster Recovery"]
+skills = ["disaster-recovery", "enterprise-resilience"]
+outcomes = ["Match recovery time and data-loss targets to a recovery strategy"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-implementing-microservices-on-aws"
+title = "Implementing Microservices on AWS"
+url = "https://docs.aws.amazon.com/whitepapers/latest/microservices-on-aws/microservices-on-aws.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Lambda", "Amazon ECS"]
+skills = ["complex-design", "modernization"]
+outcomes = ["Compare ways to split and connect services"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/whitepapers/latest/microservices-on-aws/microservices-on-aws.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-reliability-pillar"
+title = "Reliability pillar"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["high-availability"]
+outcomes = ["Find single points of failure and choose a fix"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-sustainability-pillar"
+title = "Sustainability Pillar"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/sustainability-pillar/sustainability-pillar.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["sustainable-architecture"]
+outcomes = ["Identify changes that cut a workload's resource use"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/sustainability-pillar/sustainability-pillar.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "exam-prep-plan-saa-c03"
+title = "Exam Prep Plan: AWS Certified Solutions Architect - Associate (SAA-C03)"
+url = "https://skillbuilder.aws/learning-plan/UYRXS2DF85/exam-prep-plan-aws-certified-solutions-architect--associate-saac03--english/U991QUF9C3"
+kind = "learning-plan"
+level = "intermediate"
+access = "mixed"
+skills = ["high-availability", "well-architected", "cost-optimization"]
+outcomes = ["Follow AWS's own preparation plan"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learning-plan/UYRXS2DF85/exam-prep-plan-aws-certified-solutions-architect--associate-saac03--english/U991QUF9C3"
+method = "search-index"
+supports = "Title and link. The page says some of its content needs a subscription"
+
+[[resource]]
+id = "practice-set-saa-c03"
+title = "Official Practice Question Set: AWS Certified Solutions Architect - Associate (SAA-C03)"
+url = "https://skillbuilder.aws/learn/6NV91XYP1P/official-practice-question-set-aws-certified-solutions-architect--associate-saac03--english/N1HSPV1K17"
+kind = "assessment"
+level = "intermediate"
+access = "free"
+skills = ["high-availability", "well-architected", "cost-optimization"]
+outcomes = ["Check readiness for SAA-C03 with 20 AWS-written questions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/6NV91XYP1P/official-practice-question-set-aws-certified-solutions-architect--associate-saac03--english/N1HSPV1K17"
+method = "search-index"
+supports = "Title, question count and free access"

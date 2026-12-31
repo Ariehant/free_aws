@@ -1,0 +1,88 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-elemental-mediaconvert-getting-started"
+title = "AWS Elemental MediaConvert Getting Started"
+url = "https://skillbuilder.aws/learn/9CQC2ZQ31U/variant/NUJEQ9ET4Z"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS Elemental MediaConvert"]
+skills = ["video-on-demand", "media-concepts"]
+outcomes = ["Convert a recorded file into streaming formats"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/9CQC2ZQ31U/variant/NUJEQ9ET4Z"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-ivs-low-latency-streaming"
+title = "Getting started with Amazon IVS low-latency streaming"
+url = "https://docs.aws.amazon.com/ivs/latest/LowLatencyUserGuide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon IVS"]
+skills = ["live-streaming"]
+outcomes = ["Broadcast a test stream and watch it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/ivs/latest/LowLatencyUserGuide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-mediaconvert"
+title = "Getting started with MediaConvert"
+url = "https://docs.aws.amazon.com/mediaconvert/latest/ug/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Elemental MediaConvert"]
+skills = ["video-on-demand"]
+outcomes = ["Run a first conversion job"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/mediaconvert/latest/ug/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-streaming-media-lens"
+title = "Streaming Media Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/streaming-media-lens/streaming-media-lens.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["media-concepts", "media-architecture"]
+outcomes = ["Describe ingest, processing, packaging and delivery"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/streaming-media-lens/streaming-media-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-medialive"
+title = "What Is MediaLive?"
+url = "https://docs.aws.amazon.com/medialive/latest/ug/what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Elemental MediaLive"]
+skills = ["live-streaming"]
+outcomes = ["Explain inputs, channels and outputs"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/medialive/latest/ug/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"

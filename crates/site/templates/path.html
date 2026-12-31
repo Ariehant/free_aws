@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block main %}
+<p class="crumbs"><a href="{{ p.base }}/paths/">Prebuilt paths</a></p>
+<h1>{{ p.title }}</h1>
+<p class="lead">{{ summary }}</p>
+{% if !notice.is_empty() %}<p class="notice">{{ notice }}</p>{% endif %}
+<p>{{ facts }}</p>
+{% for w in warnings %}<p class="notice">{{ w }}</p>{% endfor %}
+<p class="actions needs-js"><a class="button primary" href="{{ p.base }}/build/?{{ query }}">Fit this path to me</a></p>
+<h2>Do these in order</h2>
+<ol class="route">{% for s in steps %}{% call m::step(s, p, true) %}{% endcall %}{% endfor %}</ol>
+<section><h2>How the skills connect</h2>
+<p>Each skill needs the ones to its left. Dashed lines are helpful but optional.</p>
+<div class="graph-box" tabindex="0" role="region" aria-label="Skill map, scrolls sideways">{{ graph|safe }}</div>
+<p>The same thing as a list:</p>
+<ol>{% for (id, name, why) in order %}<li><a href="{{ p.base }}/skills/{{ id }}/">{{ name }}</a>{% if !why.is_empty() %} <span class="fine">after {{ why }}</span>{% endif %}</li>{% endfor %}</ol></section>
+{% if !next.is_empty() %}<section><h2>Where to go after this</h2><ul>{% for (href, name) in next %}<li><a href="{{ p.base }}/{{ href }}/">{{ name }}</a></li>{% endfor %}</ul></section>{% endif %}
+{% endblock %}

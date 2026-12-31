@@ -1,0 +1,95 @@
+schema_version = 1
+
+[domain]
+id = "enterprise-workloads"
+name = "Enterprise workloads"
+order = 62
+group = "Research and industry"
+summary = "Running SAP, Microsoft and other established systems on AWS."
+aws_categories = ["SAP", "Windows on AWS", "Enterprise", "Microsoft Workloads"]
+keywords = ["sap", "windows", "microsoft", "sql server", "active directory", "vmware", "oracle", "hana"]
+
+[[skill]]
+id = "enterprise-concepts"
+name = "Enterprise workload concepts"
+area = "Concepts"
+level = "beginner"
+summary = "Licensing, support and dependencies that shape large systems."
+check = "list the licensing and support questions to ask before moving a system"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "windows-workloads"
+name = "Microsoft workloads"
+area = "Microsoft"
+level = "intermediate"
+summary = "Windows Server, Active Directory and SQL Server on AWS."
+check = "join a server to a directory and choose where SQL Server should run"
+requires = ["enterprise-concepts", "ec2-basics", "vpc-basics"]
+
+[[skill]]
+id = "sap-on-aws"
+name = "SAP on AWS"
+area = "SAP"
+level = "intermediate"
+summary = "Certified infrastructure, storage layout and tools for SAP."
+check = "map an SAP landscape to AWS services"
+requires = ["enterprise-concepts", "ec2-basics", "block-file-storage"]
+
+[[skill]]
+id = "enterprise-resilience"
+name = "Resilient enterprise systems"
+area = "Operations"
+level = "advanced"
+summary = "Clustering, recovery and maintenance for critical systems."
+check = "design failover for a system that cannot lose a transaction"
+requires = ["high-availability", "backup-recovery"]
+recommends = ["sap-on-aws", "windows-workloads"]
+
+[[project]]
+id = "licence-map"
+title = "Licence and dependency map"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["enterprise-concepts"]
+brief = "Map the licences, support contracts and dependencies of a fictional finance system."
+criteria = [
+  "Every component has an owner and a licence position",
+  "Hidden dependencies are listed",
+  "Three questions for the vendor are written",
+]
+artifacts = ["Dependency map"]
+free_option = "A paper exercise."
+
+[[project]]
+id = "directory-lab"
+title = "Directory-joined application"
+level = "intermediate"
+hours = 10
+cost = "billable"
+skills = ["windows-workloads"]
+brief = "Run a Windows application that signs users in with a directory."
+criteria = [
+  "Access follows group membership",
+  "Administration needs no public port",
+  "Licence costs are separated",
+]
+artifacts = ["Set-up guide", "Cost breakdown"]
+free_option = "Use evaluation editions in local virtual machines."
+
+[[project]]
+id = "failover-design"
+title = "Failover design for a critical system"
+level = "advanced"
+hours = 16
+cost = "local"
+skills = ["enterprise-resilience"]
+brief = "Design and defend failover for an enterprise database."
+criteria = [
+  "Covers loss of a zone and of a Region",
+  "Recovery steps are timed or estimated",
+  "Testing without disrupting users is explained",
+]
+artifacts = ["Design document", "Test plan"]
+free_option = "A design exercise; rehearse with two local databases."

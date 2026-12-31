@@ -1,0 +1,95 @@
+schema_version = 1
+
+[domain]
+id = "end-user-computing"
+name = "End-user computing"
+order = 52
+group = "Applications"
+summary = "Virtual desktops and application streaming."
+aws_categories = ["End User Computing", "End-User Computing"]
+keywords = ["workspaces", "appstream", "end user computing", "virtual desktop", "vdi"]
+notice = "Amazon AppStream 2.0 is now called Amazon WorkSpaces Applications."
+
+[[skill]]
+id = "euc-concepts"
+name = "Virtual desktop concepts"
+area = "Concepts"
+level = "beginner"
+summary = "When streaming a desktop or application beats installing it."
+check = "recommend a desktop, a streamed app or neither for three kinds of worker"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "workspaces-deploy"
+name = "Deploying virtual desktops"
+area = "Desktops"
+level = "intermediate"
+summary = "Amazon WorkSpaces images, directories and access."
+check = "deliver a desktop to a user with the right software and access"
+requires = ["euc-concepts", "vpc-basics", "iam-basics"]
+
+[[skill]]
+id = "app-streaming"
+name = "Streaming applications"
+area = "Applications"
+level = "intermediate"
+summary = "Delivering single applications to a browser."
+check = "publish one application and scale it for a class"
+requires = ["euc-concepts", "iam-basics"]
+
+[[skill]]
+id = "euc-operations"
+name = "Operating virtual desktops"
+area = "Operations"
+level = "advanced"
+summary = "Images, cost, monitoring and support at scale."
+check = "cut the cost of idle desktops without annoying users"
+requires = ["workspaces-deploy", "monitoring-basics"]
+
+[[project]]
+id = "desktop-needs"
+title = "Who needs a virtual desktop?"
+level = "beginner"
+hours = 3
+cost = "local"
+skills = ["euc-concepts"]
+brief = "Interview or imagine five workers and recommend how each should get their tools."
+criteria = [
+  "At least one person is better off without a virtual desktop",
+  "Costs are estimated from public prices",
+  "Security needs are stated",
+]
+artifacts = ["Recommendation table"]
+free_option = "A paper exercise."
+
+[[project]]
+id = "classroom-lab"
+title = "Streamed classroom lab"
+level = "intermediate"
+hours = 10
+cost = "billable"
+skills = ["app-streaming"]
+brief = "Give a class of ten browser access to one specialised application."
+criteria = [
+  "Works on a low-cost laptop",
+  "Capacity follows the timetable",
+  "Everything is removed after class",
+]
+artifacts = ["Set-up guide", "Cost per student"]
+free_option = "Try an open-source remote desktop gateway in containers."
+
+[[project]]
+id = "desktop-operations"
+title = "Desktop operations plan"
+level = "advanced"
+hours = 12
+cost = "local"
+skills = ["euc-operations"]
+brief = "Plan images, updates, monitoring and cost control for 300 desktops."
+criteria = [
+  "Update and rollback process is defined",
+  "Idle cost is modelled",
+  "Support tiers are clear",
+]
+artifacts = ["Operations plan", "Cost model"]
+free_option = "A design exercise with public pricing."

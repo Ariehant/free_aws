@@ -1,0 +1,104 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-healthomics-getting-started"
+title = "AWS HealthOmics Getting Started"
+url = "https://skillbuilder.aws/learn/SZKJ3EGQ64/aws-healthomics-getting-started/Q7K46RB9K5"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS HealthOmics"]
+skills = ["genomics-workflows"]
+outcomes = ["Describe how genomic data is stored and processed"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/SZKJ3EGQ64/aws-healthomics-getting-started/Q7K46RB9K5"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-architecting-for-hipaa-security-and-compliance-on-aws"
+title = "Architecting for HIPAA Security and Compliance on AWS"
+url = "https://docs.aws.amazon.com/whitepapers/latest/architecting-hipaa-security-and-compliance-on-aws/architecting-hipaa-security-and-compliance-on-aws.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["health-compliance"]
+outcomes = ["List the controls US health data needs, and who provides them"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/whitepapers/latest/architecting-hipaa-security-and-compliance-on-aws/architecting-hipaa-security-and-compliance-on-aws.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-healthomics"
+title = "Getting started with HealthOmics"
+url = "https://docs.aws.amazon.com/omics/latest/dev/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS HealthOmics"]
+skills = ["genomics-workflows"]
+outcomes = ["Set up access and run a sample workflow"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/omics/latest/dev/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-healthcare-industry-lens"
+title = "Healthcare Industry Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/healthcare-industry-lens/healthcare-industry-lens.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["health-compliance", "health-analytics"]
+outcomes = ["Review a health system for safety and privacy"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/healthcare-industry-lens/healthcare-industry-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-integrating-aws-healthlake-with-amazon-athena"
+title = "Integrating AWS HealthLake with Amazon Athena"
+url = "https://docs.aws.amazon.com/healthlake/latest/devguide/integrating-athena.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+own_account = true
+services = ["AWS HealthLake", "Amazon Athena"]
+skills = ["health-analytics"]
+outcomes = ["Query health records with SQL"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/healthlake/latest/devguide/integrating-athena.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-healthlake"
+title = "What is AWS HealthLake?"
+url = "https://docs.aws.amazon.com/healthlake/latest/devguide/what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS HealthLake"]
+skills = ["health-data-standards"]
+outcomes = ["Explain FHIR and why a common format helps"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/healthlake/latest/devguide/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"

@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block main %}
+<p class="crumbs"><a href="{{ p.base }}/subjects/{{ domain.id }}/">{{ domain.name }}</a></p>
+<h1>{{ skill.name }}</h1>
+<p class="lead">{{ skill.summary }}</p>
+<p>{{ skill.level.label() }}. You have it when you can {{ skill.check }}.</p>
+{% for (label, list) in links %}<h2>{{ label }}</h2><ul>{% for (id, name, place) in list %}<li><a href="{{ p.base }}/skills/{{ id }}/">{{ name }}</a> <span class="fine">{{ place }}</span></li>{% endfor %}</ul>{% endfor %}
+<h2>Ways to learn it</h2>
+{% if resources.is_empty() %}<p>No checked resource teaches this yet, so paths that need it will show it as a gap.</p>{% else %}{% if resources.len() > 1 %}<p>These are alternatives. One is normally enough.</p>{% endif %}
+<ul class="cards">{% for r in resources %}{% call m::resource(r, p) %}{% endcall %}{% endfor %}</ul>{% endif %}
+{% if !projects.is_empty() %}<h2>Projects that use it</h2><ul>{% for x in projects %}<li><a href="{{ p.base }}/projects/{{ x.id }}/">{{ x.title }}</a></li>{% endfor %}</ul>{% endif %}
+{% endblock %}

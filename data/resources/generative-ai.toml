@@ -1,0 +1,395 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-bedrock-agentcore-getting-started"
+title = "Amazon Bedrock AgentCore Getting Started"
+url = "https://skillbuilder.aws/learn/SXMNDA9AJ1/amazon-bedrock-agentcore-getting-started/6SGJD8ZV9A"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Bedrock AgentCore"]
+skills = ["genai-agents"]
+outcomes = ["Name the parts an agent needs to run safely"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/SXMNDA9AJ1/amazon-bedrock-agentcore-getting-started/6SGJD8ZV9A"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "amazon-bedrock-getting-started"
+title = "Amazon Bedrock Getting Started"
+url = "https://skillbuilder.aws/learn/63KTRM86DQ/amazon-bedrock-getting-started/SC2Y3HMAUE"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Bedrock"]
+skills = ["bedrock-basics"]
+outcomes = ["Explain how Bedrock works and what drives its cost"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/63KTRM86DQ/amazon-bedrock-getting-started/SC2Y3HMAUE"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025)"
+
+[[resource]]
+id = "amazon-q-developer-getting-started"
+title = "Amazon Q Developer Getting Started"
+url = "https://skillbuilder.aws/learn/BQMRXE8AB4/amazon-q-developer-getting-started/JY4XXGZDJA"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Q Developer"]
+skills = ["ai-assisted-development"]
+outcomes = ["Set up the assistant in an editor and choose a tier"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "aws-agentic-ai-demonstrated"
+title = "AWS Agentic AI Demonstrated"
+url = "https://skillbuilder.aws/learn/GTGKXBWUGU/aws-agentic-ai-demonstrated/SJK9ZKVCYU"
+kind = "assessment"
+level = "advanced"
+minutes = 130
+access = "unverified"
+services = ["Amazon Bedrock AgentCore"]
+skills = ["genai-agents"]
+outcomes = ["Move an agent system to a managed platform in a timed lab"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/GTGKXBWUGU/aws-agentic-ai-demonstrated/SJK9ZKVCYU"
+method = "search-index"
+supports = "Title and duration. The access tier and level were not shown; the level here is this project's judgement"
+
+[[resource]]
+id = "aws-databases-for-agentic-ai-demonstrated"
+title = "AWS Databases for Agentic AI Demonstrated"
+url = "https://skillbuilder.aws/learn/2MHE4K7STM/aws-databases-for-agentic-ai-demonstrated/NYCNC3CU6X"
+kind = "assessment"
+level = "intermediate"
+access = "free"
+services = ["Amazon Aurora", "Amazon Bedrock"]
+skills = ["rag", "purpose-built-databases"]
+outcomes = ["Prove in a timed lab that you can store and retrieve data for AI agents"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/2MHE4K7STM/aws-databases-for-agentic-ai-demonstrated/NYCNC3CU6X"
+method = "search-index"
+supports = "Title, level and free access. No duration was shown"
+
+[[resource]]
+id = "building-generative-ai-applications-using-amazon-bedrock"
+title = "Building Generative AI Applications Using Amazon Bedrock"
+url = "https://skillbuilder.aws/learn/TM4ZAXTGEZ/building-generative-ai-applications-using-amazon-bedrock/WM6Z6ZHU7K"
+kind = "course"
+level = "advanced"
+minutes = 240
+access = "free"
+services = ["Amazon Bedrock"]
+skills = ["rag", "bedrock-basics"]
+outcomes = ["Design an application around a hosted model"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "building-production-ready-ai-agents-with-amazon-bedrock-agentcore"
+title = "Building Production-Ready AI Agents with Amazon Bedrock AgentCore"
+url = "https://skillbuilder.aws/learn/4G7V8NQB5B/building-productionready-ai-agents-with-amazon-bedrock-agentcore/7DY16CFWTC"
+kind = "course"
+level = "advanced"
+minutes = 630
+access = "free"
+services = ["Amazon Bedrock AgentCore"]
+skills = ["genai-agents", "genai-evaluation"]
+outcomes = ["Deploy an agent with tools, memory, identity and monitoring"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/4G7V8NQB5B/building-productionready-ai-agents-with-amazon-bedrock-agentcore/7DY16CFWTC"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-amazon-bedrock-agentcore-overview"
+title = "Amazon Bedrock AgentCore overview"
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Bedrock AgentCore"]
+skills = ["genai-agents"]
+outcomes = ["Map an agent's needs to AgentCore components"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-amazon-bedrock-knowledge-bases"
+title = "Amazon Bedrock Knowledge Bases"
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Bedrock"]
+skills = ["rag"]
+outcomes = ["Connect a document store to a model"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-amazon-bedrock-quickstart"
+title = "Amazon Bedrock quickstart"
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Bedrock"]
+skills = ["bedrock-basics"]
+outcomes = ["Send a first request to a model"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-detect-and-filter-harmful-content-by-using-amazon-bedrock-guardrails"
+title = "Detect and filter harmful content by using Amazon Bedrock Guardrails"
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Bedrock Guardrails"]
+skills = ["genai-evaluation", "responsible-ai"]
+outcomes = ["Filter harmful input and output, and test the filter"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-evaluate-the-performance-of-amazon-bedrock-resources"
+title = "Evaluate the performance of Amazon Bedrock resources"
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/evaluation.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Bedrock"]
+skills = ["genai-evaluation"]
+outcomes = ["Score model and retrieval quality on your own data"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/evaluation.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-prompt-engineering-concepts"
+title = "Prompt engineering concepts (Amazon Bedrock)"
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-engineering-guidelines.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["Amazon Bedrock"]
+skills = ["prompt-engineering"]
+outcomes = ["Write clear instructions, context and output formats"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-engineering-guidelines.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "essentials-of-prompt-engineering"
+title = "Essentials of Prompt Engineering"
+url = "https://skillbuilder.aws/learn/XBNAVKA88J/essentials-of-prompt-engineering/9T9Q45EDTV"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Bedrock"]
+skills = ["prompt-engineering"]
+outcomes = ["Improve a prompt with examples and step-by-step instructions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/XBNAVKA88J/essentials-of-prompt-engineering/9T9Q45EDTV"
+method = "search-index"
+supports = "Title, duration and free access. The listing gives no level that could be read"
+
+[[resource]]
+id = "foundations-of-prompt-engineering"
+title = "Foundations of Prompt Engineering"
+url = "https://skillbuilder.aws/learn/VF6H4SZ1BU/foundations-of-prompt-engineering/7U8XFUVXDT"
+kind = "course"
+level = "beginner"
+minutes = 240
+access = "free"
+services = ["Amazon Bedrock"]
+skills = ["prompt-engineering"]
+outcomes = ["Compare prompting techniques and reduce misuse risks"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "genai-developer-advanced-plan"
+title = "AWS Generative AI Developer Advanced Learning Plan (includes labs)"
+url = "https://skillbuilder.aws/learning-plan/BGTH16YCTU/aws-generative-ai-developer-advanced-learning-plan-includes-labs/ZDN46CX881"
+kind = "learning-plan"
+level = "advanced"
+minutes = 2700
+access = "subscription"
+services = ["Amazon Bedrock"]
+skills = ["rag", "genai-agents", "genai-evaluation"]
+outcomes = ["Work through a full generative AI developer curriculum with labs"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Marked as paid there"
+
+[[resource]]
+id = "genai-developer-prompt-governance"
+title = "AWS Generative AI Developer: Implement Prompt Engineering Strategies and Governance"
+url = "https://skillbuilder.aws/learn/AZ7ZCM788F/aws-generative-ai-developer--implement-prompt-engineering-strategies-and-governance/G4NTVS56ZT"
+kind = "course"
+level = "advanced"
+minutes = 256
+access = "subscription"
+services = ["Amazon Bedrock"]
+skills = ["prompt-engineering", "genai-evaluation"]
+outcomes = ["Manage, test and govern prompts across a team"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/AZ7ZCM788F/aws-generative-ai-developer--implement-prompt-engineering-strategies-and-governance/G4NTVS56ZT"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "getting-started-with-amazon-bedrock-managed-knowledge-bases"
+title = "Getting Started with Amazon Bedrock Managed Knowledge Bases"
+url = "https://skillbuilder.aws/learn/YJAMEMQPQR/getting-started-with-amazon-bedrock-managed-knowledge-bases/ZJA7HBDYFS"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Bedrock"]
+skills = ["rag"]
+outcomes = ["Describe how documents are indexed, retrieved and cited"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/YJAMEMQPQR/getting-started-with-amazon-bedrock-managed-knowledge-bases/ZJA7HBDYFS"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "introduction-to-generative-ai-art-of-the-possible"
+title = "Introduction to Generative AI: Art of the Possible"
+url = "https://skillbuilder.aws/learn/ZEVZZ1D4AS/introduction-to-generative-ai--art-of-the-possible/Y7MTGJCW1U"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+skills = ["genai-concepts"]
+outcomes = ["Describe uses, risks and limits of generative AI"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/ZEVZZ1D4AS/introduction-to-generative-ai--art-of-the-possible/Y7MTGJCW1U"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025)"
+
+[[resource]]
+id = "kiro-getting-started"
+title = "Kiro Getting Started"
+url = "https://skillbuilder.aws/learn/CZ6AFW69H4/kiro-getting-started/EVT6CP3Y93"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Kiro"]
+skills = ["ai-assisted-development"]
+outcomes = ["Use an AI assistant to write, debug and maintain code"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/CZ6AFW69H4/kiro-getting-started/EVT6CP3Y93"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "practice-set-aif-c01"
+title = "Official Practice Question Set: AWS Certified AI Practitioner (AIF-C01)"
+url = "https://skillbuilder.aws/learn/4URFGY63KV/official-practice-question-set-aws-certified-ai-practitioner--aifc01--english/FVG43Y1PAX"
+kind = "assessment"
+level = "beginner"
+access = "free"
+skills = ["genai-concepts", "ml-concepts", "responsible-ai"]
+outcomes = ["Check readiness for AIF-C01 with 20 AWS-written questions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/4URFGY63KV/official-practice-question-set-aws-certified-ai-practitioner--aifc01--english/FVG43Y1PAX"
+method = "search-index"
+supports = "Title, question count and free access"

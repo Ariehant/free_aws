@@ -1,0 +1,96 @@
+schema_version = 1
+
+[domain]
+id = "compute"
+name = "Compute"
+order = 10
+group = "Build and run"
+summary = "Virtual servers: choosing them, running them and letting them scale."
+aws_categories = ["Compute"]
+keywords = ["ec2", "auto scaling", "graviton", "lightsail", "elastic beanstalk", "compute"]
+
+[[skill]]
+id = "ec2-basics"
+name = "Virtual servers with Amazon EC2"
+area = "Servers"
+level = "beginner"
+summary = "Launching, connecting to and stopping a virtual server."
+check = "launch a server, connect without opening SSH to the world, and terminate it"
+requires = ["aws-core-services"]
+recommends = ["vpc-basics", "iam-basics"]
+
+[[skill]]
+id = "ec2-cost-performance"
+name = "Instance choice and pricing"
+area = "Servers"
+level = "intermediate"
+summary = "Matching instance families, Graviton and purchase options to a workload."
+check = "pick an instance type and purchase option from measured load"
+requires = ["ec2-basics"]
+
+[[skill]]
+id = "ec2-auto-scaling"
+name = "Auto Scaling"
+area = "Scaling"
+level = "intermediate"
+summary = "Adding and removing servers as demand changes."
+check = "set a scaling policy and show it reacting to load"
+requires = ["ec2-basics", "load-balancing"]
+
+[[skill]]
+id = "ec2-fleet-operations"
+name = "Running a server fleet"
+area = "Operations"
+level = "advanced"
+summary = "Golden images, instance refresh and patching without downtime."
+check = "replace every server in a group without dropping requests"
+requires = ["ec2-auto-scaling"]
+recommends = ["systems-manager"]
+
+[[project]]
+id = "first-server"
+title = "Launch, use and delete a server"
+level = "beginner"
+hours = 3
+cost = "low-cost"
+skills = ["ec2-basics"]
+brief = "Start one small server that shows a web page, reach it safely, then remove every trace."
+criteria = [
+  "The page loads in a browser",
+  "No inbound rule allows SSH from anywhere",
+  "The billing console shows nothing left running",
+]
+artifacts = ["Step log with screenshots", "Clean-up checklist"]
+free_option = "Serve the same page from a virtual machine or container on your computer."
+
+[[project]]
+id = "scaling-lab"
+title = "Load-test an auto-scaling service"
+level = "intermediate"
+hours = 8
+cost = "billable"
+skills = ["ec2-auto-scaling", "ec2-cost-performance"]
+brief = "Put a service behind a load balancer, generate load and chart how the fleet responds."
+criteria = [
+  "Capacity rises and falls without manual action",
+  "A chart lines up load with server count",
+  "Explains the instance type chosen, with numbers",
+]
+artifacts = ["Load-test script", "Chart and short analysis"]
+free_option = "Simulate the scaling policy in a small program fed with sample load data."
+
+[[project]]
+id = "immutable-fleet"
+title = "Zero-downtime image rollout"
+level = "advanced"
+hours = 14
+cost = "billable"
+skills = ["ec2-fleet-operations"]
+brief = "Build a versioned machine image and roll it across a running fleet while clients keep calling it."
+criteria = [
+  "No failed requests during the rollout",
+  "A bad image is rolled back automatically",
+  "The image build is defined in code",
+]
+artifacts = ["Image pipeline definition", "Rollout report"]
+free_option = "Do the same with container images and a local orchestrator."

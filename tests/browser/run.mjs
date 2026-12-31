@@ -1,0 +1,185 @@
+// End-to-end checks against a running site: node run.mjs http://localhost:8080/free_aws
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import { createRequire } from "node:module";
+const { chromium } = createRequire(import.meta.url)("playwright");
+
+const base = process.argv[2].replace(/\/$/, "");
+const browser = await chromium.launch();
+const failures = [];
+
+async function test(name, run, options = {}) {
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, acceptDownloads: true, ...options });
+  const page = await context.newPage();
+  const problems = [];
+  page.on("pageerror", (e) => problems.push(String(e)));
+  page.on("console", (m) => m.type() === "error" && !options.allowErrors && problems.push(m.text()));
+  page.on("request", (r) => /^https?:/.test(r.url()) && !r.url().startsWith(new URL(base).origin) && problems.push(`third-party request: ${r.url()}`));
+  try {
+    await run(page, context);
+    assert.deepEqual(problems, []);
+    console.log(`ok   ${name}`);
+  } catch (e) {
+    failures.push(name);
+    console.log(`FAIL ${name}\n     ${String(e.message).split("\n").slice(0, 6).join("\n     ")}`);
+  }
+  await context.close();
+}
+
+async function answer(page, { goals, experience = "none", hours = "5", access = "free-only", purpose = "projects", weeks }) {
+  await page.goto(`${base}/build/`);
+  for (const g of goals) await page.check(`input[value="${g}"]`);
+  await page.click("#next");
+  await page.check(`input[name=experience][value=${experience}]`);
+  await page.click("#next");
+  await page.waitForSelector("#known input");
+  const known = await page.$$eval("#known input:checked", (x) => x.map((i) => i.value));
+  await page.click("#next");
+  await page.fill("#hours", hours);
+  if (weeks) await page.fill("#weeks", weeks);
+  await page.click("#next");
+  await page.check(`input[name=access][value=${access}]`);
+  await page.click("#next");
+  await page.check(`input[name=purpose][value=${purpose}]`);
+  await page.click("#create");
+  await page.waitForSelector("#result h2");
+  return known;
+}
+const steps = (page) => page.$$eval("#result .step", (x) => x.map((s) => s.dataset.step));
+
+await test("beginner builds, saves and resumes a path", async (page) => {
+  assert.deepEqual(await answer(page, { goals: ["start-from-zero"] }), []);
+  const ids = await steps(page);
+  assert.ok(ids.some((s) => s.startsWith("learn:")) && ids.some((s) => s.startsWith("project:")));
+  await page.click("text=Save and start this path");
+  await page.waitForSelector(".next h3");
+  const first = await page.textContent(".next h3");
+  await page.check(".next input[type=checkbox]");
+  await page.waitForFunction((t) => document.querySelector(".next h3").textContent !== t, first);
+  await page.reload();
+  await page.waitForSelector(".next h3");
+  assert.notEqual(await page.textContent(".next h3"), first);
+  assert.match(await page.textContent(".overall"), /^1 of /);
+});
+
+await test("experienced engineer skips the basics", async (page) => {
+  const known = await answer(page, { goals: ["solutions-architect"], experience: "work" });
+  assert.ok(known.includes("cloud-concepts"));
+  const work = (await steps(page)).length;
+  assert.match(await page.textContent("#result"), /Skipped because you already know them/);
+  await answer(page, { goals: ["solutions-architect"] });
+  assert.ok((await steps(page)).length > work);
+});
+
+await test("free-only never shows paid steps", async (page) => {
+  await answer(page, { goals: ["robotics-engineer"] });
+  assert.equal(await page.locator("#result .step.learn .meta .badge:is(.subscription,.unverified,.mixed)").count(), 0);
+});
+
+await test("mixed goals and an impossible deadline", async (page) => {
+  await answer(page, { goals: ["data-engineer", "build-website"], weeks: "1" });
+  assert.match(await page.textContent("#result h2"), / \+ /);
+  assert.match(await page.textContent("#result"), /longer than the 1 you allowed/);
+  const ids = await steps(page);
+  assert.equal(new Set(ids).size, ids.length);
+});
+
+await test("rebuild keeps finished work; export, import, delete", async (page) => {
+  await answer(page, { goals: ["build-serverless-api"] });
+  await page.click("text=Save and start this path");
+  await page.waitForSelector(".next h3");
+  const done = await page.textContent(".next h3");
+  await page.check(".next input[type=checkbox]");
+  await page.click("text=Rebuild from what I know now");
+  await page.waitForSelector("text=Finished earlier");
+  assert.ok((await page.textContent("#dashboard")).includes(done));
+  const [file] = await Promise.all([page.waitForEvent("download"), page.click("text=Export progress")]);
+  const path = await file.path();
+  const saved = JSON.parse(await readFile(path, "utf8"));
+  assert.equal(Object.keys(saved.done).length, 1);
+  page.on("dialog", (d) => d.accept());
+  await page.click("text=Delete everything");
+  await page.waitForSelector("text=You have not saved a path yet");
+  await page.setInputFiles("#import", path);
+  await page.waitForSelector(".next h3");
+  // Hostile and malformed files must not break the page or add markup.
+  saved.plan.steps[0].title = "<img src=x onerror=alert(1)>";
+  saved.plan.steps[1].kind = "evil";
+  await page.setInputFiles("#import", { name: "x.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify(saved)) });
+  await page.waitForSelector("text=Progress imported");
+  assert.equal(await page.locator("#dashboard img").count(), 0);
+  await page.setInputFiles("#import", { name: "x.json", mimeType: "application/json", buffer: Buffer.from("{") });
+  await page.waitForSelector("text=not valid JSON");
+});
+
+await test("calendar download", async (page) => {
+  await answer(page, { goals: ["start-from-zero"] });
+  await page.click("text=Save and start this path");
+  await page.waitForSelector("#calendar form");
+  const [file] = await Promise.all([page.waitForEvent("download"), page.click("text=Download calendar")]);
+  const text = await readFile(await file.path(), "utf8");
+  assert.ok(text.startsWith("BEGIN:VCALENDAR") && text.includes("BEGIN:VEVENT") && text.includes("https://"));
+});
+
+await test("explorer filters and shares by address", async (page) => {
+  await page.goto(`${base}/explore/`);
+  await page.waitForSelector("#results .card");
+  const all = Number.parseInt(await page.textContent("#count"));
+  await page.selectOption("#access", "free");
+  await page.fill("#q", "lambda");
+  await page.waitForFunction((n) => Number.parseInt(document.querySelector("#count").textContent) < n, all);
+  assert.ok(page.url().includes("access=free") && page.url().includes("q=lambda"));
+  assert.equal(await page.locator("#results .badge:is(.subscription,.unverified,.mixed)").count(), 0);
+  await page.fill("#q", "zzzzzz");
+  await page.waitForSelector("text=Nothing matches");
+});
+
+await test("map explains a skill with the keyboard", async (page) => {
+  await page.goto(`${base}/map/robotics/`);
+  await page.focus('.node[data-skill="ros2-basics"]');
+  await page.keyboard.press("Enter");
+  await page.waitForSelector(".panel h3");
+  assert.match(await page.textContent(".panel"), /Needs first/);
+  assert.ok((await page.locator(".node.lit").count()) >= 2);
+});
+
+await test("theme choice is remembered", async (page) => {
+  await page.goto(`${base}/`);
+  await page.click("#theme");
+  const theme = await page.evaluate(() => document.documentElement.dataset.theme);
+  await page.reload();
+  assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), theme);
+});
+
+await test("no horizontal overflow on a phone", async (page) => {
+  for (const p of ["", "build/", "paths/", "paths/solutions-architect/", "map/", "map/security/", "explore/", "subjects/robotics/", "skills/iam-basics/", "projects/", "projects/first-server/", "my/", "coverage/", "about/"]) {
+    await page.goto(`${base}/${p}`);
+    const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+    assert.ok(over <= 0, `${p || "home"} overflows by ${over}px`);
+  }
+});
+
+await test("works without JavaScript", async (page) => {
+  await page.goto(`${base}/`);
+  await page.click("text=Start from zero");
+  assert.ok((await page.locator(".step.learn h3 a").count()) > 0);
+  await page.goto(`${base}/build/`);
+  assert.ok(await page.isVisible("text=prebuilt paths for every goal and subject"));
+  await page.goto(`${base}/subjects/security/`);
+  assert.ok((await page.locator(".card h3 a").count()) > 0);
+}, { javaScriptEnabled: false });
+
+await test("WebAssembly failure points to the prebuilt path", async (page) => {
+  await page.route("**/*.wasm", (r) => r.abort());
+  await page.goto(`${base}/build/`);
+  await page.check('input[value="start-from-zero"]');
+  await page.click("#next");
+  await page.click("#next");
+  await page.waitForSelector("#result a[href*='/paths/start-from-zero/']");
+}, { allowErrors: true });
+
+await browser.close();
+if (failures.length) {
+  console.log(`\n${failures.length} failed`);
+  process.exit(1);
+}

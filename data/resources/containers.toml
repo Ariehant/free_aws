@@ -1,0 +1,159 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-eks-knowledge-badge-readiness-path"
+title = "Amazon EKS Knowledge Badge Readiness Path"
+url = "https://skillbuilder.aws/learning-plan/FRN6Z7KMRY/amazon-eks--knowledge-badge-readiness-path/393YRXJZWC"
+kind = "learning-plan"
+level = "intermediate"
+access = "unverified"
+services = ["Amazon EKS"]
+skills = ["eks-basics", "eks-operations"]
+outcomes = ["Prepare for the EKS knowledge assessment"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learning-plan/FRN6Z7KMRY/amazon-eks--knowledge-badge-readiness-path/393YRXJZWC"
+method = "search-index"
+supports = "Title and link only"
+
+[[resource]]
+id = "amazon-eks-security"
+title = "Amazon EKS Security"
+url = "https://skillbuilder.aws/learn/S7WEYE588V/amazon-eks-security/5YEKGYTDTF"
+kind = "course"
+level = "intermediate"
+access = "unverified"
+services = ["Amazon EKS"]
+skills = ["eks-operations"]
+outcomes = ["Secure access, workloads and networking in a cluster"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/S7WEYE588V/amazon-eks-security/5YEKGYTDTF"
+method = "search-index"
+supports = "Title and link only"
+
+[[resource]]
+id = "aws-fargate-getting-started"
+title = "AWS Fargate Getting Started"
+url = "https://skillbuilder.aws/learn/6QS9CM1V7K/aws-fargate-getting-started/EDX6V7B5YR"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS Fargate", "Amazon ECS"]
+skills = ["ecs-fargate", "container-basics"]
+outcomes = ["Explain how Fargate runs containers without servers"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/6QS9CM1V7K/aws-fargate-getting-started/EDX6V7B5YR"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "digital-classroom-running-containers-on-amazon-eks"
+title = "Digital Classroom: Running Containers on Amazon EKS"
+url = "https://skillbuilder.aws/learn/PNSX5WHV9G/digital-classroom--running-containers-on-amazon-elastic-kubernetes-service-amazon-eks/R4N7B4A63U"
+kind = "course"
+level = "intermediate"
+minutes = 1440
+access = "subscription"
+services = ["Amazon EKS", "Amazon ECR"]
+skills = ["eks-basics", "eks-operations"]
+outcomes = ["Build, secure, monitor and scale a cluster"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/PNSX5WHV9G/digital-classroom--running-containers-on-amazon-elastic-kubernetes-service-amazon-eks/R4N7B4A63U"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-amazon-eks-best-practices-guide"
+title = "Amazon EKS best practices guide"
+url = "https://docs.aws.amazon.com/eks/latest/best-practices/introduction.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon EKS"]
+skills = ["eks-operations"]
+outcomes = ["Check a cluster for security, scaling and upgrade risks"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/eks/latest/best-practices/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-creating-a-container-image-for-use-on-amazon-ecs"
+title = "Creating a container image for use on Amazon ECS"
+url = "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/create-container-image.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+own_account = true
+services = ["Amazon ECS", "Amazon ECR"]
+skills = ["container-basics"]
+outcomes = ["Build an image, run it locally and push it to a registry"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/create-container-image.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-amazon-eks"
+title = "Get started with Amazon EKS"
+url = "https://docs.aws.amazon.com/eks/latest/userguide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon EKS"]
+skills = ["eks-basics"]
+outcomes = ["Create a cluster and deploy a sample workload"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/eks/latest/userguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-learn-how-to-create-an-amazon-ecs-linux-task-for-fargate"
+title = "Learn how to create an Amazon ECS Linux task for Fargate"
+url = "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/getting-started-fargate.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon ECS", "AWS Fargate"]
+skills = ["ecs-fargate"]
+outcomes = ["Run a container service and remove it afterwards"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/getting-started-fargate.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-kubernetes-core-concepts"
+title = "Introduction to Kubernetes Core Concepts"
+url = "https://skillbuilder.aws/learn/U4Z3BPGK9Y/introduction-to-kubernetes-core-concepts/DZCQ4QTSJT"
+kind = "course"
+level = "beginner"
+access = "unverified"
+services = ["Amazon EKS"]
+skills = ["eks-basics"]
+outcomes = ["Explain pods, deployments and services"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/U4Z3BPGK9Y/introduction-to-kubernetes-core-concepts/DZCQ4QTSJT"
+method = "search-index"
+supports = "Title and link only"

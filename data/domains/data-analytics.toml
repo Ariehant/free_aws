@@ -1,0 +1,122 @@
+schema_version = 1
+
+[domain]
+id = "data-analytics"
+name = "Data engineering and analytics"
+order = 30
+group = "Data and AI"
+summary = "Collecting, preparing, querying and explaining data."
+aws_categories = ["Analytics", "Data Analytics", "Data"]
+keywords = ["analytics", "data lake", "glue", "athena", "redshift", "kinesis", "emr", "quicksight", "lake formation", "data engineer", "data engineering", "streaming", "opensearch", "msk"]
+
+[[skill]]
+id = "analytics-concepts"
+name = "Analytics concepts"
+area = "Concepts"
+level = "beginner"
+summary = "Batch, streaming, lakes and warehouses, and the questions each one answers."
+check = "sketch a pipeline from raw data to a decision"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "data-lake"
+name = "Building a data lake"
+area = "Lakes"
+level = "intermediate"
+summary = "Organising data in S3 and cataloguing it with AWS Glue."
+check = "turn raw files into partitioned, documented tables"
+requires = ["analytics-concepts", "s3-basics", "iam-basics"]
+
+[[skill]]
+id = "athena-sql"
+name = "Querying with Amazon Athena"
+area = "Lakes"
+level = "intermediate"
+summary = "Running SQL directly on files and keeping queries cheap."
+check = "cut the data a query scans by nine tenths"
+requires = ["data-lake"]
+
+[[skill]]
+id = "redshift"
+name = "Data warehousing with Amazon Redshift"
+area = "Warehousing"
+level = "intermediate"
+summary = "Modelling, loading and tuning a warehouse."
+check = "design tables for a set of reports and explain a slow query"
+requires = ["analytics-concepts"]
+
+[[skill]]
+id = "streaming-data"
+name = "Streaming data"
+area = "Streaming"
+level = "intermediate"
+summary = "Kinesis, managed Kafka and Flink."
+check = "process events as they arrive and handle late ones"
+requires = ["analytics-concepts"]
+
+[[skill]]
+id = "data-visualization"
+name = "Dashboards and reporting"
+area = "Reporting"
+level = "intermediate"
+summary = "Presenting data so that people act on it."
+check = "build a dashboard that answers one clear question"
+requires = ["analytics-concepts"]
+
+[[skill]]
+id = "data-platform"
+name = "Governed data platforms"
+area = "Platform"
+level = "advanced"
+summary = "Orchestration, quality, lineage and sharing across teams."
+check = "publish a data set that another team can trust"
+requires = ["data-lake", "athena-sql"]
+recommends = ["redshift", "step-functions"]
+
+[[project]]
+id = "open-data-story"
+title = "Tell a story with open data"
+level = "beginner"
+hours = 5
+cost = "local"
+skills = ["analytics-concepts"]
+brief = "Pick a public data set, ask one question and answer it with a chart."
+criteria = [
+  "States the question before the answer",
+  "The chart can be regenerated from raw data",
+  "Notes one limit of the data",
+]
+artifacts = ["Notebook", "One chart with a paragraph"]
+free_option = "The Registry of Open Data on AWS is public; analyse it on your computer."
+
+[[project]]
+id = "mini-lake"
+title = "Small data lake with SQL"
+level = "intermediate"
+hours = 12
+cost = "low-cost"
+skills = ["data-lake", "athena-sql"]
+brief = "Turn messy CSV files into partitioned tables and query them."
+criteria = [
+  "Data scanned per query is reported before and after",
+  "A bad file is quarantined, not loaded",
+  "The schema is documented",
+]
+artifacts = ["Transformation code", "Query cost comparison"]
+free_option = "Use DuckDB and Parquet files on your computer."
+
+[[project]]
+id = "trusted-data-product"
+title = "Trusted data product"
+level = "advanced"
+hours = 24
+cost = "billable"
+skills = ["data-platform"]
+brief = "Publish a daily data set with quality checks, lineage and access rules for a second team."
+criteria = [
+  "A failed check stops publication",
+  "Lineage shows every source",
+  "Access is granted by role",
+]
+artifacts = ["Pipeline code", "Data contract", "Quality report"]
+free_option = "Run an open-source orchestrator and quality tool locally."

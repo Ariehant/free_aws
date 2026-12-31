@@ -1,0 +1,194 @@
+schema_version = 1
+
+[[goal]]
+id = "start-from-zero"
+name = "Understand AWS from zero"
+kind = "start"
+summary = "No background needed. Learn what the cloud is, use an account safely and publish something small."
+skills = ["cloud-concepts", "aws-global-infrastructure", "aws-core-services", "aws-account-safety", "shared-responsibility", "billing-basics", "static-hosting"]
+
+[[goal]]
+id = "cloud-engineer"
+name = "Become a cloud engineer"
+kind = "become"
+summary = "Build, automate and run infrastructure on AWS."
+skills = ["ec2-auto-scaling", "vpc-design", "infrastructure-as-code", "ci-cd", "systems-manager", "monitoring-basics", "backup-recovery"]
+
+[[goal]]
+id = "solutions-architect"
+name = "Become a solutions architect"
+kind = "become"
+summary = "Design systems that are reliable, secure and affordable, and explain the trade-offs."
+skills = ["iam-policies", "vpc-design", "well-architected", "high-availability", "disaster-recovery", "cost-optimization", "event-driven", "relational-rds", "dynamodb-basics", "dns-cdn"]
+
+[[goal]]
+id = "developer"
+name = "Become a cloud developer"
+kind = "become"
+summary = "Write and ship applications that use AWS services well."
+skills = ["aws-cli-sdk", "api-gateway", "dynamodb-basics", "event-driven", "ci-cd", "user-auth", "monitoring-basics"]
+
+[[goal]]
+id = "devops-engineer"
+name = "Become a DevOps engineer"
+kind = "become"
+summary = "Automate delivery and keep systems observable and recoverable."
+skills = ["aws-cdk", "progressive-delivery", "ecs-fargate", "observability", "systems-manager"]
+
+[[goal]]
+id = "security-engineer"
+name = "Become a cloud security engineer"
+kind = "become"
+summary = "Control access, protect data, detect threats and respond to incidents."
+skills = ["iam-policies", "data-protection", "network-protection", "threat-detection", "incident-response", "security-architecture"]
+
+[[goal]]
+id = "network-engineer"
+name = "Become a cloud network engineer"
+kind = "become"
+summary = "Connect networks, offices and users to AWS and fix them when they break."
+skills = ["vpc-design", "hybrid-connectivity", "dns-cdn", "load-balancing", "network-troubleshooting"]
+
+[[goal]]
+id = "data-engineer"
+name = "Become a data engineer"
+kind = "become"
+summary = "Collect, organise and serve data other people can rely on."
+skills = ["data-lake", "athena-sql", "redshift", "streaming-data", "data-platform"]
+
+[[goal]]
+id = "ml-engineer"
+name = "Become a machine learning engineer"
+kind = "become"
+summary = "Train models and run them in production responsibly."
+skills = ["model-training", "model-deployment", "mlops", "responsible-ai"]
+
+[[goal]]
+id = "genai-developer"
+name = "Become a generative AI developer"
+kind = "become"
+summary = "Build grounded, tested applications on foundation models."
+skills = ["prompt-engineering", "bedrock-basics", "rag", "genai-agents", "genai-evaluation"]
+
+[[goal]]
+id = "robotics-engineer"
+name = "Become a cloud robotics engineer"
+kind = "become"
+summary = "Simulate, connect, deploy and operate robots with ROS 2 and AWS."
+skills = ["robot-connectivity", "robot-edge-deployment", "robot-simulation", "robot-fleet-operations"]
+
+[[goal]]
+id = "iot-engineer"
+name = "Become an IoT engineer"
+kind = "become"
+summary = "Connect devices securely and manage them at scale."
+skills = ["iot-core", "greengrass-edge", "iot-data", "iot-fleet-security"]
+
+[[goal]]
+id = "cloud-leader"
+name = "Lead cloud decisions"
+kind = "become"
+summary = "Judge value, risk and readiness without writing code."
+skills = ["cloud-business-value", "cloud-adoption", "ai-for-leaders", "billing-basics", "migration-strategies"]
+
+[[goal]]
+id = "research-computing"
+name = "Run research on AWS"
+kind = "become"
+summary = "Move simulations and large analyses from a lab machine to clusters and batch jobs."
+skills = ["aws-batch", "parallelcluster", "cost-visibility", "s3-lifecycle-security"]
+
+[[goal]]
+id = "build-website"
+name = "Build a website with sign-in"
+kind = "build"
+summary = "Publish a site, add user accounts and store each person's data."
+skills = ["static-hosting", "user-auth", "amplify-fullstack"]
+
+[[goal]]
+id = "build-serverless-api"
+name = "Build a serverless back end"
+kind = "build"
+summary = "An API, a database and background jobs with no servers to look after."
+skills = ["api-gateway", "dynamodb-basics", "event-driven", "serverless-production"]
+
+[[goal]]
+id = "build-ai-assistant"
+name = "Build an assistant that cites your documents"
+kind = "build"
+summary = "Question answering grounded in your own files, with sources."
+skills = ["prompt-engineering", "bedrock-basics", "rag"]
+
+[[goal]]
+id = "build-connected-robot"
+name = "Connect a robot to the cloud"
+kind = "build"
+summary = "Send telemetry from a ROS 2 robot and update its software remotely."
+skills = ["robot-connectivity", "robot-edge-deployment"]
+
+[[goal]]
+id = "build-robot-learning"
+name = "Train a robot in simulation"
+kind = "build"
+summary = "Generate experience in the cloud, train a policy and measure how it transfers."
+skills = ["robot-learning"]
+
+[[goal]]
+id = "build-data-dashboard"
+name = "Turn raw data into a dashboard"
+kind = "build"
+summary = "Store files, query them with SQL and present an answer."
+skills = ["data-lake", "athena-sql", "data-visualization"]
+
+[[goal]]
+id = "build-game-backend"
+name = "Build a multiplayer game back end"
+kind = "build"
+summary = "Sessions, inventories and leaderboards."
+skills = ["game-servers", "game-backend"]
+
+[[goal]]
+id = "build-video-platform"
+name = "Stream video"
+kind = "build"
+summary = "Turn uploads and live feeds into streams that play anywhere."
+skills = ["video-on-demand", "live-streaming"]
+
+[[goal]]
+id = "explore-quantum"
+name = "Explore quantum computing"
+kind = "build"
+summary = "Build circuits on a free local simulator before paying for hardware."
+skills = ["braket-basics", "quantum-hybrid"]
+
+[[goal]]
+id = "certify-cloud-practitioner"
+name = "Prepare for Cloud Practitioner"
+kind = "certify"
+summary = "Foundational certification covering cloud concepts, security, services and billing."
+skills = ["cloud-concepts", "aws-global-infrastructure", "aws-core-services", "shared-responsibility", "iam-basics", "billing-basics", "architecture-basics", "monitoring-basics", "migration-strategies"]
+finish = ["practice-set-clf-c02", "practice-exam-clf-c02"]
+
+[[goal]]
+id = "certify-ai-practitioner"
+name = "Prepare for AI Practitioner"
+kind = "certify"
+summary = "Foundational certification covering machine learning, generative AI and responsible use."
+skills = ["ml-concepts", "ai-services", "genai-concepts", "prompt-engineering", "bedrock-basics", "responsible-ai", "shared-responsibility"]
+finish = ["practice-set-aif-c01"]
+
+[[goal]]
+id = "certify-solutions-architect"
+name = "Prepare for Solutions Architect – Associate"
+kind = "certify"
+summary = "Designing secure, resilient, high-performing and cost-aware systems."
+skills = ["iam-policies", "well-architected", "high-availability", "ec2-auto-scaling", "vpc-design", "dns-cdn", "s3-lifecycle-security", "block-file-storage", "relational-rds", "dynamodb-basics", "event-driven", "data-protection", "cost-optimization", "backup-recovery"]
+finish = ["practice-set-saa-c03", "exam-prep-plan-saa-c03"]
+
+[[goal]]
+id = "certify-developer"
+name = "Prepare for Developer – Associate"
+kind = "certify"
+summary = "Developing, securing, deploying and troubleshooting applications."
+skills = ["aws-cli-sdk", "api-gateway", "event-driven", "step-functions", "dynamodb-basics", "user-auth", "data-protection", "ci-cd", "infrastructure-as-code", "observability"]
+finish = ["practice-set-dva-c03"]

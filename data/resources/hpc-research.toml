@@ -1,0 +1,87 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-elastic-fabric-adapter-for-ai-ml-and-hpc-workloads-on-amazon-ec2"
+title = "Elastic Fabric Adapter for AI/ML and HPC workloads on Amazon EC2"
+url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/efa.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Elastic Fabric Adapter"]
+skills = ["hpc-performance"]
+outcomes = ["Know when a faster network interface matters"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/efa.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-aws-batch-on-fargate"
+title = "Getting started with AWS Batch on Fargate"
+url = "https://docs.aws.amazon.com/batch/latest/userguide/getting-started-fargate.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Batch"]
+skills = ["aws-batch"]
+outcomes = ["Submit a container job and read its result"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/batch/latest/userguide/getting-started-fargate.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-high-performance-computing-lens"
+title = "High Performance Computing Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/high-performance-computing-lens/high-performance-computing-lens.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["hpc-concepts", "hpc-performance"]
+outcomes = ["Tell loosely and tightly coupled jobs apart"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/high-performance-computing-lens/high-performance-computing-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-running-your-first-job-on-aws-parallelcluster"
+title = "Running your first job on AWS ParallelCluster"
+url = "https://docs.aws.amazon.com/parallelcluster/latest/ug/tutorials-running-your-first-job-on-version-3.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS ParallelCluster"]
+skills = ["parallelcluster"]
+outcomes = ["Create a cluster, run a job and delete the cluster"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/parallelcluster/latest/ug/tutorials-running-your-first-job-on-version-3.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-fsx-for-lustre"
+title = "What is Amazon FSx for Lustre?"
+url = "https://docs.aws.amazon.com/fsx/latest/LustreGuide/what-is.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon FSx for Lustre"]
+skills = ["hpc-performance"]
+outcomes = ["Match a parallel file system to a job's data pattern"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/fsx/latest/LustreGuide/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"

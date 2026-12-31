@@ -1,0 +1,122 @@
+schema_version = 1
+
+[domain]
+id = "robotics"
+name = "Robotics"
+order = 41
+group = "Devices and physical systems"
+summary = "Using the cloud to simulate, connect, train and operate robots."
+aws_categories = ["Robotics"]
+keywords = ["robotics", "robot", "robots", "ros", "ros 2", "robomaker", "physical ai", "autonomous"]
+notice = "AWS RoboMaker, the dedicated robot simulation service, was retired on 10 September 2025. Paths here use current building blocks such as AWS Batch, EC2 GPU instances, IoT Core and Greengrass instead."
+
+[[skill]]
+id = "robotics-cloud-concepts"
+name = "Robots and the cloud"
+area = "Concepts"
+level = "beginner"
+summary = "What belongs on the robot, at the edge and in the cloud, and why latency decides."
+check = "split a robot system between robot, edge and cloud and justify it"
+requires = ["cloud-concepts"]
+
+[[skill]]
+id = "ros2-basics"
+name = "ROS 2 fundamentals"
+area = "Software"
+level = "beginner"
+summary = "Nodes, topics, services, actions and quality-of-service settings."
+check = "write two nodes that exchange messages and record them"
+requires = ["robotics-cloud-concepts"]
+
+[[skill]]
+id = "robot-connectivity"
+name = "Connecting robots to AWS"
+area = "Connectivity"
+level = "intermediate"
+summary = "Bridging ROS 2 data to AWS IoT Core without flooding the link."
+check = "send selected telemetry to the cloud and command a robot safely"
+requires = ["ros2-basics", "iot-core"]
+
+[[skill]]
+id = "robot-edge-deployment"
+name = "Deploying robot software"
+area = "Deployment"
+level = "intermediate"
+summary = "Packaging ROS 2 applications in containers and delivering them with Greengrass."
+check = "update software on a robot remotely and roll it back"
+requires = ["ros2-basics", "greengrass-edge", "container-basics"]
+
+[[skill]]
+id = "robot-simulation"
+name = "Robot simulation in the cloud"
+area = "Simulation"
+level = "advanced"
+summary = "Running many headless simulations in parallel and collecting results."
+check = "run a batch of scenarios and report pass rates"
+requires = ["ros2-basics", "container-basics", "ec2-basics", "aws-batch"]
+
+[[skill]]
+id = "robot-fleet-operations"
+name = "Operating a robot fleet"
+area = "Operations"
+level = "advanced"
+summary = "Monitoring, remote updates, incident data and safe degradation."
+check = "find out why one robot in twenty misbehaves"
+requires = ["robot-connectivity", "robot-edge-deployment", "iot-fleet-security", "monitoring-basics"]
+
+[[skill]]
+id = "robot-learning"
+name = "Training robot policies"
+area = "Learning"
+level = "advanced"
+summary = "Generating data in simulation, training on GPUs and checking transfer to hardware."
+check = "train a policy in simulation and measure the gap to reality"
+requires = ["robot-simulation", "model-training"]
+
+[[project]]
+id = "ros2-telemetry-bag"
+title = "Record and replay a robot"
+level = "beginner"
+hours = 6
+cost = "local"
+skills = ["ros2-basics"]
+brief = "Drive a simulated robot, record its topics and analyse the run."
+criteria = [
+  "Two custom nodes exchange messages",
+  "A recorded run replays identically",
+  "Path and speed are plotted from the recording",
+]
+artifacts = ["ROS 2 package", "Recording and plots"]
+free_option = "ROS 2, Gazebo and rosbag2 are open source and run locally."
+
+[[project]]
+id = "robot-cloud-bridge"
+title = "Robot-to-cloud telemetry bridge"
+level = "intermediate"
+hours = 16
+cost = "low-cost"
+skills = ["robot-connectivity", "robot-edge-deployment"]
+brief = "Stream pose, battery and faults from a simulated robot to the cloud and send back a safe stop command."
+criteria = [
+  "Bandwidth is measured and capped",
+  "The robot stays safe when the link drops",
+  "Software is updated remotely and rolled back",
+]
+artifacts = ["ROS 2 bridge package", "Link-loss test video", "Bandwidth report"]
+free_option = "Use a simulated robot and a local MQTT broker."
+
+[[project]]
+id = "simulation-regression"
+title = "Navigation regression suite in the cloud"
+level = "advanced"
+hours = 26
+cost = "billable"
+skills = ["robot-simulation"]
+brief = "Run hundreds of navigation scenarios in parallel for each code change and report regressions."
+criteria = [
+  "One command runs at least a hundred varied scenarios",
+  "A seeded bug is caught",
+  "Cost per run is reported and capped",
+]
+artifacts = ["Scenario generator", "Regression report", "Pipeline definition"]
+free_option = "Run a smaller set in parallel containers on your own machine."

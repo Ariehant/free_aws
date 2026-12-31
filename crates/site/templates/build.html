@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Build your path</h1>
+<p class="lead no-js">Building a personal path needs JavaScript. These work without it: <a href="{{ p.base }}/paths/">prebuilt paths for every goal and subject</a>.</p>
+<form id="builder" class="needs-js" novalidate>
+<div class="stage"><p id="where" aria-live="polite"></p><progress id="progress" max="6" value="1" aria-labelledby="where"></progress></div>
+<fieldset class="question"><legend tabindex="-1">What do you want to become or build?</legend>
+<p>Choose one, or several to combine them.</p>
+{% for (label, goals) in goals %}<fieldset class="group"><legend>{{ label }}</legend><div class="choices">
+{% for g in goals %}<label class="choice"><input type="checkbox" name="goal" value="{{ g.id }}"><span><b>{{ g.name }}</b><small>{{ g.summary }}</small></span></label>{% endfor %}
+</div></fieldset>{% endfor %}
+<div class="group pair"><div><label for="subject">Or a whole subject</label><select id="subject"><option value="">None</option>{% for d in domains %}<option value="{{ d.id }}">{{ d.name }}</option>{% endfor %}</select></div>
+<div><label for="subject-level">Up to level</label><select id="subject-level"><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option></select></div></div>
+</fieldset>
+<fieldset class="question"><legend tabindex="-1">How much have you used AWS?</legend>
+<p>This fills in the next question, where you can correct it.</p>
+<div class="choices">
+<label class="choice"><input type="radio" name="experience" value="none" checked><span><b>Never</b><small>Start me at the beginning.</small></span></label>
+<label class="choice"><input type="radio" name="experience" value="some"><span><b>A little</b><small>I know what the main services are for.</small></span></label>
+<label class="choice"><input type="radio" name="experience" value="work"><span><b>I use it at work</b><small>Skip the basics.</small></span></label>
+</div></fieldset>
+<fieldset class="question"><legend tabindex="-1">What can you already do?</legend>
+<p>Tick only what you could do today without looking it up. Ticked skills, and everything they build on, are left out of your path.</p>
+<div id="known"></div></fieldset>
+<fieldset class="question"><legend tabindex="-1">How much time do you have?</legend>
+<div class="pair"><div><label for="hours">Hours a week</label><input id="hours" type="number" min="0.5" max="80" step="0.5" value="5" inputmode="decimal"></div>
+<div><label for="weeks">Finish within, in weeks (optional)</label><input id="weeks" type="number" min="1" max="520" inputmode="numeric"></div></div></fieldset>
+<fieldset class="question"><legend tabindex="-1">Only free training, or paid too?</legend>
+<div class="choices">
+<label class="choice"><input type="radio" name="access" value="free-only" checked><span><b>Only free</b><small>If no confirmed free course teaches something, you will see what is missing.</small></span></label>
+<label class="choice"><input type="radio" name="access" value="any"><span><b>Paid is fine</b><small>Free still comes first when it is as good.</small></span></label>
+</div></fieldset>
+<fieldset class="question"><legend tabindex="-1">What is it for?</legend>
+<div class="choices">
+<label class="choice"><input type="radio" name="purpose" value="projects" checked><span><b>My own projects</b><small>More building, more hands-on labs.</small></span></label>
+<label class="choice"><input type="radio" name="purpose" value="employment"><span><b>A job</b><small>Projects you can show an employer.</small></span></label>
+<label class="choice"><input type="radio" name="purpose" value="certification"><span><b>A certification</b><small>Structured courses, then official exam preparation where we have it.</small></span></label>
+<label class="choice"><input type="radio" name="purpose" value="research"><span><b>Research</b><small>More documentation, fewer projects.</small></span></label>
+</div></fieldset>
+<p id="problem" role="alert"></p>
+<p class="actions"><button type="button" id="back">Back</button><button type="button" id="next" class="primary">Next</button><button id="create" class="primary">Create my path</button></p>
+</form>
+<section id="result" hidden></section>
+{% endblock %}

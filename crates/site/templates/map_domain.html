@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block main %}
+<p class="crumbs"><a href="{{ p.base }}/map/">Learning map</a></p>
+<h1>{{ p.title }}</h1>
+<p class="lead">{{ domain.summary }}</p>
+<p class="needs-js"><label for="map-domain">Jump to another subject</label> <select id="map-domain"><option value="">Choose</option>{% for d in domains %}<option value="{{ d.id }}">{{ d.name }}</option>{% endfor %}</select></p>
+<div class="graph-box" data-graph tabindex="0" role="region" aria-label="Skill map, scrolls sideways">{{ graph|safe }}</div>
+<ul class="legend"><li>Solid line: required first</li><li>Dashed line: helpful first</li><li>Dashed box: from another subject</li><li class="needs-js">Green: completed. Yellow: in progress. Plain: remaining</li></ul>
+<h2>The same map as a list</h2>
+<p>In an order that respects every prerequisite.</p>
+<ol>{% for s in skills %}<li><a href="{{ p.base }}/skills/{{ s.id }}/"><b>{{ s.name }}</b></a> ({{ s.level.label() }}). {{ s.summary }}</li>{% endfor %}</ol>
+{% if !leads_to.is_empty() %}<h2>Where these skills lead</h2>
+<ul>{% for (id, name, domain) in leads_to %}<li><a href="{{ p.base }}/skills/{{ id }}/">{{ name }}</a> <span class="fine">{{ domain }}</span></li>{% endfor %}</ul>{% endif %}
+<p><a href="{{ p.base }}/subjects/{{ domain.id }}/">Courses, paths and projects for {{ domain.name }}</a></p>
+{% endblock %}

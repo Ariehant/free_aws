@@ -1,0 +1,96 @@
+schema_version = 1
+
+[domain]
+id = "containers"
+name = "Containers"
+order = 15
+group = "Build and run"
+summary = "Packaging applications and running them on managed platforms."
+aws_categories = ["Containers"]
+keywords = ["container", "containers", "ecs", "eks", "fargate", "kubernetes", "docker", "ecr", "app2container"]
+
+[[skill]]
+id = "container-basics"
+name = "Container fundamentals"
+area = "Concepts"
+level = "beginner"
+summary = "Images, registries and why containers make software portable."
+check = "write a small image, run it and push it to a registry"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "ecs-fargate"
+name = "Amazon ECS and Fargate"
+area = "Orchestration"
+level = "intermediate"
+summary = "Running containers without managing servers."
+check = "run a service with health checks and roll out a new version"
+requires = ["container-basics", "vpc-basics", "iam-basics"]
+recommends = ["load-balancing"]
+
+[[skill]]
+id = "eks-basics"
+name = "Kubernetes on Amazon EKS"
+area = "Orchestration"
+level = "intermediate"
+summary = "Clusters, nodes, workloads and services on managed Kubernetes."
+check = "deploy a workload to a cluster and expose it"
+requires = ["container-basics", "vpc-basics", "iam-basics"]
+
+[[skill]]
+id = "eks-operations"
+name = "Operating Amazon EKS"
+area = "Operations"
+level = "advanced"
+summary = "Identity, scaling, upgrades and observability for clusters."
+check = "upgrade a cluster and scale nodes without downtime"
+requires = ["eks-basics", "iam-policies"]
+recommends = ["monitoring-basics"]
+
+[[project]]
+id = "containerize-app"
+title = "Containerise an application"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["container-basics"]
+brief = "Package an existing small web application as a lean image that runs the same everywhere."
+criteria = [
+  "Image runs as a non-root user",
+  "Rebuild without code changes uses the cache",
+  "Image size is reported and justified",
+]
+artifacts = ["Containerfile and README", "Image scan report"]
+free_option = "Docker or Podman on your computer is enough."
+
+[[project]]
+id = "fargate-service"
+title = "Two services on Fargate"
+level = "intermediate"
+hours = 10
+cost = "billable"
+skills = ["ecs-fargate"]
+brief = "Run a web service and a worker that share a queue, with a rolling update."
+criteria = [
+  "An update causes no failed requests",
+  "Each task has its own minimal role",
+  "Logs from both services are searchable",
+]
+artifacts = ["Infrastructure as code", "Update log"]
+free_option = "Use Docker Compose locally for the same two services."
+
+[[project]]
+id = "cluster-platform"
+title = "Small Kubernetes platform"
+level = "advanced"
+hours = 22
+cost = "billable"
+skills = ["eks-operations"]
+brief = "Build a cluster other people could deploy to: namespaces, quotas, scaling and an upgrade rehearsal."
+criteria = [
+  "A new team can deploy by following your guide",
+  "An upgrade finishes with workloads running",
+  "Pods receive credentials without stored keys",
+]
+artifacts = ["Platform guide", "Upgrade report"]
+free_option = "kind or k3d runs a real Kubernetes cluster on a laptop."

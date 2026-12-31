@@ -1,0 +1,347 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-kendra-getting-started"
+title = "Amazon Kendra Getting Started"
+url = "https://skillbuilder.aws/learn/K33HPDXZG1/amazon-kendra-getting-started/3FX91GJYHT"
+kind = "course"
+level = "beginner"
+minutes = 90
+access = "free"
+services = ["Amazon Kendra"]
+skills = ["ai-services"]
+outcomes = ["Describe managed enterprise search"]
+verified_on = "2026-12-31"
+status = "deprecated"
+status_note = "AWS listed Amazon Kendra as in maintenance on 30 June 2026. New customers cannot start using it."
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/general/latest/gr/maintenance_services.html"
+method = "official-page"
+supports = "Service status"
+
+[[resource]]
+id = "amazon-sagemaker-ai-getting-started"
+title = "Amazon SageMaker AI Getting Started"
+url = "https://skillbuilder.aws/learn/R9R8GZ9TJ1/amazon-sagemaker-ai-getting-started/HDQAT92WP2"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon SageMaker AI"]
+skills = ["sagemaker-basics"]
+outcomes = ["Describe the steps from notebook to deployed model"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "amazon-sagemaker-jumpstart-foundations"
+title = "Amazon SageMaker JumpStart Foundations"
+url = "https://skillbuilder.aws/learn/FXFTA818BY/amazon-sagemaker-jumpstart-foundations/JHCWA81C7B"
+kind = "course"
+level = "beginner"
+access = "unverified"
+services = ["Amazon SageMaker AI"]
+skills = ["model-deployment"]
+outcomes = ["Start from a published model instead of training one"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/FXFTA818BY/amazon-sagemaker-jumpstart-foundations/JHCWA81C7B"
+method = "search-index"
+supports = "Title and link only"
+
+[[resource]]
+id = "amazon-textract-getting-started"
+title = "Amazon Textract Getting Started"
+url = "https://skillbuilder.aws/learn/W2KFDZAWAK/amazon-textract-getting-started/ZVR1M8TBZW"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Textract"]
+skills = ["ai-services"]
+outcomes = ["Read text and tables from scanned documents"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "amazon-transcribe-getting-started"
+title = "Amazon Transcribe Getting Started"
+url = "https://skillbuilder.aws/learn/22AZF7ATPA/amazon-transcribe-getting-started/4SGMUYJC99"
+kind = "course"
+level = "beginner"
+minutes = 90
+access = "free"
+services = ["Amazon Transcribe"]
+skills = ["ai-services"]
+outcomes = ["Turn speech into text"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "aws-mlops-demonstrated"
+title = "AWS MLOps Demonstrated"
+url = "https://skillbuilder.aws/learn/JWNE2TPE6J/aws-mlops-demonstrated/FV55WQPV8G"
+kind = "assessment"
+level = "intermediate"
+minutes = 140
+access = "free"
+services = ["Amazon SageMaker AI"]
+skills = ["mlops", "model-deployment"]
+outcomes = ["Deploy, repair and monitor a model in a timed lab"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/JWNE2TPE6J/aws-mlops-demonstrated/FV55WQPV8G"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "building-language-models-on-aws"
+title = "Building Language Models on AWS"
+url = "https://skillbuilder.aws/learn/MRAJEZFMW7/building-language-models-on-aws/HC76V3KSK4"
+kind = "course"
+level = "advanced"
+minutes = 360
+access = "free"
+services = ["Amazon SageMaker AI"]
+skills = ["model-training"]
+prerequisites = ["genai-concepts"]
+outcomes = ["Plan data, distributed training and tuning for a language model"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/MRAJEZFMW7/building-language-models-on-aws/HC76V3KSK4"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025)"
+
+[[resource]]
+id = "docs-deploy-models-for-inference"
+title = "Deploy models for inference (Amazon SageMaker AI)"
+url = "https://docs.aws.amazon.com/sagemaker/latest/dg/deploy-model.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon SageMaker AI"]
+skills = ["model-deployment"]
+outcomes = ["Choose real-time, serverless, asynchronous or batch inference"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sagemaker/latest/dg/deploy-model.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-machine-learning-lens"
+title = "Machine Learning Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/machine-learning-lens.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["mlops", "responsible-ai"]
+outcomes = ["Review a machine learning system end to end"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/machine-learning-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-pipelines"
+title = "Pipelines (Amazon SageMaker AI)"
+url = "https://docs.aws.amazon.com/sagemaker/latest/dg/pipelines.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon SageMaker AI"]
+skills = ["mlops"]
+outcomes = ["Automate training, evaluation and registration"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sagemaker/latest/dg/pipelines.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-train-a-model-with-amazon-sagemaker"
+title = "Train a Model with Amazon SageMaker"
+url = "https://docs.aws.amazon.com/sagemaker/latest/dg/how-it-works-training.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon SageMaker AI"]
+skills = ["model-training"]
+outcomes = ["Describe a training job's inputs, outputs and cost drivers"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sagemaker/latest/dg/how-it-works-training.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-sagemaker-ai"
+title = "What is Amazon SageMaker AI?"
+url = "https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon SageMaker AI"]
+skills = ["sagemaker-basics"]
+outcomes = ["Find the right SageMaker AI feature for a task"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "fundamentals-of-machine-learning-and-artificial-intelligence"
+title = "Fundamentals of Machine Learning and Artificial Intelligence"
+url = "https://skillbuilder.aws/learn/16ASDUHF86/fundamentals-of-machine-learning-and-artificial-intelligence/M7JZCTA94N"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Bedrock", "Amazon Comprehend", "Amazon Polly"]
+skills = ["ml-concepts", "ai-services", "genai-concepts"]
+outcomes = ["Relate AI, machine learning, deep learning and generative AI", "Tell supervised, unsupervised and reinforcement learning apart"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/16ASDUHF86/fundamentals-of-machine-learning-and-artificial-intelligence/M7JZCTA94N"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "getting-started-with-amazon-comprehend"
+title = "Getting Started with Amazon Comprehend"
+url = "https://skillbuilder.aws/learn/UJP5BWF9QA/getting-started-with-amazon-comprehend/5RH7N6SY7G"
+kind = "course"
+level = "beginner"
+minutes = 90
+access = "free"
+services = ["Amazon Comprehend"]
+skills = ["ai-services"]
+outcomes = ["Extract sentiment and entities from text"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "machine-learning-essentials-for-business-and-technical-decision-makers"
+title = "Machine Learning Essentials for Business and Technical Decision Makers"
+url = "https://skillbuilder.aws/learn/BS7FAJ9AG5/machine-learning-essentials-for-business-and-technical-decision-makers/HF6GBX1XEM"
+kind = "course"
+level = "beginner"
+minutes = 90
+access = "free"
+skills = ["ml-concepts", "ai-for-leaders"]
+outcomes = ["Judge whether a business problem suits machine learning"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "no-code-machine-learning-and-generative-ai-on-aws"
+title = "No-Code Machine Learning and Generative AI on AWS"
+url = "https://skillbuilder.aws/learn/4RTW7WHS2J/nocode-machine-learning-and-generative-ai-on-aws/8P4Q7B56KF"
+kind = "course"
+level = "beginner"
+minutes = 330
+access = "free"
+services = ["Amazon SageMaker Canvas"]
+skills = ["sagemaker-basics", "ai-services"]
+outcomes = ["Build and assess a model without writing code"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "responsible-artificial-intelligence-practices"
+title = "Responsible Artificial Intelligence Practices"
+url = "https://skillbuilder.aws/learn/1H631ZWCTP/responsible-artificial-intelligence-practices/BN51NEFJNG"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Bedrock", "Amazon SageMaker AI"]
+skills = ["responsible-ai"]
+outcomes = ["Name the main dimensions of responsible AI and their trade-offs"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/1H631ZWCTP/responsible-artificial-intelligence-practices/BN51NEFJNG"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"

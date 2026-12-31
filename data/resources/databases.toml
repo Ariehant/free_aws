@@ -1,0 +1,141 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-rds-for-mariadb-getting-started"
+title = "Amazon RDS for MariaDB Getting Started"
+url = "https://skillbuilder.aws/learn/DAFQM637NV/amazon-rds-for-mariadb-getting-started/N2Z47FGXSE"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon RDS"]
+skills = ["relational-rds"]
+outcomes = ["Create and connect to a managed relational database"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/DAFQM637NV/amazon-rds-for-mariadb-getting-started/N2Z47FGXSE"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-best-practices-with-amazon-aurora"
+title = "Best practices with Amazon Aurora"
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.BestPractices.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Aurora"]
+skills = ["aurora-operations"]
+outcomes = ["Plan failover, connections and monitoring for Aurora"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.BestPractices.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-choosing-an-aws-database-service"
+title = "Choosing an AWS database service"
+url = "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/databases-on-aws-how-to-choose.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["Amazon RDS", "Amazon DynamoDB"]
+skills = ["database-choice", "purpose-built-databases"]
+outcomes = ["Shortlist a database from data shape, scale and query needs"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/databases-on-aws-how-to-choose.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-rds"
+title = "Getting started with Amazon RDS"
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_GettingStarted.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon RDS"]
+skills = ["relational-rds"]
+outcomes = ["Create a database, connect to it and delete it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_GettingStarted.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-dynamodb"
+title = "Getting started with DynamoDB"
+url = "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon DynamoDB"]
+skills = ["dynamodb-basics"]
+outcomes = ["Create a table, then write, read and query items"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-nosql-design-for-dynamodb"
+title = "NoSQL design for DynamoDB"
+url = "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-general-nosql-design.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon DynamoDB"]
+skills = ["dynamodb-modeling"]
+outcomes = ["Design keys and indexes from access patterns"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-general-nosql-design.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-aurora"
+title = "What is Amazon Aurora?"
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Aurora"]
+skills = ["aurora-operations"]
+outcomes = ["Explain how Aurora separates compute from storage"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-building-with-aws-databases"
+title = "Introduction to Building with AWS Databases"
+url = "https://skillbuilder.aws/learn/HYKKWEN9ZS/introduction-to-building-with-aws-databases/V7RVH2KY91"
+kind = "course"
+level = "beginner"
+minutes = 180
+access = "unverified"
+services = ["Amazon RDS", "Amazon DynamoDB", "Amazon Aurora"]
+skills = ["database-choice", "relational-rds", "dynamodb-basics"]
+outcomes = ["Match common data problems to a database type"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/HYKKWEN9ZS/introduction-to-building-with-aws-databases/V7RVH2KY91"
+method = "search-index"
+supports = "Title, duration and services. The access tier was not shown"

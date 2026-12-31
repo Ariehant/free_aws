@@ -1,0 +1,95 @@
+schema_version = 1
+
+[domain]
+id = "customer-engagement"
+name = "Contact centres and engagement"
+order = 51
+group = "Applications"
+summary = "Customer service, messaging and conversational interfaces."
+aws_categories = ["Business Applications", "Customer Engagement", "Contact Center"]
+keywords = ["amazon connect", "contact center", "contact centre", "lex", "chatbot", "customer engagement", "ses", "messaging", "call center"]
+notice = "AWS documentation now calls the service Amazon Connect Customer. Most courses still say Amazon Connect. Amazon Pinpoint has been retired."
+
+[[skill]]
+id = "connect-basics"
+name = "Amazon Connect basics"
+area = "Contact centre"
+level = "beginner"
+summary = "Queues, agents, hours and routing in a cloud contact centre."
+check = "describe how a call reaches the right person"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "connect-flows"
+name = "Contact flows and integration"
+area = "Contact centre"
+level = "intermediate"
+summary = "Designing flows that look up data and adapt."
+check = "build a flow that recognises a caller and has a way out to a person"
+requires = ["connect-basics", "lambda-basics"]
+
+[[skill]]
+id = "conversational-ai"
+name = "Conversational interfaces"
+area = "Automation"
+level = "intermediate"
+summary = "Voice and text bots with Amazon Lex."
+check = "build a bot that recovers from being misunderstood"
+requires = ["connect-basics"]
+
+[[skill]]
+id = "connect-analytics"
+name = "Contact centre analytics and AI"
+area = "Automation"
+level = "advanced"
+summary = "Improving service with transcripts, summaries and forecasts."
+check = "find the main reason people call back"
+requires = ["connect-flows", "conversational-ai"]
+
+[[project]]
+id = "call-journey"
+title = "Design a caller journey"
+level = "beginner"
+hours = 3
+cost = "local"
+skills = ["connect-basics"]
+brief = "Map how a caller gets help at a small clinic, including when things go wrong."
+criteria = [
+  "Reaching a person takes no more than two choices",
+  "Out-of-hours is covered",
+  "Tested by reading it aloud with someone",
+]
+artifacts = ["Flow diagram", "Script"]
+free_option = "A paper and role-play exercise."
+
+[[project]]
+id = "booking-bot"
+title = "Appointment bot"
+level = "intermediate"
+hours = 12
+cost = "low-cost"
+skills = ["conversational-ai", "connect-flows"]
+brief = "Build a bot that books appointments and hands over when it is unsure."
+criteria = [
+  "Handles a changed mind in mid-conversation",
+  "Hands over with context after two failures",
+  "Includes a test set of real phrasings",
+]
+artifacts = ["Bot definition", "Conversation tests"]
+free_option = "Prototype the dialogue with an open-source bot framework."
+
+[[project]]
+id = "service-insights"
+title = "Service insights report"
+level = "advanced"
+hours = 16
+cost = "low-cost"
+skills = ["connect-analytics"]
+brief = "Analyse contact transcripts and propose one change with an estimated effect."
+criteria = [
+  "Personal data is removed first",
+  "Findings are backed by counts",
+  "The proposed change can be tested",
+]
+artifacts = ["Analysis code", "One-page proposal"]
+free_option = "Use synthetic transcripts and open-source text analysis."

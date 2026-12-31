@@ -1,0 +1,113 @@
+schema_version = 1
+
+[domain]
+id = "foundations"
+name = "Cloud foundations"
+order = 1
+group = "Start here"
+summary = "What the cloud is, how AWS is organised, and how to use an account without a surprise bill."
+aws_categories = ["AWS Cloud", "Cloud Essentials", "Cloud Foundations"]
+keywords = ["cloud practitioner", "cloud essentials", "technical essentials", "cloud foundations", "cloud quest", "getting started with aws"]
+
+[[skill]]
+id = "cloud-concepts"
+name = "Cloud concepts"
+area = "Concepts"
+level = "beginner"
+summary = "Why organisations rent computing instead of owning it, and what that changes."
+check = "explain on-demand computing, elasticity and pay-as-you-go to a friend"
+
+[[skill]]
+id = "aws-global-infrastructure"
+name = "Regions and Availability Zones"
+area = "Concepts"
+level = "beginner"
+summary = "How AWS spreads data centres around the world and why it matters for speed and reliability."
+check = "choose a Region for an application and say why"
+requires = ["cloud-concepts"]
+
+[[skill]]
+id = "aws-core-services"
+name = "Core AWS services"
+area = "Services"
+level = "beginner"
+summary = "The handful of compute, storage, database and networking services most systems are built from."
+check = "match a simple need, such as storing files, to the right AWS service"
+requires = ["cloud-concepts"]
+
+[[skill]]
+id = "aws-account-safety"
+name = "Safe account setup"
+area = "Account"
+level = "beginner"
+summary = "Protecting the root user, turning on multi-factor sign-in and setting a budget before building anything."
+check = "set up an account with MFA and a budget alert, and close it again"
+requires = ["cloud-concepts"]
+related = ["billing-basics", "iam-basics"]
+
+[[skill]]
+id = "aws-cli-sdk"
+name = "Automating with the CLI and SDKs"
+area = "Tools"
+level = "intermediate"
+summary = "Driving AWS from a terminal or a program instead of clicking in the console."
+check = "list and change resources from a script using short-lived credentials"
+requires = ["aws-core-services", "aws-account-safety"]
+
+[[skill]]
+id = "service-selection"
+name = "Choosing between services"
+area = "Decisions"
+level = "advanced"
+summary = "Comparing services that overlap, by operations effort, cost, limits and fit."
+check = "defend a choice between containers, functions and servers for a given workload"
+requires = ["aws-core-services"]
+recommends = ["well-architected"]
+
+[[project]]
+id = "cloud-explainer"
+title = "Explain the cloud with your own example"
+level = "beginner"
+hours = 3
+cost = "local"
+skills = ["cloud-concepts", "aws-core-services"]
+brief = "Pick a business you know and describe, on one page, what it could move to the cloud and what it should not."
+criteria = [
+  "Names at least four AWS services and the need each one meets",
+  "Explains one benefit and one risk in plain language",
+  "Someone without a technical background can follow it",
+]
+artifacts = ["One-page write-up in a public repository", "A simple diagram"]
+free_option = "Needs only a text editor and a free drawing tool."
+
+[[project]]
+id = "account-guardrails"
+title = "Scripted account health check"
+level = "intermediate"
+hours = 5
+cost = "low-cost"
+skills = ["aws-cli-sdk", "aws-account-safety"]
+brief = "Write a script that lists what exists in an account and flags missing safety settings."
+criteria = [
+  "Reports whether root MFA and a budget are present",
+  "Lists running resources in every enabled Region",
+  "Uses temporary credentials and stores no keys",
+]
+artifacts = ["Script with a README", "Example output with account numbers removed"]
+free_option = "Point the script at an open-source AWS emulator running on your computer."
+
+[[project]]
+id = "service-decision-record"
+title = "Service decision records"
+level = "advanced"
+hours = 6
+cost = "local"
+skills = ["service-selection"]
+brief = "Take one application and write three short decision records comparing AWS options for compute, data and integration."
+criteria = [
+  "Each record compares at least two options",
+  "Each states what would change the decision",
+  "Costs come from the public pricing pages, with dates",
+]
+artifacts = ["Three decision records in Markdown"]
+free_option = "Pricing and documentation pages are public; no account needed."

@@ -1,0 +1,156 @@
+schema_version = 1
+
+[[resource]]
+id = "designing-landing-zone-architectures-with-aws-control-tower"
+title = "Designing Landing Zone Architectures with AWS Control Tower"
+url = "https://skillbuilder.aws/learn/F3FJMAK3DW/designing-landing-zone-architectures-with-aws-control-tower/PGWSRNWBCB"
+kind = "course"
+level = "intermediate"
+minutes = 120
+access = "free"
+services = ["AWS Control Tower", "AWS Organizations"]
+skills = ["multi-account"]
+outcomes = ["Plan a multi-account setup with guardrails"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/F3FJMAK3DW/designing-landing-zone-architectures-with-aws-control-tower/PGWSRNWBCB"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-application-signals"
+title = "Application Signals (Amazon CloudWatch)"
+url = "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Application-Monitoring-Sections.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon CloudWatch"]
+skills = ["observability"]
+outcomes = ["Set service-level objectives and follow a request"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Application-Monitoring-Sections.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-aws-cloudtrail-tutorials"
+title = "Getting started with AWS CloudTrail tutorials"
+url = "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-tutorial.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS CloudTrail"]
+skills = ["audit-config"]
+outcomes = ["Find who changed a resource and keep a lasting record"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-tutorial.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-aws-config"
+title = "Getting Started with AWS Config"
+url = "https://docs.aws.amazon.com/config/latest/developerguide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Config"]
+skills = ["audit-config"]
+outcomes = ["Record configuration history and check it against rules"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/config/latest/developerguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-cloudwatch-automatic-dashboards"
+title = "Getting started with CloudWatch automatic dashboards (Amazon CloudWatch)"
+url = "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GettingStarted.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["Amazon CloudWatch"]
+skills = ["monitoring-basics"]
+outcomes = ["Read the automatic dashboards for a running service"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GettingStarted.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-organizing-your-aws-environment-using-multiple-accounts"
+title = "Organizing Your AWS Environment Using Multiple Accounts"
+url = "https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment/organizing-your-aws-environment.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Organizations"]
+skills = ["multi-account"]
+outcomes = ["Group accounts by purpose and apply policies to each group"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment/organizing-your-aws-environment.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-systems-manager"
+title = "What is AWS Systems Manager?"
+url = "https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Systems Manager"]
+skills = ["systems-manager", "ec2-fleet-operations"]
+outcomes = ["Choose the right tool for access, patching and commands"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-x-ray"
+title = "What is AWS X-Ray?"
+url = "https://docs.aws.amazon.com/xray/latest/devguide/aws-xray.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS X-Ray"]
+skills = ["observability"]
+outcomes = ["Trace a slow request through its services"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/xray/latest/devguide/aws-xray.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "practice-set-soa-c03"
+title = "Official Practice Question Set: AWS Certified CloudOps Engineer - Associate (SOA-C03)"
+url = "https://skillbuilder.aws/learn/P9D6ZEQPZD/official-practice-question-set-aws-certified--cloudops-engineer--associate-soac03--english/GSPTRV2VHG"
+kind = "assessment"
+level = "intermediate"
+access = "free"
+skills = ["systems-manager", "monitoring-basics", "audit-config"]
+outcomes = ["Check readiness for SOA-C03 with 20 AWS-written questions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/P9D6ZEQPZD/official-practice-question-set-aws-certified--cloudops-engineer--associate-soac03--english/GSPTRV2VHG"
+method = "search-index"
+supports = "Title, question count and free access"

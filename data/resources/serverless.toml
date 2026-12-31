@@ -1,0 +1,217 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-eventbridge-getting-started"
+title = "Amazon EventBridge Getting Started"
+url = "https://skillbuilder.aws/learn/QBTNWPXSFX/amazon-eventbridge-getting-started/PU6QRQ25YH"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon EventBridge"]
+skills = ["event-driven"]
+outcomes = ["Route events between services with rules"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "aws-lambda-foundations"
+title = "AWS Lambda Foundations"
+url = "https://skillbuilder.aws/learn/XHRS91KKK6/aws-lambda-foundations/R85JRN3APC"
+kind = "course"
+level = "beginner"
+minutes = 120
+access = "free"
+services = ["AWS Lambda"]
+skills = ["lambda-basics"]
+outcomes = ["Write, configure, test and monitor a function"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/XHRS91KKK6/aws-lambda-foundations/R85JRN3APC"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "aws-step-functions-getting-started"
+title = "AWS Step Functions Getting Started"
+url = "https://skillbuilder.aws/learn/SY1NNBTJQY/aws-step-functions-getting-started/FJC6CZYSA7"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "unverified"
+services = ["AWS Step Functions"]
+skills = ["step-functions"]
+outcomes = ["Recognise problems a managed workflow solves"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/SY1NNBTJQY/aws-step-functions-getting-started/FJC6CZYSA7"
+method = "search-index"
+supports = "Title and duration. The access tier was not shown"
+
+[[resource]]
+id = "docs-best-practices-for-working-with-aws-lambda-event-functions"
+title = "Best practices for working with AWS Lambda Event Functions"
+url = "https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Lambda"]
+skills = ["serverless-production"]
+outcomes = ["Make functions safe to retry and quick to start"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-create-your-first-lambda-function"
+title = "Create your first Lambda function"
+url = "https://docs.aws.amazon.com/lambda/latest/dg/getting-started.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+own_account = true
+services = ["AWS Lambda"]
+skills = ["lambda-basics"]
+outcomes = ["Create, invoke and delete a first function"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/lambda/latest/dg/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-learn-how-to-get-started-with-step-functions"
+title = "Learn how to get started with Step Functions (AWS Step Functions)"
+url = "https://docs.aws.amazon.com/step-functions/latest/dg/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Step Functions"]
+skills = ["step-functions"]
+outcomes = ["Build and run a small state machine"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/step-functions/latest/dg/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-serverless-applications-lens"
+title = "Serverless Applications Lens (AWS Well-Architected Framework)"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/welcome.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Lambda", "Amazon API Gateway"]
+skills = ["serverless-production"]
+outcomes = ["Review a serverless design for production"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/serverless-applications-lens/welcome.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-tutorial-create-a-crud-http-api-with-lambda-and-dynamodb"
+title = "Tutorial: Create a CRUD HTTP API with Lambda and DynamoDB"
+url = "https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-dynamo-db.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon API Gateway", "AWS Lambda", "Amazon DynamoDB"]
+skills = ["api-gateway", "dynamodb-basics"]
+outcomes = ["Build a create, read, update and delete API"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-dynamo-db.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-eventbridge"
+title = "What Is Amazon EventBridge?"
+url = "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon EventBridge"]
+skills = ["event-driven"]
+outcomes = ["Explain event buses, rules and targets"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "lab-building-serverless-workflows-with-aws-step-functions"
+title = "Lab: Building Serverless Workflows with AWS Step Functions"
+url = "https://skillbuilder.aws/learn/NF4MQD5WQ5/lab--building-serverless-workflows-with-aws-step-functions/QHYHGBEZT5"
+kind = "lab"
+level = "intermediate"
+access = "unverified"
+services = ["AWS Step Functions"]
+skills = ["step-functions"]
+outcomes = ["Build a workflow with branching and retries"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/NF4MQD5WQ5/lab--building-serverless-workflows-with-aws-step-functions/QHYHGBEZT5"
+method = "search-index"
+supports = "Title and link only"
+
+[[resource]]
+id = "practice-set-dva-c02"
+title = "Official Practice Question Set: AWS Certified Developer - Associate (DVA-C02)"
+url = "https://skillbuilder.aws/learn/VHBKSAVY53/official-practice-question-set-aws-certified-developer--associate-dvac02--english/7YG88KA9XK"
+kind = "assessment"
+level = "intermediate"
+access = "free"
+skills = ["event-driven"]
+outcomes = ["Practise for the previous version of the exam"]
+verified_on = "2026-12-31"
+status = "deprecated"
+status_note = "AWS retired this set on 1 December 2026 and replaced it with the DVA-C03 version."
+replaced_by = "practice-set-dva-c03"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/VHBKSAVY53/official-practice-question-set-aws-certified-developer--associate-dvac02--english/7YG88KA9XK"
+method = "search-index"
+supports = "Title, free access and retirement notice"
+
+[[resource]]
+id = "practice-set-dva-c03"
+title = "Official Practice Question Set: AWS Certified Developer - Associate (DVA-C03)"
+url = "https://skillbuilder.aws/learn/4WRYWST71V/official-practice-question-set-aws-certified-developerassociate-dvac03--english/2KZERPHP4Y"
+kind = "assessment"
+level = "intermediate"
+access = "free"
+skills = ["event-driven", "ci-cd", "api-gateway"]
+outcomes = ["Check readiness for DVA-C03 with 20 AWS-written questions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/4WRYWST71V/official-practice-question-set-aws-certified-developerassociate-dvac03--english/2KZERPHP4Y"
+method = "search-index"
+supports = "Title, question count and free access"

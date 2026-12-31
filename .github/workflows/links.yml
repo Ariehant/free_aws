@@ -1,0 +1,20 @@
+name: Check catalog links
+
+# Reports only, and only when a person starts it. Requests documentation pages
+# alone; see docs/DATA_SOURCING.md for why Skill Builder is never crawled.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - run: rustup show
+      - run: cargo catalog check-links --delay 3
+      - if: always()
+        run: cargo catalog validate --verbose

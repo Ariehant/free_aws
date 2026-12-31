@@ -1,0 +1,109 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-for-sap-fundamentals"
+title = "AWS for SAP Fundamentals"
+url = "https://skillbuilder.aws/learn/EWES368AU8/aws-for-sap-fundamentals/2NEKS1VP7V"
+kind = "course"
+level = "beginner"
+minutes = 45
+access = "free"
+services = ["SAP on AWS"]
+skills = ["sap-on-aws", "enterprise-concepts"]
+outcomes = ["Describe SAP adoption, licensing and support on AWS"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/EWES368AU8/aws-for-sap-fundamentals/2NEKS1VP7V"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-general-sap-guides"
+title = "General SAP guides"
+url = "https://docs.aws.amazon.com/sap/latest/general/welcome.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["SAP on AWS"]
+skills = ["sap-on-aws"]
+outcomes = ["Find the planning guides for an SAP deployment"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sap/latest/general/welcome.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-fsx-for-windows-file-server"
+title = "Getting started with Amazon FSx for Windows File Server"
+url = "https://docs.aws.amazon.com/fsx/latest/WindowsGuide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon FSx for Windows File Server"]
+skills = ["windows-workloads"]
+outcomes = ["Create a Windows file share and connect to it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/fsx/latest/WindowsGuide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-resilience-lifecycle-framework"
+title = "Resilience lifecycle framework"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/resilience-lifecycle-framework/introduction.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["enterprise-resilience"]
+outcomes = ["Set, test and revisit resilience goals"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/resilience-lifecycle-framework/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-sap-lens"
+title = "SAP Lens (AWS Well-Architected Framework)"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/sap-lens/sap-lens.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["SAP on AWS"]
+skills = ["sap-on-aws", "enterprise-resilience"]
+outcomes = ["Review an SAP design for resilience and cost"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/sap-lens/sap-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "salesforce-on-aws-from-basics-to-business-innovation"
+title = "Salesforce on AWS: From Basics to Business Innovation"
+url = "https://skillbuilder.aws/learn/XM51CN4MKQ/salesforce-on-aws--from-basics-to-business-innovation/RFTAYJRBUJ"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+skills = ["enterprise-concepts"]
+outcomes = ["Describe ways to connect Salesforce data with AWS"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"

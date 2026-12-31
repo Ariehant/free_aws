@@ -1,0 +1,176 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-s3-essentials-beyond-the-basics"
+title = "Amazon S3 Essentials: Beyond the Basics"
+url = "https://skillbuilder.aws/learn/CD3WUQ3YAW/amazon-simple-storage-service-amazon-s3-essentials--beyond-the-basics/7ZDDN3CH5G"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon S3"]
+skills = ["s3-basics", "s3-lifecycle-security"]
+outcomes = ["Store objects and block public access", "Protect data in a bucket"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/CD3WUQ3YAW/amazon-simple-storage-service-amazon-s3-essentials--beyond-the-basics/7ZDDN3CH5G"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-best-practices-design-patterns-optimizing-amazon-s3-performance"
+title = "Best practices design patterns: optimizing Amazon S3 performance"
+url = "https://docs.aws.amazon.com/AmazonS3/latest/userguide/optimizing-performance.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon S3"]
+skills = ["storage-architecture"]
+outcomes = ["Design request patterns for high throughput"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonS3/latest/userguide/optimizing-performance.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-choosing-an-aws-storage-service"
+title = "Choosing an AWS storage service"
+url = "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon S3", "Amazon EBS", "Amazon EFS"]
+skills = ["storage-architecture"]
+outcomes = ["Choose storage by access pattern, not by habit"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-efs"
+title = "Getting started with Amazon EFS"
+url = "https://docs.aws.amazon.com/efs/latest/ug/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon EFS"]
+skills = ["block-file-storage"]
+outcomes = ["Mount a shared file system on a server"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/efs/latest/ug/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-s3"
+title = "Getting started with Amazon S3"
+url = "https://docs.aws.amazon.com/AmazonS3/latest/userguide/GetStartedWithS3.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+own_account = true
+services = ["Amazon S3"]
+skills = ["s3-basics"]
+outcomes = ["Create a bucket, store an object and clean up"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonS3/latest/userguide/GetStartedWithS3.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-aws-backup"
+title = "Getting started with AWS Backup"
+url = "https://docs.aws.amazon.com/aws-backup/latest/devguide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Backup"]
+skills = ["backup-recovery"]
+outcomes = ["Schedule a backup and restore from it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/aws-backup/latest/devguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-security-best-practices-for-amazon-s3"
+title = "Security best practices for Amazon S3"
+url = "https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon S3"]
+skills = ["s3-lifecycle-security"]
+outcomes = ["Check a bucket against AWS's recommended controls"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-elastic-block-store"
+title = "What is Amazon Elastic Block Store?"
+url = "https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon EBS"]
+skills = ["block-file-storage"]
+outcomes = ["Explain volumes and snapshots"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-amazon-elastic-block-store-amazon-ebs"
+title = "Introduction to Amazon Elastic Block Store (Amazon EBS)"
+url = "https://skillbuilder.aws/learn/AXCECK7PYG/introduction-to-amazon-elastic-block-store-amazon-ebs/53W32E6ZT3"
+kind = "lab"
+level = "beginner"
+minutes = 60
+access = "subscription"
+services = ["Amazon EBS"]
+skills = ["block-file-storage"]
+outcomes = ["Attach, snapshot and resize a volume"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/AXCECK7PYG/introduction-to-amazon-elastic-block-store-amazon-ebs/53W32E6ZT3"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "introduction-to-amazon-simple-storage-service-s3"
+title = "Introduction to Amazon Simple Storage Service (S3)"
+url = "https://skillbuilder.aws/learn/R54NZHEX5K/introduction-to-amazon-simple-storage-service-s3/SKTY8SPYDX"
+kind = "lab"
+level = "beginner"
+access = "free"
+services = ["Amazon S3"]
+skills = ["s3-basics"]
+outcomes = ["Create a bucket, control access to it and turn on versioning"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/R54NZHEX5K/introduction-to-amazon-simple-storage-service-s3/SKTY8SPYDX"
+method = "search-index"
+supports = "Title, level and free access. No duration was shown"

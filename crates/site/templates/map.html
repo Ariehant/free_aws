@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Learning map</h1>
+<p class="lead">Every subject rests on others. Open one to see its skills and what each needs first.</p>
+{% for (group, list) in groups %}<section><h2>{{ group }}</h2><ul class="cards">
+{% for d in list %}<li class="card"><h3><a href="{{ p.base }}/map/{{ d.id }}/">{{ d.name }}</a></h3><p>{{ d.summary }}</p>
+<p class="fine">{% if d.builds_on.is_empty() %}Needs nothing first.{% else %}Builds on {% for (id, name) in d.builds_on %}{% if !loop.first %}, {% endif %}<a href="{{ p.base }}/map/{{ id }}/">{{ name }}</a>{% endfor %}.{% endif %}
+{% if !d.leads_to.is_empty() %}Leads to {% for (id, name) in d.leads_to %}{% if !loop.first %}, {% endif %}<a href="{{ p.base }}/map/{{ id }}/">{{ name }}</a>{% endfor %}.{% endif %}</p></li>{% endfor %}
+</ul></section>{% endfor %}
+{% endblock %}

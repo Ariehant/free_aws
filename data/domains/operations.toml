@@ -1,0 +1,104 @@
+schema_version = 1
+
+[domain]
+id = "operations"
+name = "Operations and governance"
+order = 17
+group = "Build and run"
+summary = "Seeing what is happening, keeping it in order and staying in control of many accounts."
+aws_categories = ["Management & Governance", "Management and Governance", "Cloud Operations"]
+keywords = ["cloudwatch", "cloudtrail", "systems manager", "control tower", "organizations", "observability", "cloud operations", "cloudops", "sysops", "governance", "aws config", "monitoring"]
+
+[[skill]]
+id = "monitoring-basics"
+name = "Monitoring with CloudWatch"
+area = "Observability"
+level = "beginner"
+summary = "Metrics, logs, dashboards and alarms."
+check = "create an alarm that would wake you only when it matters"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "systems-manager"
+name = "Managing servers with Systems Manager"
+area = "Operations"
+level = "intermediate"
+summary = "Patching, remote access and automation without SSH."
+check = "patch and run a command on servers without opening a port"
+requires = ["ec2-basics", "iam-basics"]
+
+[[skill]]
+id = "audit-config"
+name = "Audit and configuration history"
+area = "Governance"
+level = "intermediate"
+summary = "Knowing who did what with CloudTrail and what changed with AWS Config."
+check = "find who changed a resource and when"
+requires = ["iam-basics"]
+recommends = ["monitoring-basics"]
+
+[[skill]]
+id = "observability"
+name = "Observability and tracing"
+area = "Observability"
+level = "advanced"
+summary = "Connecting metrics, logs and traces to explain unfamiliar failures."
+check = "follow one slow request across three services"
+requires = ["monitoring-basics", "lambda-basics"]
+
+[[skill]]
+id = "multi-account"
+name = "Governing many accounts"
+area = "Governance"
+level = "advanced"
+summary = "Organizations, Control Tower and guardrails."
+check = "design an account structure with preventive and detective controls"
+requires = ["iam-policies", "audit-config"]
+
+[[project]]
+id = "useful-dashboard"
+title = "One useful dashboard"
+level = "beginner"
+hours = 4
+cost = "low-cost"
+skills = ["monitoring-basics"]
+brief = "Monitor a small service with one dashboard and two alarms, and justify every chart."
+criteria = [
+  "Each chart answers a stated question",
+  "An alarm is tested end to end",
+  "Nothing on the dashboard is decorative",
+]
+artifacts = ["Dashboard definition", "Alarm test note"]
+free_option = "Use Prometheus and Grafana in containers."
+
+[[project]]
+id = "compliance-watch"
+title = "Detect and fix risky changes"
+level = "intermediate"
+hours = 10
+cost = "low-cost"
+skills = ["audit-config", "systems-manager"]
+brief = "Detect a risky configuration change, report who made it and correct it."
+criteria = [
+  "A test change is detected and attributed",
+  "The fix is automatic and logged",
+  "False alarms are discussed",
+]
+artifacts = ["Rule and remediation code", "Incident timeline"]
+free_option = "Write the rule as a policy check that scans templates locally."
+
+[[project]]
+id = "landing-zone"
+title = "Multi-account landing zone design"
+level = "advanced"
+hours = 18
+cost = "local"
+skills = ["multi-account"]
+brief = "Design accounts, controls, logging and access for a company with four teams."
+criteria = [
+  "Every control says what risk it reduces",
+  "Break-glass access is covered",
+  "A new team can be added by a documented process",
+]
+artifacts = ["Design document", "Policy files that pass a linter"]
+free_option = "A design and policy exercise; policies can be tested with open-source linters."

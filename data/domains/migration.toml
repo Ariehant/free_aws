@@ -1,0 +1,95 @@
+schema_version = 1
+
+[domain]
+id = "migration"
+name = "Migration and modernisation"
+order = 19
+group = "Build and run"
+summary = "Moving existing systems to AWS and improving them on the way."
+aws_categories = ["Migration & Transfer", "Migration and Transfer", "Migration & Modernization"]
+keywords = ["migration", "migrate", "migrating", "modernization", "modernize", "application migration service", "dms", "mainframe"]
+notice = "AWS Application Migration Service is now called AWS Transform MGN, and AWS Migration Hub no longer takes new customers."
+
+[[skill]]
+id = "migration-strategies"
+name = "Migration strategies"
+area = "Planning"
+level = "beginner"
+summary = "The seven common approaches, from retire to refactor."
+check = "sort ten applications into strategies and defend each"
+requires = ["cloud-concepts"]
+
+[[skill]]
+id = "migration-assessment"
+name = "Assessing a portfolio"
+area = "Planning"
+level = "intermediate"
+summary = "Discovering what exists, what depends on what, and the business case."
+check = "produce a dependency map and first migration wave"
+requires = ["migration-strategies", "aws-core-services"]
+
+[[skill]]
+id = "server-db-migration"
+name = "Moving servers and databases"
+area = "Execution"
+level = "intermediate"
+summary = "Application Migration Service and Database Migration Service."
+check = "move a database with little downtime and check the result"
+requires = ["migration-assessment", "relational-rds", "ec2-basics"]
+
+[[skill]]
+id = "modernization"
+name = "Modernising applications"
+area = "Execution"
+level = "advanced"
+summary = "Splitting monoliths and adopting containers, functions and managed data."
+check = "plan how to extract one service from a monolith safely"
+requires = ["server-db-migration", "container-basics", "lambda-basics"]
+
+[[project]]
+id = "portfolio-sort"
+title = "Sort an application portfolio"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["migration-strategies"]
+brief = "Take a list of twelve fictional applications and assign each a strategy."
+criteria = [
+  "Every choice has a one-line reason",
+  "At least one application is retired",
+  "Lists the facts still missing",
+]
+artifacts = ["Portfolio table", "Decision tree"]
+free_option = "A paper exercise."
+
+[[project]]
+id = "database-move"
+title = "Move a live database"
+level = "intermediate"
+hours = 10
+cost = "billable"
+skills = ["server-db-migration"]
+brief = "Migrate a running database while an application keeps writing to it."
+criteria = [
+  "Row counts and checksums match",
+  "Downtime is measured",
+  "Rollback is rehearsed",
+]
+artifacts = ["Migration runbook", "Validation script"]
+free_option = "Replicate between two PostgreSQL containers with logical replication."
+
+[[project]]
+id = "strangle-monolith"
+title = "Extract a service from a monolith"
+level = "advanced"
+hours = 20
+cost = "local"
+skills = ["modernization"]
+brief = "Take an open-source monolith and move one capability into its own service behind a routing layer."
+criteria = [
+  "Users see no change in behaviour",
+  "Traffic can be switched back instantly",
+  "Data ownership is explicit",
+]
+artifacts = ["Before-and-after diagrams", "Working code", "Decision record"]
+free_option = "Everything can run in containers on your computer."
