@@ -19,29 +19,6 @@ method = "search-index"
 supports = "Title, level, duration and access, from the indexed copy of the page"
 
 [[resource]]
-id = "amazon-quick-foundations-to-proficiency"
-title = "Amazon Quick: Foundations to Proficiency"
-url = "https://skillbuilder.aws/learning-plan/5RQKMXR9YD/amazon-quick--foundations-to-proficiency/VJ9CA9GMZN"
-kind = "learning-plan"
-level = "intermediate"
-minutes = 510
-access = "free"
-services = ["Amazon Quick Suite"]
-skills = ["data-visualization"]
-outcomes = ["Build, share and maintain dashboards"]
-verified_on = "2026-12-31"
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/training/ramp-up-guides/"
-method = "official-listing"
-supports = "Title, link, level and duration, in the Ramp Up Guide Amazon Quick Ramp-Up Guide (October 2026). Not marked as paid there"
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/training/faqs/"
-method = "search-index"
-supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
-
-[[resource]]
 id = "amazon-redshift-getting-started"
 title = "Amazon Redshift Getting Started"
 url = "https://skillbuilder.aws/learn/U6RG471X6Z/amazon-redshift-getting-started/DXQWFPZ1TU"
@@ -103,30 +80,6 @@ method = "search-index"
 supports = "Title, level, duration and access, from the indexed copy of the page"
 
 [[resource]]
-id = "aws-data-visualization-demonstrated"
-title = "AWS Data Visualization Demonstrated (choose it from AWS's list)"
-url = "https://skillbuilder.aws/certification/microcredentials"
-kind = "assessment"
-level = "intermediate"
-minutes = 120
-access = "free"
-awards = "microcredential"
-services = ["Amazon Quick", "Amazon Athena", "Amazon Redshift"]
-skills = ["data-visualization"]
-outcomes = ["Build a secured dashboard with forecasts in a timed lab"]
-verified_on = "2026-12-31"
-
-[[resource.evidence]]
-url = "https://skillbuilder.aws/certification/microcredentials"
-method = "search-index"
-supports = "AWS's list of microcredentials; this one's own address was not confirmed. The time limit comes from a Skill Builder search listing"
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/blogs/training-and-certification/prove-your-data-analytics-skills-three-new-microcredentials-now-available/"
-method = "search-index"
-supports = "title and free access"
-
-[[resource]]
 id = "aws-glue-getting-started"
 title = "AWS Glue Getting Started"
 url = "https://skillbuilder.aws/learn/FJ1W4H4Y4J/aws-glue-getting-started/XTFXU583XT"
@@ -157,24 +110,6 @@ verified_on = "2026-12-31"
 
 [[resource.evidence]]
 url = "https://docs.aws.amazon.com/wellarchitected/latest/analytics-lens/analytics-lens.html"
-method = "official-page"
-supports = "Title and link. The page opens without signing in. AWS gives no reading time"
-
-[[resource]]
-id = "docs-get-started-with-amazon-athena"
-title = "Get started with Amazon Athena"
-url = "https://docs.aws.amazon.com/athena/latest/ug/getting-started.html"
-kind = "documentation"
-level = "intermediate"
-access = "free"
-own_account = true
-services = ["Amazon Athena"]
-skills = ["athena-sql"]
-outcomes = ["Define a table over files in S3 and query it"]
-verified_on = "2026-12-31"
-
-[[resource.evidence]]
-url = "https://docs.aws.amazon.com/athena/latest/ug/getting-started.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
 
@@ -246,29 +181,6 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
-
-[[resource]]
-id = "getting-started-with-administering-amazon-quick-suite"
-title = "Getting Started with Administering Amazon Quick Suite"
-url = "https://skillbuilder.aws/learn/J49G1UGU2N/getting-started-with-administering-amazon-quick-suite/XQA1NABHER"
-kind = "course"
-level = "beginner"
-minutes = 60
-access = "free"
-services = ["Amazon Quick Suite"]
-skills = ["data-visualization"]
-outcomes = ["Set up users, data access and dashboards"]
-verified_on = "2026-12-31"
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/training/ramp-up-guides/"
-method = "official-listing"
-supports = "Title, link, level and duration, in the Ramp Up Guide Amazon Quick Ramp-Up Guide (October 2026). Not marked as paid there"
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/training/faqs/"
-method = "search-index"
-supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
 
 [[resource]]
 id = "practice-set-dea-c01"

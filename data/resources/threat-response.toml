@@ -1,0 +1,263 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-incident-response-demonstrated"
+title = "AWS Incident Response Demonstrated"
+url = "https://skillbuilder.aws/learn/UQWKF19DT7/aws-incident-response-demonstrated/VH96JY5RJZ"
+kind = "assessment"
+level = "intermediate"
+access = "free"
+awards = "microcredential"
+services = ["Amazon GuardDuty", "AWS CloudTrail"]
+skills = ["incident-response"]
+outcomes = ["Respond to a staged attack in a timed lab"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/UQWKF19DT7/aws-incident-response-demonstrated/VH96JY5RJZ"
+method = "search-index"
+supports = "Title and level. Only the Spanish listing showed free access"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/"
+method = "search-index"
+supports = "free access to every microcredential"
+
+[[resource]]
+id = "aws-waf-getting-started"
+title = "AWS WAF Getting Started"
+url = "https://skillbuilder.aws/learn/MQ6PTVMC8A/aws-waf-getting-started/G5CVY4NFDC"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS WAF"]
+skills = ["network-protection"]
+outcomes = ["Protect a web application with managed rules"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/MQ6PTVMC8A/aws-waf-getting-started/G5CVY4NFDC"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-aws-security-reference-architecture"
+title = "AWS Security Reference Architecture"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/introduction.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Organizations"]
+skills = ["security-architecture", "access-architecture"]
+outcomes = ["Place security services across accounts"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-building-a-scalable-vulnerability-management-program-on-aws"
+title = "Building a scalable vulnerability management program on AWS"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/vulnerability-management/introduction.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["vulnerability-management"]
+outcomes = ["Run a programme that fixes weak spots, not just lists them"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/vulnerability-management/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-generating-sample-findings-in-guardduty"
+title = "Generating sample findings in GuardDuty"
+url = "https://docs.aws.amazon.com/guardduty/latest/ug/sample_findings.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon GuardDuty"]
+skills = ["threat-detection"]
+outcomes = ["Practise on sample findings"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/guardduty/latest/ug/sample_findings.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-aws-waf"
+title = "Get started with AWS WAF"
+url = "https://docs.aws.amazon.com/waf/latest/developerguide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS WAF"]
+skills = ["network-protection"]
+outcomes = ["Attach a rule set to a web application"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/waf/latest/developerguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-tutorial-activating-amazon-inspector"
+title = "Getting started tutorial: Activating Amazon Inspector"
+url = "https://docs.aws.amazon.com/inspector/latest/user/getting_started_tutorial.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Inspector"]
+skills = ["vulnerability-management"]
+outcomes = ["Turn on scanning and read the results"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/inspector/latest/user/getting_started_tutorial.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-guardduty-finding-types"
+title = "GuardDuty finding types"
+url = "https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-active.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["Amazon GuardDuty"]
+skills = ["attack-basics"]
+outcomes = ["Read what each kind of finding means"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-active.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-introduction-to-aws-security-hub-cspm"
+title = "Introduction to AWS Security Hub CSPM"
+url = "https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Security Hub"]
+skills = ["threat-detection"]
+outcomes = ["Collect and rank findings from several services"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-well-architected-security-detection"
+title = "Well-Architected security: Detection"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/detection.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["attack-basics"]
+outcomes = ["Know which logs show an attack"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/detection.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-well-architected-security-incident-response"
+title = "Well-Architected security: Incident response"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/incident-response.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["incident-response"]
+outcomes = ["Prepare people and tools before an incident"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/incident-response.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-detective"
+title = "What is Amazon Detective?"
+url = "https://docs.aws.amazon.com/detective/latest/userguide/what-is-detective.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Detective"]
+skills = ["incident-response"]
+outcomes = ["Follow the trail behind a finding"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/detective/latest/userguide/what-is-detective.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-guardduty"
+title = "What is Amazon GuardDuty?"
+url = "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon GuardDuty"]
+skills = ["threat-detection", "attack-basics"]
+outcomes = ["Say which signals GuardDuty reads and what a finding means"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-inspector"
+title = "What is Amazon Inspector?"
+url = "https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Inspector"]
+skills = ["vulnerability-management"]
+outcomes = ["Describe what is scanned and how findings are scored"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-security-incident-response"
+title = "What is AWS Security Incident Response?"
+url = "https://docs.aws.amazon.com/security-ir/latest/userguide/what-is.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Security Incident Response"]
+skills = ["incident-response"]
+outcomes = ["Prepare roles, access and steps before an incident"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/security-ir/latest/userguide/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"

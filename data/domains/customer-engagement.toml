@@ -20,6 +20,15 @@ check = "describe how a call reaches the right person"
 requires = ["aws-core-services"]
 
 [[skill]]
+id = "customer-records"
+name = "Connected customer records"
+area = "Contact centre"
+level = "intermediate"
+summary = "Bringing records from Salesforce and other systems to the person answering."
+check = "show an agent who is calling and why, from two systems at once"
+requires = ["connect-basics"]
+
+[[skill]]
 id = "connect-flows"
 name = "Contact flows and integration"
 area = "Contact centre"

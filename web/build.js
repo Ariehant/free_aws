@@ -1,5 +1,5 @@
 // Guided path builder.
-import { $, $$, base, el, graph, hours, load, loadEngine, mastered, plural, resourcesFor, save, say, toRequest } from "./core.js";
+import { $, $$, base, el, graph, hours, load, loadEngine, mastered, members, plural, resourcesFor, save, say, toRequest } from "./core.js";
 import { stepNode } from "./steps.js";
 
 const form = $("#builder");
@@ -12,17 +12,18 @@ let g;
 const checked = (name) => $$(`input[name=${name}]:checked`, form).map((i) => i.value);
 const LEVELS = ["beginner", "intermediate", "advanced"];
 
-const fieldName = (id) => g.domains.find((d) => d.id === id)?.name || id;
+const fieldName = (id) => [...g.domains, ...g.families].find((d) => d.id === id)?.name || id;
 
-/** Skills of a "domain:level" choice, up to and including that level. */
+/** Skills of a "field:level" choice, up to and including that level. */
 function skillsUpTo(choice) {
   const [domain, level] = choice.split(":");
   const top = LEVELS.indexOf(level);
-  return Object.values(g.skills).filter((s) => s.domain === domain && LEVELS.indexOf(s.level) <= top).map((s) => s.id);
+  const parts = members(g, domain);
+  return Object.values(g.skills).filter((s) => parts.includes(s.domain) && LEVELS.indexOf(s.level) <= top).map((s) => s.id);
 }
 const valid = (choice) => {
   const [domain, level] = choice.split(":");
-  return LEVELS.includes(level) && g.domains.some((d) => d.id === domain);
+  return LEVELS.includes(level) && members(g, domain).length > 0;
 };
 
 /** Chosen rows as "domain:level"; the last choice wins if a field repeats. */
@@ -64,10 +65,11 @@ function fromField(chosen = checked("deeper")) {
         el("span", {}, el("b", {}, `Go deeper in ${fieldName(domain)}`), el("small", {}, `Up to ${up} level.`))));
     }
   }
+  const parts = new Set([...known.keys()].flatMap((id) => members(g, id)));
   for (const x of $$("[data-from]", form)) {
     const input = $("input", x);
     // A chosen move stays visible even if its field is not listed.
-    x.hidden = !known.has(x.dataset.from) && !input.checked;
+    x.hidden = !members(g, x.dataset.from).some((d) => parts.has(d)) && !input.checked;
   }
   $("#from-field").hidden = !$("#from-field .choice:not([hidden])");
 }
@@ -119,7 +121,7 @@ function show(index, focus = true) {
 function presumed(experience) {
   if (experience === "none") return () => false;
   if (experience === "some") return (s) => s.domain === "foundations" && s.level === "beginner";
-  return (s) => s.level === "beginner" && ["foundations", "compute", "storage", "networking", "security", "operations", "cost"].includes(s.domain) || s.id === "aws-cli-sdk";
+  return (s) => s.level === "beginner" && ["foundations", "compute", "storage", "networking", "identity-access", "data-compliance", "cloud-operations", "cost"].includes(s.domain) || s.id === "aws-cli-sdk";
 }
 
 let askedFor = "";
@@ -217,11 +219,12 @@ async function create(event) {
 /** Say so when no project in the plan joins the old field and the new one. */
 function unjoined(a, plan) {
   const from = a.fields.map((f) => f.split(":")[0]);
-  const into = a.targets.map((f) => f.split(":")[0]).filter((d) => !from.includes(d));
+  const into = a.targets.map((f) => f.split(":")[0]).filter((id) => !from.some((f) => members(g, f).some((d) => members(g, id).includes(d))));
   if (!from.length || !into.length || !plan.steps.length) return "";
   const joined = plan.steps.filter((s) => s.kind === "project").some((s) => {
     const fields = new Set(g.projects[s.item]?.skills.map((k) => g.skills[k]?.domain));
-    return from.some((d) => fields.has(d)) && into.some((d) => fields.has(d));
+    const uses = (list) => list.some((id) => members(g, id).some((d) => fields.has(d)));
+    return uses(from) && uses(into);
   });
   if (joined) return "";
   const list = (ids) => ids.map(fieldName).join(" and ");

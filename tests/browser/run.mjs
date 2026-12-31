@@ -149,6 +149,29 @@ test("only moves from the chosen field are offered", async (page) => {
   assert.match(await page.textContent("#problem"), /Choose at least one/);
 });
 
+test("one part of a broad field is offered the moves of the whole field", async (page) => {
+  await page.goto(`${base}/build/`);
+  await pick(page, "fields", "identity-access:intermediate");
+  await page.click("#next");
+  assert.ok(await page.isVisible('input[value="from-security-into-devops"]'));
+  assert.ok(!(await page.isVisible('input[value="from-iot-into-manufacturing"]')));
+});
+
+test("a broad field can be learned and searched as one", async (page) => {
+  await answer(page, { targets: ["security:beginner"] });
+  assert.match(await page.textContent("#result h2"), /Security \(beginner\)/);
+  const seen = await steps(page);
+  assert.ok(seen.some((s) => s.startsWith("project:")), "no project");
+  await page.goto(`${base}/explore/?domain=security`);
+  await page.waitForSelector("#results .card");
+  const all = parseInt(await page.textContent("#count"), 10);
+  await page.selectOption("#domain", "threat-response");
+  await page.waitForFunction((n) => parseInt(document.querySelector("#count").textContent, 10) < n, all);
+  await page.goto(`${base}/projects/`);
+  await page.selectOption("#pd", "security");
+  await page.waitForSelector('[data-project][data-domain*="data-compliance"]:not([hidden])');
+});
+
 test("going deeper skips the level already reached", async (page) => {
   await answer(page, { experience: "work", fields: ["containers:beginner"], deeper: ["containers:advanced"] });
   const text = await page.textContent("#result");
@@ -249,7 +272,7 @@ test("theme choice is remembered", async (page) => {
 });
 
 test("no horizontal overflow on a phone", async (page) => {
-  for (const p of ["", "build/", "paths/", "paths/solutions-architect/", "paths/certify-security/", "paths/from-security-into-generative-ai/", "paths/badge-eks/", "projects/attack-your-assistant/", "map/", "map/security/", "explore/", "subjects/robotics/", "skills/iam-basics/", "projects/", "projects/first-server/", "my/", "coverage/", "about/"]) {
+  for (const p of ["", "build/", "paths/", "paths/solutions-architect/", "paths/certify-security/", "paths/from-security-into-generative-ai/", "paths/badge-eks/", "projects/attack-your-assistant/", "map/", "map/threat-response/", "paths/from-hpc-research-into-life-sciences/", "explore/", "subjects/robotics/", "skills/iam-basics/", "projects/", "projects/first-server/", "my/", "coverage/", "about/"]) {
     await page.goto(`${base}/${p}`);
     const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
     assert.ok(over <= 0, `${p || "home"} overflows by ${over}px`);
@@ -262,7 +285,7 @@ test("works without JavaScript", async (page) => {
   assert.ok((await page.locator(".step.learn h3 a").count()) > 0);
   await page.goto(`${base}/build/`);
   assert.ok(await page.isVisible("text=prebuilt paths for every goal and subject"));
-  await page.goto(`${base}/subjects/security/`);
+  await page.goto(`${base}/subjects/identity-access/`);
   assert.ok((await page.locator(".card h3 a").count()) > 0);
 }, { javaScriptEnabled: false });
 

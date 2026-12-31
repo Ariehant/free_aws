@@ -1,0 +1,95 @@
+schema_version = 1
+
+[domain]
+id = "vmware-on-aws"
+name = "VMware on AWS"
+order = 58
+group = "Enterprise systems"
+family = "enterprise-workloads"
+summary = "Moving or extending VMware environments without retraining everyone."
+aws_categories = ["VMware"]
+keywords = ["vmware", "vsphere", "vcenter", "elastic vmware service", "evs", "hcx", "virtualization", "vcf"]
+
+[[skill]]
+id = "vmware-options"
+name = "VMware and AWS: the options"
+area = "Concepts"
+level = "beginner"
+summary = "Keep VMware on AWS, move to native services, or both, and what each does to cost and skills."
+check = "explain three ways to move a VMware estate and when each fits"
+requires = ["aws-core-services", "migration-strategies"]
+
+[[skill]]
+id = "evs-environments"
+name = "Building an Elastic VMware Service environment"
+area = "Platform"
+level = "intermediate"
+summary = "Hosts, networks and licences for VMware Cloud Foundation in your own VPC."
+check = "plan the network and hosts for a VMware environment on AWS"
+requires = ["vmware-options", "vpc-design", "ec2-basics"]
+
+[[skill]]
+id = "vmware-migration"
+name = "Moving virtual machines"
+area = "Migration"
+level = "intermediate"
+summary = "Assisted discovery, network conversion and moving machines in groups."
+check = "move a group of virtual machines and test them before cutover"
+requires = ["vmware-options", "migration-assessment"]
+
+[[skill]]
+id = "vmware-resilience"
+name = "Resilient VMware on AWS"
+area = "Operations"
+level = "advanced"
+summary = "Recovery, spare capacity and what fails when a zone does."
+check = "design recovery for a VMware environment and state what is lost"
+requires = ["evs-environments", "backup-recovery", "high-availability"]
+
+[[project]]
+id = "estate-triage"
+title = "Sort a virtual machine estate"
+level = "beginner"
+hours = 5
+cost = "local"
+skills = ["vmware-options"]
+brief = "Take a made-up export of a hundred virtual machines and decide what happens to each group."
+criteria = [
+  "Idle machines are found and switched off, not moved",
+  "Groups follow applications, not host names",
+  "Licence effects are stated",
+]
+artifacts = ["Sorted list", "One-page summary"]
+free_option = "A spreadsheet exercise with made-up data."
+
+[[project]]
+id = "vmware-network-plan"
+title = "Network plan for a VMware move"
+level = "intermediate"
+hours = 8
+cost = "local"
+skills = ["evs-environments", "vmware-migration"]
+brief = "Turn an existing set of VMware networks into an AWS design with no overlapping addresses."
+criteria = [
+  "Address ranges do not clash",
+  "Every firewall rule is kept, changed or dropped with a reason",
+  "Traffic during the move is shown",
+]
+artifacts = ["Address plan", "Network diagram", "Rule table"]
+free_option = "A paper exercise."
+
+[[project]]
+id = "vmware-recovery"
+title = "Recovery site without a second data centre"
+level = "advanced"
+hours = 12
+cost = "local"
+skills = ["vmware-resilience"]
+brief = "Design recovery on AWS for a VMware site and test the plan on paper with a colleague."
+criteria = [
+  "Recovery time and data loss are stated and argued",
+  "The return journey is planned too",
+  "The colleague finds at least one gap, and you fix it",
+]
+artifacts = ["Recovery plan", "Rehearsal notes"]
+free_option = "A design exercise."

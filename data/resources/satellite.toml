@@ -1,6 +1,23 @@
 schema_version = 1
 
 [[resource]]
+id = "docs-how-aws-ground-station-works"
+title = "How AWS Ground Station works"
+url = "https://docs.aws.amazon.com/ground-station/latest/ug/how-it-works.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Ground Station"]
+skills = ["ground-station"]
+outcomes = ["Follow a contact from schedule to data"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/ground-station/latest/ug/how-it-works.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
 id = "docs-sagemaker-geospatial"
 title = "Amazon SageMaker geospatial capabilities"
 url = "https://docs.aws.amazon.com/sagemaker/latest/dg/geospatial.html"
@@ -25,19 +42,19 @@ method = "official-page"
 supports = "Service status, read in the AWS lifecycle tables"
 
 [[resource]]
-id = "docs-what-is-amazon-location-service"
-title = "What is Amazon Location Service"
-url = "https://docs.aws.amazon.com/location/latest/developerguide/what-is.html"
+id = "docs-use-the-aws-ground-station-digital-twin-feature"
+title = "Use the AWS Ground Station digital twin feature"
+url = "https://docs.aws.amazon.com/ground-station/latest/ug/digital-twin.html"
 kind = "documentation"
-level = "intermediate"
+level = "advanced"
 access = "free"
-services = ["Amazon Location Service"]
-skills = ["location-services"]
-outcomes = ["Add maps, search and routes to an application"]
+services = ["AWS Ground Station"]
+skills = ["ground-station"]
+outcomes = ["Test a set-up without a satellite"]
 verified_on = "2026-12-31"
 
 [[resource.evidence]]
-url = "https://docs.aws.amazon.com/location/latest/developerguide/what-is.html"
+url = "https://docs.aws.amazon.com/ground-station/latest/ug/digital-twin.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
 
@@ -57,44 +74,6 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/ground-station/latest/ug/what-is.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
-
-[[resource]]
-id = "getting-started-with-amazon-location-service"
-title = "Getting Started with Amazon Location Service"
-url = "https://skillbuilder.aws/learn/6PN7VSPNC7/getting-started-with-amazon-location-service/5QVEWJCR4S"
-kind = "course"
-level = "beginner"
-minutes = 20
-access = "free"
-services = ["Amazon Location Service"]
-skills = ["location-services"]
-outcomes = ["Describe how the service works"]
-verified_on = "2026-12-31"
-status = "deprecated"
-status_note = "AWS retired this course on 30 April 2026. The service itself is still documented."
-replaced_by = "docs-what-is-amazon-location-service"
-
-[[resource.evidence]]
-url = "https://skillbuilder.aws/learn/6PN7VSPNC7/getting-started-with-amazon-location-service/5QVEWJCR4S"
-method = "search-index"
-supports = "Title, duration and retirement notice"
-
-[[resource]]
-id = "registry-of-open-data-on-aws"
-title = "Registry of Open Data on AWS"
-url = "https://registry.opendata.aws/"
-kind = "documentation"
-level = "beginner"
-access = "free"
-services = ["Amazon S3"]
-skills = ["geospatial-concepts", "open-earth-data", "geospatial-ml"]
-outcomes = ["Find a satellite dataset, its licence and a worked example"]
-verified_on = "2026-12-31"
-
-[[resource.evidence]]
-url = "https://registry.opendata.aws/"
-method = "search-index"
-supports = "Title, link and public access, from the indexed copy of the page"
 
 [[resource]]
 id = "revolutionizing-earth-observation-with-geospatial-foundation-models-on-aws"
@@ -122,7 +101,7 @@ kind = "documentation"
 level = "intermediate"
 access = "free"
 services = ["Amazon S3"]
-skills = ["open-earth-data"]
+skills = ["open-earth-data", "earth-observation-basics"]
 outcomes = ["List and read satellite scenes without an AWS account"]
 verified_on = "2026-12-31"
 

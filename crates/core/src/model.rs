@@ -321,6 +321,9 @@ pub struct Domain {
     pub order: u32,
     /// Broad heading on index pages. Free text: new groups need no code.
     pub group: String,
+    /// The broad field this is a part of, if people also know it by one name.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub family: Option<String>,
     /// AWS's own category names that map here.
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub aws_categories: Vec<String>,
@@ -395,7 +398,7 @@ pub struct Goal {
     pub kind: GoalKind,
     pub summary: String,
     pub skills: Vec<String>,
-    /// Domains a [`GoalKind::Move`] starts and ends in.
+    /// Domains or families a [`GoalKind::Move`] starts and ends in.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub from: Option<String>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
@@ -408,6 +411,24 @@ pub struct Goal {
     /// Resources to finish with, such as official practice questions.
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub finish: Vec<String>,
+}
+
+/// A broad field, such as security, whose parts are domains of their own.
+/// Wherever a domain id is accepted from a person, a family id means all parts.
+#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+#[serde(deny_unknown_fields)]
+pub struct Family {
+    pub id: String,
+    pub name: String,
+}
+
+/// `data/families.toml`.
+#[derive(Serialize, Deserialize, Clone, Debug)]
+#[serde(deny_unknown_fields)]
+pub struct FamilyFile {
+    pub schema_version: u32,
+    #[serde(default, rename = "family")]
+    pub families: Vec<Family>,
 }
 
 /// One `data/domains/*.toml` file. Adding a domain means adding a file.
@@ -446,6 +467,8 @@ pub struct GoalFile {
 
 #[derive(Serialize, Deserialize, Clone, Debug, Default)]
 pub struct Catalog {
+    #[serde(default)]
+    pub families: Vec<Family>,
     pub domains: Vec<Domain>,
     pub skills: BTreeMap<String, Skill>,
     #[serde(default)]
@@ -505,6 +528,23 @@ impl Catalog {
         self.domains.iter().find(|d| d.id == id)
     }
 
+    /// The domains an id stands for: itself, or every part of a family.
+    pub fn members<'a>(&'a self, id: &'a str) -> impl Iterator<Item = &'a Domain> {
+        self.domains
+            .iter()
+            .filter(move |d| d.id == id || d.family.as_deref() == Some(id))
+    }
+
+    pub fn field_name(&self, id: &str) -> Option<&str> {
+        let family = || self.families.iter().find(|f| f.id == id).map(|f| f.name.as_str());
+        self.domain(id).map(|d| d.name.as_str()).or_else(family)
+    }
+
+    /// Whether two ids, each a domain or a family, share a domain.
+    pub fn overlap(&self, a: &str, b: &str) -> bool {
+        self.members(a).any(|d| d.id == b || d.family.as_deref() == Some(b))
+    }
+
     pub fn goal(&self, id: &str) -> Option<&Goal> {
         self.goals.iter().find(|g| g.id == id)
     }
@@ -515,7 +555,7 @@ impl Catalog {
         self.domains_of_skills(&r.skills)
     }
 
-    /// A project that uses skills from two or more domains mixes fields.
+    /// Domains that `skills` come from, in order of first use.
     pub fn domains_of_skills(&self, skills: &[String]) -> Vec<&str> {
         let mut out: Vec<&str> = Vec::new();
         for s in skills {
@@ -528,11 +568,20 @@ impl Catalog {
         out
     }
 
-    /// Skills to master for a domain pathway at a level, that level and below.
+    /// Whether `skills` join separate fields. Two parts of one family do not.
+    pub fn mixes_fields(&self, skills: &[String]) -> bool {
+        let mut roots = skills
+            .iter()
+            .filter_map(|s| self.domain(&self.skills.get(s)?.domain))
+            .map(|d| d.family.as_deref().unwrap_or(&d.id));
+        roots.next().is_some_and(|first| roots.any(|r| r != first))
+    }
+
+    /// Skills to master for a domain or family at a level, that level and below.
     pub fn domain_targets(&self, domain: &str, level: Level) -> Vec<String> {
         self.skills
             .values()
-            .filter(|s| s.domain == domain && s.level <= level)
+            .filter(|s| s.level <= level && self.members(domain).any(|d| d.id == s.domain))
             .map(|s| s.id.clone())
             .collect()
     }

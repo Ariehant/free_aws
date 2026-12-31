@@ -25,7 +25,7 @@ url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/aws-multi-region
 kind = "documentation"
 level = "advanced"
 access = "free"
-skills = ["complex-design", "disaster-recovery"]
+skills = ["complex-design", "disaster-recovery", "financial-resilience"]
 outcomes = ["Decide whether a workload really needs more than one Region"]
 verified_on = "2026-12-31"
 
@@ -59,7 +59,7 @@ kind = "documentation"
 level = "advanced"
 access = "free"
 services = ["AWS Backup", "AWS Elastic Disaster Recovery"]
-skills = ["disaster-recovery", "enterprise-resilience"]
+skills = ["disaster-recovery", "enterprise-resilience", "financial-resilience"]
 outcomes = ["Match recovery time and data-loss targets to a recovery strategy"]
 verified_on = "2026-12-31"
 

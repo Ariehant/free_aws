@@ -10,12 +10,12 @@ It links to AWS's own training. It does not copy courses, get around subscriptio
 
 | | |
 |---|---|
-| Subjects | 29, from cloud foundations to robotics |
-| Skills | 145, connected by prerequisites. Every one has a free resource |
-| Resources | 283: 277 current and 6 retired, kept for reference |
-| Projects | 111, of which 24 join two fields. Each has finish conditions and a way to do it without an AWS bill |
-| Subject paths | 87: beginner, intermediate and advanced for every subject |
-| Goal paths | 78: 1 start, 13 roles, 9 builds, 24 moves between fields, 12 certifications, 10 microcredentials and 9 badges |
+| Subjects | 45, from cloud foundations to robotics, banking and telecoms. Nine broad ones, such as security, are split into parts and can still be picked whole |
+| Skills | 202, connected by prerequisites. Every one has a free resource |
+| Resources | 436: 430 current and 6 retired, kept for reference |
+| Projects | 167, of which 32 were made to join two fields. Each has finish conditions and a way to do it without an AWS bill |
+| Subject paths | 135: beginner, intermediate and advanced for every subject |
+| Goal paths | 87: 1 start, 13 roles, 9 builds, 32 moves between fields, 12 certifications, 10 microcredentials and 10 badges |
 
 **The catalog is a selection, not all of AWS Skill Builder.** No subject can be called complete, because AWS publishes no count per subject. AWS's terms rule out crawling its training site, so records are added by hand. Many were confirmed through a search engine's copy of the course page, or through an AWS training guide, rather than on the page itself. Each record says which. See [coverage](docs/COVERAGE.md) and the [data-sourcing policy](docs/DATA_SOURCING.md).
 

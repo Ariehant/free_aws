@@ -1,7 +1,7 @@
 //! Reads and writes the TOML catalog on disk.
 
 use pathway_core::date::Date;
-use pathway_core::model::{Catalog, DomainFile, GoalFile, Resource, ResourceFile, SCHEMA_VERSION};
+use pathway_core::model::{Catalog, DomainFile, FamilyFile, GoalFile, Resource, ResourceFile, SCHEMA_VERSION};
 use serde::de::DeserializeOwned;
 use std::fs;
 use std::path::{Path, PathBuf};
@@ -13,6 +13,12 @@ pub type Result<T> = std::result::Result<T, String>;
 /// not depend on the file system.
 pub fn load(dir: &Path) -> Result<Catalog> {
     let mut catalog = Catalog::default();
+    let families = dir.join("families.toml");
+    if families.exists() {
+        let file: FamilyFile = read(&families)?;
+        version(&families, file.schema_version)?;
+        catalog.families = file.families;
+    }
     for path in toml_files(&dir.join("domains"))? {
         let file: DomainFile = read(&path)?;
         version(&path, file.schema_version)?;

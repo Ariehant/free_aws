@@ -150,9 +150,25 @@ pub fn validate(c: &Catalog, today: Date) -> Vec<Issue> {
     }
     let skill_exists = |id: &String| c.skills.contains_key(id);
 
+    for f in &c.families {
+        let rec = format!("family {}", f.id);
+        r.id("family", &f.id);
+        r.text(&rec, "name", &f.name);
+        if c.domain(&f.id).is_some() || c.families.iter().filter(|x| x.id == f.id).count() > 1 {
+            r.error("duplicate-id", &rec, "another domain or family has this id");
+        }
+        if c.members(&f.id).count() < 2 {
+            r.error("small-family", &rec, "needs at least two domains");
+        }
+    }
     for d in &c.domains {
         let rec = format!("domain {}", d.id);
         r.id("domain", &d.id);
+        if let Some(f) = &d.family
+            && !c.families.iter().any(|x| x.id == *f)
+        {
+            r.error("unknown-family", &rec, format!("belongs to unknown family \"{f}\""));
+        }
         r.text(&rec, "name", &d.name);
         r.text(&rec, "summary", &d.summary);
         r.text(&rec, "group", &d.group);
@@ -323,6 +339,13 @@ pub fn validate(c: &Catalog, today: Date) -> Vec<Issue> {
                 "needs hours, two or more criteria and an artifact",
             );
         }
+        if c.domain(&p.domain).is_none() {
+            r.error(
+                "unknown-domain",
+                &rec,
+                format!("belongs to unknown domain \"{}\"", p.domain),
+            );
+        }
         for id in &p.skills {
             if !skill_exists(id) {
                 r.error("missing-prerequisite", &rec, format!("uses unknown skill \"{id}\""));
@@ -379,15 +402,16 @@ fn check_move(c: &Catalog, g: &Goal, rec: &str, r: &mut Report) {
         return;
     };
     for d in [from, into] {
-        if c.domain(d).is_none() {
-            r.error("bad-move", rec, format!("unknown domain \"{d}\""));
+        if c.field_name(d).is_none() {
+            r.error("bad-move", rec, format!("unknown domain or family \"{d}\""));
         }
     }
     let mixes = g.projects.iter().filter_map(|p| c.projects.get(p)).any(|p| {
         let fields = c.domains_of_skills(&p.skills);
-        fields.contains(&from.as_str()) && fields.contains(&into.as_str())
+        let uses = |id: &str| fields.iter().any(|f| c.overlap(id, f));
+        uses(from) && uses(into)
     });
-    if from == into || !mixes {
+    if c.overlap(from, into) || !mixes {
         r.error("bad-move", rec, "needs a project that uses skills from both fields");
     }
 }

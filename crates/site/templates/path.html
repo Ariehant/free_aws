@@ -4,7 +4,7 @@
 <h1>{{ p.title }}</h1>
 <p class="lead">{{ summary }}</p>
 {% if !notice.is_empty() %}<p class="notice">{{ notice }}</p>{% endif %}
-{% if let Some(d) = coming_from %}<p class="notice">This path assumes you know <a href="{{ p.base }}/subjects/{{ d.id }}/">{{ d.name }}</a> up to intermediate level. If not, <a href="{{ p.base }}/paths/{{ d.id }}-beginner/">start there</a><span class="needs-js"> or fit the path to what you know</span>.</p>{% endif %}
+{% if let Some(first) = coming_from.first() %}<p class="notice">This path assumes you know {% for d in coming_from %}{% if !loop.first %}{% if loop.last %} and {% else %}, {% endif %}{% endif %}<a href="{{ p.base }}/subjects/{{ d.id }}/">{{ d.name }}</a>{% endfor %} up to intermediate level. If not, <a href="{{ p.base }}/paths/{{ first.id }}-beginner/">start there</a><span class="needs-js"> or fit the path to what you know</span>.</p>{% endif %}
 {% if let Some(x) = credential %}<div class="facts"><p><b>{{ x.award }}.</b> {% for f in x.facts %}{{ f }}. {% endfor %}{{ x.note }}</p><p><a href="{{ x.url }}">{% if x.parts.is_empty() %}AWS's own page{% else %}Official exam guide{% endif %}</a> <span class="fine">Checked {{ x.checked_on }}</span></p></div>{% endif %}
 <p>{{ facts }}</p>
 {% for w in warnings %}<p class="notice">{{ w }}</p>{% endfor %}

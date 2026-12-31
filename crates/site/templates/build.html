@@ -27,7 +27,7 @@
 {% for (label, goals) in goals %}<details class="goalset"{% if loop.first %} open{% endif %}><summary>{{ label }} ({{ goals.len() }})</summary><div class="choices" role="group" aria-label="{{ label }}">
 {% for g in goals %}<label class="choice"><input type="checkbox" name="goal" value="{{ g.id }}"><span><b>{{ g.name }}</b><small>{{ g.summary }}</small></span></label>{% endfor %}
 </div></details>{% endfor %}</fieldset>
-<template id="row"><div class="row"><div><label>Field<select data-part="domain"><option value="">Choose a field</option>{% for d in domains %}<option value="{{ d.id }}">{{ d.name }}</option>{% endfor %}</select></label></div>
+<template id="row"><div class="row"><div><label>Field<select data-part="domain"><option value="">Choose a field</option>{% for (group, list) in choices %}<optgroup label="{{ group }}">{% for (id, name) in list %}<option value="{{ id }}">{{ name }}</option>{% endfor %}</optgroup>{% endfor %}</select></label></div>
 <div><label><span data-part="ask"></span><select data-part="level"><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option></select></label></div>
 <div><button type="button" class="quiet">Remove</button></div></div></template>
 </fieldset>

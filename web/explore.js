@@ -1,5 +1,5 @@
 // Course explorer: loads only the subject files that a search needs.
-import { $, base, el, graph, hours, plural, safeHref, shard } from "./core.js";
+import { $, base, el, graph, hours, plural, members, safeHref, shard } from "./core.js";
 import { ACCESS, EARNS } from "./steps.js";
 
 const form = $("#filters");
@@ -51,10 +51,12 @@ function card(r) {
 
 const KINDS = { course: "Course", lab: "Lab", "learning-plan": "Learning plan", assessment: "Assessment", documentation: "Documentation", workshop: "Workshop", game: "Game-based" };
 
+const parts = (f) => members(g, f.domain);
+
 function matches(r, f, goal) {
   const skills = r.skills.map((s) => g.skills[s]).filter(Boolean);
-  if (f.domain && !skills.some((s) => s.domain === f.domain)) return false;
-  if (f.area && !skills.some((s) => s.area === f.area && (!f.domain || s.domain === f.domain))) return false;
+  if (f.domain && !skills.some((s) => parts(f).includes(s.domain))) return false;
+  if (f.area && !skills.some((s) => s.area === f.area && (!f.domain || parts(f).includes(s.domain)))) return false;
   if (f.level && r.level !== f.level) return false;
   if (f.kind && r.kind !== f.kind) return false;
   if (f.access && r.access !== f.access) return false;
@@ -82,11 +84,11 @@ async function search() {
   const mine = ++run;
   const f = fields();
   history.replaceState(null, "", Object.keys(f).length ? `?${new URLSearchParams(f)}` : location.pathname);
-  const areas = new Set(Object.values(g.skills).filter((s) => f.domain && s.domain === f.domain).map((s) => s.area));
+  const areas = new Set(Object.values(g.skills).filter((s) => f.domain && parts(f).includes(s.domain)).map((s) => s.area));
   options(form.area, areas);
   form.area.disabled = !f.domain;
   try {
-    const lists = await Promise.all((f.domain ? [f.domain] : g.domains.map((d) => d.id)).map(shard));
+    const lists = await Promise.all((f.domain ? parts(f) : g.domains.map((d) => d.id)).map(shard));
     // A newer search started while this one was loading.
     if (mine !== run) return;
     const all = [...new Map(lists.flat().map((r) => [r.id, { ...r, kindLabel: KINDS[r.kind] }])).values()];

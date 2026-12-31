@@ -3,7 +3,7 @@
 <p class="crumbs"><a href="{{ p.base }}/map/">Learning map</a></p>
 <h1>{{ p.title }}</h1>
 <p class="lead">{{ domain.summary }}</p>
-<p class="needs-js"><label for="map-domain">Jump to another subject</label> <select id="map-domain"><option value="">Choose</option>{% for d in domains %}<option value="{{ d.id }}">{{ d.name }}</option>{% endfor %}</select></p>
+<p class="needs-js"><label for="map-domain">Jump to another subject</label> <select id="map-domain"><option value="">Choose</option>{% for (group, list) in groups %}<optgroup label="{{ group }}">{% for d in list %}<option value="{{ d.id }}">{{ d.name }}</option>{% endfor %}</optgroup>{% endfor %}</select></p>
 <div class="graph-box" data-graph tabindex="0" role="region" aria-label="Skill map, scrolls sideways">{{ graph|safe }}</div>
 <ul class="legend"><li>Solid line: required first</li><li>Dashed line: helpful first</li><li>Dashed box: from another subject</li><li class="needs-js">Green: completed. Yellow: in progress. Plain: remaining</li></ul>
 <h2>The same map as a list</h2>

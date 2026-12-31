@@ -162,6 +162,23 @@ method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
 
 [[resource]]
+id = "docs-customer-profiles-in-amazon-connect"
+title = "Customer Profiles in Amazon Connect"
+url = "https://docs.aws.amazon.com/connect/latest/adminguide/customer-profiles.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Connect"]
+skills = ["customer-records"]
+outcomes = ["Join customer data from several systems into one profile"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/connect/latest/adminguide/customer-profiles.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
 id = "docs-flows-in-amazon-connect"
 title = "Flows in Amazon Connect"
 url = "https://docs.aws.amazon.com/connect/latest/adminguide/connect-contact-flows.html"
@@ -218,3 +235,25 @@ supports = "Title, level, duration and access, from the indexed copy of the page
 url = "https://aws.amazon.com/training/ramp-up-guides/"
 method = "official-listing"
 supports = "Title, link, level and duration, in the Amazon Connect Ramp-Up Guide (December 2025)"
+
+[[resource]]
+id = "salesforce-on-aws-from-basics-to-business-innovation"
+title = "Salesforce on AWS: From Basics to Business Innovation"
+url = "https://skillbuilder.aws/learn/XM51CN4MKQ/salesforce-on-aws--from-basics-to-business-innovation/RFTAYJRBUJ"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+skills = ["customer-records"]
+outcomes = ["Describe ways to connect Salesforce data with AWS"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"

@@ -1,0 +1,148 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-choosing-an-approach-for-modernizing-net-applications"
+title = "Choosing an approach for modernizing .NET applications"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-net-applications/introduction.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["code-transformation"]
+outcomes = ["Choose an approach for an old .NET application"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-net-applications/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-cloud-design-patterns-architectures-and-implementations"
+title = "Cloud design patterns, architectures, and implementations"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/introduction.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["modernization", "splitting-monoliths"]
+outcomes = ["Look up patterns for distributed systems"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-decomposing-monoliths-into-microservices"
+title = "Decomposing monoliths into microservices"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-decomposing-monoliths/introduction.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["splitting-monoliths"]
+outcomes = ["Choose a way to split a monolith"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-decomposing-monoliths/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-evaluating-modernization-readiness-for-applications-in-the-aws-cloud"
+title = "Evaluating modernization readiness for applications in the AWS Cloud"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-assessing-applications/introduction.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["modernization-choices"]
+outcomes = ["Judge whether an application is worth changing"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-assessing-applications/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-modernization-of-mainframe-applications"
+title = "Modernization of mainframe applications"
+url = "https://docs.aws.amazon.com/transform/latest/userguide/transform-app-mainframe.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Transform"]
+skills = ["code-transformation"]
+outcomes = ["Plan an assisted mainframe modernisation"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/transform/latest/userguide/transform-app-mainframe.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-modernizing-net-with-aws-transform"
+title = "Modernizing .NET with AWS Transform"
+url = "https://docs.aws.amazon.com/transform/latest/userguide/dotnet.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Transform"]
+skills = ["code-transformation"]
+outcomes = ["Plan an assisted .NET upgrade"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/transform/latest/userguide/dotnet.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-strangler-fig-pattern"
+title = "Strangler fig pattern"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/strangler-fig.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["splitting-monoliths"]
+outcomes = ["Replace an old application one part at a time"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/strangler-fig.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "getting-started-with-aws-transform"
+title = "Getting Started with AWS Transform"
+url = "https://skillbuilder.aws/learn/YFPGA3F2KW/getting-started-with-aws-transform/6WYTNTB1EA"
+kind = "course"
+level = "beginner"
+access = "unverified"
+services = ["AWS Transform"]
+skills = ["modernization", "migration-assessment", "code-transformation"]
+outcomes = ["Describe what AWS Transform automates in a modernisation project"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/YFPGA3F2KW/getting-started-with-aws-transform/6WYTNTB1EA"
+method = "search-index"
+supports = "Title and link only"
+
+[[resource]]
+id = "phased-approach-to-modernizing-applications-process"
+title = "Phased approach to modernizing applications: process"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-phased-approach/process.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["modernization"]
+outcomes = ["Plan modernisation in stages rather than one rewrite"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-phased-approach/process.html"
+method = "search-index"
+supports = "Title, link and public access, from the indexed copy of the page"

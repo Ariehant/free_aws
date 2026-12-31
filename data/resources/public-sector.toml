@@ -1,0 +1,100 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-data-residency-with-hybrid-cloud-services-lens"
+title = "Data Residency with Hybrid Cloud Services Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/data-residency-hybrid-cloud-services-lens/data-residency-with-hybrid-cloud-services-lens.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["data-residency"]
+outcomes = ["Compare ways to keep data in one place"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/data-residency-hybrid-cloud-services-lens/data-residency-with-hybrid-cloud-services-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-government-lens"
+title = "Government Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/government-lens/government-lens.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["public-service-concepts"]
+outcomes = ["See what AWS advises for public services"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/government-lens/government-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-government-lens-scenarios"
+title = "Government Lens: Scenarios"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/government-lens/scenarios.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["citizen-services"]
+outcomes = ["Study reference designs for public services"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/government-lens/scenarios.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-nist-sp-800-53-revision-5-in-security-hub-cspm"
+title = "NIST SP 800-53 Revision 5 in Security Hub CSPM"
+url = "https://docs.aws.amazon.com/securityhub/latest/userguide/standards-reference-nist-800-53.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Security Hub"]
+skills = ["control-mapping"]
+outcomes = ["Run automatic checks against NIST controls"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/securityhub/latest/userguide/standards-reference-nist-800-53.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-operational-best-practices-for-fedramp-moderate"
+title = "Operational Best Practices for FedRAMP (Moderate)"
+url = "https://docs.aws.amazon.com/config/latest/developerguide/operational-best-practices-for-fedramp-moderate.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Config"]
+skills = ["control-mapping"]
+outcomes = ["Map FedRAMP controls to automatic checks"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/config/latest/developerguide/operational-best-practices-for-fedramp-moderate.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-govcloud-us"
+title = "What Is AWS GovCloud (US)?"
+url = "https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/whatis.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS GovCloud (US)"]
+skills = ["data-residency"]
+outcomes = ["Describe the Regions kept for US government work"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/whatis.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"

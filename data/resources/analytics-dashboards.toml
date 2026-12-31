@@ -1,0 +1,194 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-quick-foundations-to-proficiency"
+title = "Amazon Quick: Foundations to Proficiency"
+url = "https://skillbuilder.aws/learning-plan/5RQKMXR9YD/amazon-quick--foundations-to-proficiency/VJ9CA9GMZN"
+kind = "learning-plan"
+level = "intermediate"
+minutes = 510
+access = "free"
+services = ["Amazon Quick Suite"]
+skills = ["data-visualization"]
+outcomes = ["Build, share and maintain dashboards"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Ramp Up Guide Amazon Quick Ramp-Up Guide (October 2026). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "amazon-quicksight-advanced-business-intelligence-authoring-part-2"
+title = "Amazon QuickSight: Advanced Business Intelligence Authoring (Part 2)"
+url = "https://skillbuilder.aws/learn/E82MM5PZ5B/amazon-quicksight-advanced-business-intelligence-authoring-part-2/T36RQZH7JY"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "free"
+services = ["AWS Quick"]
+skills = ["governed-dashboards", "data-visualization"]
+outcomes = ["Limit rows and columns by viewer and build paginated reports"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/E82MM5PZ5B/amazon-quicksight-advanced-business-intelligence-authoring-part-2/T36RQZH7JY"
+method = "search-index"
+supports = "title, level, duration and free access"
+
+[[resource]]
+id = "aws-data-visualization-demonstrated"
+title = "AWS Data Visualization Demonstrated (choose it from AWS's list)"
+url = "https://skillbuilder.aws/certification/microcredentials"
+kind = "assessment"
+level = "intermediate"
+minutes = 120
+access = "free"
+awards = "microcredential"
+services = ["Amazon Quick", "Amazon Athena", "Amazon Redshift"]
+skills = ["data-visualization"]
+outcomes = ["Build a secured dashboard with forecasts in a timed lab"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/certification/microcredentials"
+method = "search-index"
+supports = "AWS's list of microcredentials; this one's own address was not confirmed. The time limit comes from a Skill Builder search listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/prove-your-data-analytics-skills-three-new-microcredentials-now-available/"
+method = "search-index"
+supports = "title and free access"
+
+[[resource]]
+id = "docs-embed-assets-with-quick-sight"
+title = "Embed assets with Quick Sight"
+url = "https://docs.aws.amazon.com/quicksight/latest/developerguide/embedded-analytics.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Quick"]
+skills = ["governed-dashboards"]
+outcomes = ["Place a dashboard inside another application"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/quicksight/latest/developerguide/embedded-analytics.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-amazon-athena"
+title = "Get started with Amazon Athena"
+url = "https://docs.aws.amazon.com/athena/latest/ug/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Athena"]
+skills = ["athena-sql"]
+outcomes = ["Define a table over files in S3 and query it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/athena/latest/ug/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-quick-start-create-an-aws-quick-sight-analysis"
+title = "Quick start: Create an AWS Quick Sight analysis"
+url = "https://docs.aws.amazon.com/quick/latest/userguide/quickstart-createanalysis.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+own_account = true
+services = ["AWS Quick"]
+skills = ["chart-basics"]
+outcomes = ["Make a first chart from a data set"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/quick/latest/userguide/quickstart-createanalysis.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-tutorial-create-an-aws-quick-sight-dashboard-using-sample-data"
+title = "Tutorial: Create an AWS Quick Sight dashboard using sample data"
+url = "https://docs.aws.amazon.com/quick/latest/userguide/example-analysis.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Quick"]
+skills = ["data-visualization"]
+outcomes = ["Build a dashboard from sample data"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/quick/latest/userguide/example-analysis.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-using-row-level-security-in-aws-quick"
+title = "Using row-level security in AWS Quick"
+url = "https://docs.aws.amazon.com/quick/latest/userguide/row-level-security.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Quick"]
+skills = ["governed-dashboards"]
+outcomes = ["Show each viewer only the rows they may see"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/quick/latest/userguide/row-level-security.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-visual-types-in-aws-quick-sight"
+title = "Visual types in AWS Quick Sight"
+url = "https://docs.aws.amazon.com/quick/latest/userguide/working-with-visual-types.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["AWS Quick"]
+skills = ["chart-basics", "data-visualization"]
+outcomes = ["See which chart types exist and what each is for"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/quick/latest/userguide/working-with-visual-types.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "getting-started-with-administering-amazon-quick-suite"
+title = "Getting Started with Administering Amazon Quick Suite"
+url = "https://skillbuilder.aws/learn/J49G1UGU2N/getting-started-with-administering-amazon-quick-suite/XQA1NABHER"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Quick Suite"]
+skills = ["data-visualization"]
+outcomes = ["Set up users, data access and dashboards"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Ramp Up Guide Amazon Quick Ramp-Up Guide (October 2026). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"

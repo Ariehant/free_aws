@@ -1,0 +1,97 @@
+schema_version = 1
+
+[domain]
+id = "sap-on-aws"
+name = "SAP on AWS"
+order = 57
+group = "Enterprise systems"
+family = "enterprise-workloads"
+summary = "Planning and running SAP systems on AWS."
+aws_categories = ["SAP"]
+keywords = ["sap", "hana", "s/4hana", "netweaver", "rise with sap", "basis", "abap"]
+notice = "AWS Backint Agent for SAP ASE closes in September 2027. The agent for SAP HANA is a separate product."
+
+[[skill]]
+id = "sap-cloud-concepts"
+name = "SAP on AWS basics"
+area = "Concepts"
+level = "beginner"
+summary = "Why companies move SAP, the ways to run it, and who supports what."
+check = "explain the ways to run SAP on AWS to a finance team"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "sap-on-aws"
+name = "SAP on AWS"
+area = "SAP"
+level = "intermediate"
+summary = "Certified infrastructure, storage layout and tools for SAP."
+check = "map an SAP landscape to AWS services"
+requires = ["sap-cloud-concepts", "ec2-basics", "block-file-storage"]
+
+[[skill]]
+id = "sap-operations"
+name = "Operating SAP on AWS"
+area = "Operations"
+level = "intermediate"
+summary = "Backups, start and stop, patching and monitoring for SAP HANA."
+check = "restore a HANA database to a point in time and time it"
+requires = ["sap-on-aws", "systems-manager", "backup-recovery"]
+
+[[skill]]
+id = "enterprise-resilience"
+name = "Resilient enterprise systems"
+area = "Operations"
+level = "advanced"
+summary = "Clustering, recovery and maintenance for critical systems."
+check = "design failover for a system that cannot lose a transaction"
+requires = ["high-availability", "backup-recovery"]
+recommends = ["sap-on-aws"]
+
+[[project]]
+id = "sap-landscape-map"
+title = "Map an SAP landscape"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["sap-cloud-concepts"]
+brief = "Draw a fictional company, its SAP systems and what depends on them."
+criteria = [
+  "Development, test and production are separate",
+  "Every connection to another system is shown",
+  "Support duties are assigned",
+]
+artifacts = ["Landscape diagram", "Dependency list"]
+free_option = "A paper exercise."
+
+[[project]]
+id = "hana-sizing"
+title = "Size and lay out a HANA system"
+level = "intermediate"
+hours = 8
+cost = "local"
+skills = ["sap-on-aws", "sap-operations"]
+brief = "Choose a certified instance, storage layout and backup plan for a made-up workload."
+criteria = [
+  "The instance is on the certified list",
+  "Storage speed is calculated, not guessed",
+  "Restore time is estimated and compared with the target",
+]
+artifacts = ["Sizing sheet", "Storage layout", "Backup plan"]
+free_option = "A paper exercise using public SAP and AWS documentation."
+
+[[project]]
+id = "failover-design"
+title = "Failover design for a critical system"
+level = "advanced"
+hours = 16
+cost = "local"
+skills = ["enterprise-resilience"]
+brief = "Design and defend failover for an enterprise database."
+criteria = [
+  "Covers loss of a zone and of a Region",
+  "Recovery steps are timed or estimated",
+  "Testing without disrupting users is explained",
+]
+artifacts = ["Design document", "Test plan"]
+free_option = "A design exercise; rehearse with two local databases."

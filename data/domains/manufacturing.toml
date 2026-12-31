@@ -1,0 +1,96 @@
+schema_version = 1
+
+[domain]
+id = "manufacturing"
+name = "Manufacturing"
+order = 64
+group = "Research and industry"
+summary = "Connecting machines, understanding them and planning around them."
+aws_categories = ["Manufacturing", "Industrial"]
+keywords = ["manufacturing", "industrial", "sitewise", "twinmaker", "factory", "plc", "opc-ua", "predictive maintenance", "digital twin", "supply chain", "scada"]
+notice = "Amazon Lookout for Equipment, Amazon Lookout for Vision and AWS IoT Events have closed, and Amazon Monitron takes no new customers. Paths here use IoT SiteWise and general machine learning."
+
+[[skill]]
+id = "industrial-concepts"
+name = "Factory data basics"
+area = "Concepts"
+level = "beginner"
+summary = "Machines, controllers and production figures, and why they are hard to join up."
+check = "explain what stops a factory from seeing its own data"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "industrial-data"
+name = "Collecting machine data"
+area = "Data"
+level = "intermediate"
+summary = "Modelling equipment in AWS IoT SiteWise and turning signals into measures."
+check = "model a machine and calculate how well it is running"
+requires = ["industrial-concepts", "iot-core"]
+
+[[skill]]
+id = "digital-twins"
+name = "Digital twins"
+area = "Modelling"
+level = "intermediate"
+summary = "A live model of a line or building that people can explore."
+check = "link a 3D scene to live readings and use it to answer a question"
+requires = ["industrial-data"]
+
+[[skill]]
+id = "connected-factory"
+name = "A connected factory by design"
+area = "Design"
+level = "advanced"
+summary = "Edge processing, safety and the supply chain, designed as one system."
+check = "design a factory system that keeps working when the internet does not"
+requires = ["industrial-data", "greengrass-edge", "network-protection"]
+recommends = ["digital-twins"]
+
+[[project]]
+id = "factory-walk"
+title = "Follow one product through a factory"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["industrial-concepts"]
+brief = "Trace one product from order to delivery and mark where data is lost or typed twice."
+criteria = [
+  "Every hand-over is shown",
+  "Three missing measurements are named",
+  "One improvement needs no new technology",
+]
+artifacts = ["Process map", "Data gap list"]
+free_option = "A paper exercise; public factory tour videos work as a source."
+
+[[project]]
+id = "machine-health-board"
+title = "Is this machine healthy?"
+level = "intermediate"
+hours = 12
+cost = "low-cost"
+skills = ["industrial-data"]
+brief = "Model a simulated machine and show one honest number for how well it is running."
+criteria = [
+  "The formula and its limits are explained",
+  "Missing readings are not counted as good ones",
+  "An operator could act on it",
+]
+artifacts = ["Asset model", "Dashboard", "Simulator"]
+free_option = "Simulate the machine and use an open-source time series database locally."
+
+[[project]]
+id = "offline-factory"
+title = "The factory that stays up"
+level = "advanced"
+hours = 16
+cost = "low-cost"
+skills = ["connected-factory"]
+brief = "Design and test a line controller link that survives a day without the internet."
+criteria = [
+  "Nothing is lost during the outage",
+  "Safety never depends on the cloud",
+  "Updates can be rolled back at the machine",
+]
+artifacts = ["Design", "Outage test log", "Threat model"]
+free_option = "Run the edge software in local containers and cut its network."

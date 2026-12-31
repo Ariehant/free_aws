@@ -168,10 +168,7 @@ fn every_move_includes_work_in_both_fields() {
         );
         for id in &g.projects {
             assert!(p.steps.iter().any(|s| s.item == *id), "{}: {id} is missing", g.id);
-            assert!(
-                c.domains_of_skills(&c.projects[id].skills).len() > 1,
-                "{id} is in one field"
-            );
+            assert!(c.mixes_fields(&c.projects[id].skills), "{id} is in one field");
         }
         assert!(
             p.total_minutes < fresh.total_minutes,
@@ -189,7 +186,7 @@ fn a_known_field_brings_a_mixed_project_without_a_ready_made_move() {
         // The project may use an advanced skill of the field they come from.
         let mut known = c.domain_targets(from, Level::Intermediate);
         let used = g.projects.iter().flat_map(|x| &c.projects[x].skills);
-        known.extend(used.filter(|s| c.skills[*s].domain == from).cloned());
+        known.extend(used.filter(|s| c.overlap(from, &c.skills[*s].domain)).cloned());
         let p = run(
             &c,
             &Request {
@@ -200,7 +197,8 @@ fn a_known_field_brings_a_mixed_project_without_a_ready_made_move() {
         );
         let mixed = p.steps.iter().filter_map(|s| c.projects.get(&s.item)).any(|x| {
             let fields = c.domains_of_skills(&x.skills);
-            fields.contains(&from) && fields.contains(&into)
+            let uses = |id: &str| fields.iter().any(|f| c.overlap(id, f));
+            uses(from) && uses(into)
         });
         assert!(mixed, "{from} into {into} has no project that joins them");
     }
@@ -325,4 +323,35 @@ fn knowing_one_field_shortens_the_study_for_another() {
             assert!(n <= 1, "{} into {}: {n} mixed projects", from.id, into.id);
         }
     }
+}
+
+#[test]
+fn a_broad_field_means_all_of_its_parts() {
+    let c = catalog();
+    // Saved answers and links used these ids when each was a single field.
+    for id in [
+        "data-analytics",
+        "machine-learning",
+        "generative-ai",
+        "operations",
+        "migration",
+        "security",
+        "space-geospatial",
+        "enterprise-workloads",
+        "health-life-sciences",
+    ] {
+        assert!(c.domain(id).is_none() && c.field_name(id).is_some(), "{id}");
+        let mut parts: Vec<String> = c
+            .members(id)
+            .flat_map(|d| c.domain_targets(&d.id, Level::Advanced))
+            .collect();
+        parts.sort();
+        assert!(c.members(id).count() > 1, "{id}");
+        assert_eq!(parts, c.domain_targets(id, Level::Advanced), "{id}");
+    }
+    assert!(c.overlap("security", "identity-access") && c.overlap("identity-access", "security"));
+    assert!(!c.overlap("identity-access", "threat-response"));
+    // Two parts of one broad field are not a mixed project.
+    assert!(!c.mixes_fields(&ids(&["iam-policies", "data-protection"])));
+    assert!(c.mixes_fields(&ids(&["iam-policies", "rag"])));
 }

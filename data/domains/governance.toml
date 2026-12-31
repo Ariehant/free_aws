@@ -1,31 +1,24 @@
 schema_version = 1
 
 [domain]
-id = "operations"
-name = "Operations and governance"
+id = "governance"
+name = "Governance"
 order = 17
 group = "Build and run"
-summary = "Seeing what is happening, keeping it in order and staying in control of many accounts."
-aws_categories = ["Management & Governance", "Management and Governance", "Cloud Operations"]
-keywords = ["cloudwatch", "cloudtrail", "systems manager", "control tower", "organizations", "observability", "cloud operations", "cloudops", "sysops", "governance", "aws config", "monitoring"]
+family = "operations"
+summary = "Rules, records and guardrails for many teams and accounts."
+aws_categories = ["Governance", "Management Tools"]
+keywords = ["governance", "control tower", "organizations", "cloudtrail", "aws config", "landing zone", "tagging", "service catalog", "audit", "guardrails"]
+notice = "AWS Audit Manager and CloudTrail Lake no longer take new customers."
 
 [[skill]]
-id = "monitoring-basics"
-name = "Monitoring with CloudWatch"
-area = "Observability"
+id = "account-governance"
+name = "Organising accounts and resources"
+area = "Concepts"
 level = "beginner"
-summary = "Metrics, logs, dashboards and alarms."
-check = "create an alarm that would wake you only when it matters"
-requires = ["aws-core-services"]
-
-[[skill]]
-id = "systems-manager"
-name = "Managing servers with Systems Manager"
-area = "Operations"
-level = "intermediate"
-summary = "Patching, remote access and automation without SSH."
-check = "patch and run a command on servers without opening a port"
-requires = ["ec2-basics", "iam-basics"]
+summary = "Why companies use several accounts, and how tags show who owns what."
+check = "explain how accounts and tags keep teams apart and costs clear"
+requires = ["aws-core-services", "shared-responsibility"]
 
 [[skill]]
 id = "audit-config"
@@ -38,13 +31,14 @@ requires = ["iam-basics"]
 recommends = ["monitoring-basics"]
 
 [[skill]]
-id = "observability"
-name = "Observability and tracing"
-area = "Observability"
-level = "advanced"
-summary = "Connecting metrics, logs and traces to explain unfamiliar failures."
-check = "follow one slow request across three services"
-requires = ["monitoring-basics", "lambda-basics"]
+id = "preventive-controls"
+name = "Limits that apply to everyone"
+area = "Controls"
+level = "intermediate"
+summary = "Organisation-wide policies that stop a risky action before it happens."
+check = "write a policy that blocks a risky action in every account and test it"
+requires = ["account-governance", "iam-policies"]
+recommends = ["audit-config"]
 
 [[skill]]
 id = "multi-account"
@@ -56,20 +50,20 @@ check = "design an account structure with preventive and detective controls"
 requires = ["iam-policies", "audit-config"]
 
 [[project]]
-id = "useful-dashboard"
-title = "One useful dashboard"
+id = "tagging-plan"
+title = "A tagging plan people will follow"
 level = "beginner"
 hours = 4
-cost = "low-cost"
-skills = ["monitoring-basics"]
-brief = "Monitor a small service with one dashboard and two alarms, and justify every chart."
+cost = "local"
+skills = ["account-governance"]
+brief = "Write the shortest tagging plan that answers who owns a resource, what it is for and when it can go."
 criteria = [
-  "Each chart answers a stated question",
-  "An alarm is tested end to end",
-  "Nothing on the dashboard is decorative",
+  "Every tag answers a question someone asks",
+  "Allowed values are listed",
+  "It says what happens to untagged resources",
 ]
-artifacts = ["Dashboard definition", "Alarm test note"]
-free_option = "Use Prometheus and Grafana in containers."
+artifacts = ["Tagging plan", "Ten labelled examples"]
+free_option = "A paper exercise."
 
 [[project]]
 id = "compliance-watch"

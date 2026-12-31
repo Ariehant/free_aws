@@ -1,0 +1,178 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-amazon-location-service-geofences"
+title = "Amazon Location Service Geofences"
+url = "https://docs.aws.amazon.com/location/latest/developerguide/geofences.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Location Service"]
+skills = ["asset-tracking"]
+outcomes = ["Describe how entering and leaving an area is detected"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/location/latest/developerguide/geofences.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-amazon-location-service-routes"
+title = "Amazon Location Service Routes"
+url = "https://docs.aws.amazon.com/location/latest/developerguide/routes.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Location Service"]
+skills = ["location-services"]
+outcomes = ["Calculate routes and travel times"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/location/latest/developerguide/routes.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-amazon-location-service-trackers"
+title = "Amazon Location Service trackers"
+url = "https://docs.aws.amazon.com/location/latest/developerguide/trackers.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Location Service"]
+skills = ["asset-tracking"]
+outcomes = ["Store and read device positions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/location/latest/developerguide/trackers.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-examples-geospatial-queries"
+title = "Examples: Geospatial queries"
+url = "https://docs.aws.amazon.com/athena/latest/ug/geospatial-example-queries.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+own_account = true
+services = ["Amazon Athena"]
+skills = ["spatial-analysis"]
+outcomes = ["Join data by location"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/athena/latest/ug/geospatial-example-queries.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-amazon-location-service-geofences"
+title = "Get started with Amazon Location Service Geofences"
+url = "https://docs.aws.amazon.com/location/latest/developerguide/geofence-gs.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Location Service"]
+skills = ["asset-tracking"]
+outcomes = ["Create a first geofence"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/location/latest/developerguide/geofence-gs.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-query-geospatial-data"
+title = "Query geospatial data"
+url = "https://docs.aws.amazon.com/athena/latest/ug/querying-geospatial-data.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Athena"]
+skills = ["spatial-analysis"]
+outcomes = ["Query points and areas with SQL"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/athena/latest/ug/querying-geospatial-data.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-tutorial-using-spatial-sql-functions-with-amazon-redshift"
+title = "Tutorial: Using spatial SQL functions with Amazon Redshift"
+url = "https://docs.aws.amazon.com/redshift/latest/dg/spatial-tutorial.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+own_account = true
+services = ["Amazon Redshift"]
+skills = ["spatial-analysis"]
+outcomes = ["Work through distance and area questions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/redshift/latest/dg/spatial-tutorial.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-location-service"
+title = "What is Amazon Location Service"
+url = "https://docs.aws.amazon.com/location/latest/developerguide/what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Location Service"]
+skills = ["location-services"]
+outcomes = ["Add maps, search and routes to an application"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/location/latest/developerguide/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "getting-started-with-amazon-location-service"
+title = "Getting Started with Amazon Location Service"
+url = "https://skillbuilder.aws/learn/6PN7VSPNC7/getting-started-with-amazon-location-service/5QVEWJCR4S"
+kind = "course"
+level = "beginner"
+minutes = 20
+access = "free"
+services = ["Amazon Location Service"]
+skills = ["location-services"]
+outcomes = ["Describe how the service works"]
+verified_on = "2026-12-31"
+status = "deprecated"
+status_note = "AWS retired this course on 30 April 2026. The service itself is still documented."
+replaced_by = "docs-what-is-amazon-location-service"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/6PN7VSPNC7/getting-started-with-amazon-location-service/5QVEWJCR4S"
+method = "search-index"
+supports = "Title, duration and retirement notice"
+
+[[resource]]
+id = "registry-of-open-data-on-aws"
+title = "Registry of Open Data on AWS"
+url = "https://registry.opendata.aws/"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["Amazon S3"]
+skills = ["geospatial-concepts", "open-earth-data", "geospatial-ml", "earth-observation-basics"]
+outcomes = ["Find a satellite dataset, its licence and a worked example"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://registry.opendata.aws/"
+method = "search-index"
+supports = "Title, link and public access, from the indexed copy of the page"

@@ -598,11 +598,12 @@ impl<'a> Builder<'a> {
             .flat_map(|g| &g.projects)
             .collect();
         let has_required = !required.is_empty();
-        // Skills the learner brings from a field they know, not the basics
-        // that every field shares.
+        // Fields the learner comes from. Basics that every field shares do not
+        // count, nor do skills they have only because another one builds on them.
+        let implied: BTreeSet<&String> = known.iter().flat_map(|k| &self.catalog.skills[k].requires).collect();
         let brings: BTreeSet<&str> = known
             .iter()
-            .filter(|k| !self.needed.contains(*k))
+            .filter(|k| !self.needed.contains(*k) && !implied.contains(k))
             .filter(|k| self.catalog.skills[*k].level > Level::Beginner)
             .map(|k| self.catalog.skills[k].domain.as_str())
             .collect();
@@ -688,8 +689,8 @@ impl<'a> Builder<'a> {
                 "You will have covered everything it uses: {}.",
                 self.list(self.catalog.projects[&p.id].skills.iter())
             )];
-            let fields = self.catalog.domains_of_skills(&p.skills);
-            if fields.len() > 1 {
+            if self.catalog.mixes_fields(&p.skills) {
+                let fields = self.catalog.domains_of_skills(&p.skills);
                 let names: Vec<&str> = fields
                     .iter()
                     .filter_map(|d| self.catalog.domain(d))

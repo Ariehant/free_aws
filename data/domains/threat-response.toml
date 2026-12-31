@@ -1,0 +1,115 @@
+schema_version = 1
+
+[domain]
+id = "threat-response"
+name = "Threat detection and incident response"
+order = 22
+group = "Protect"
+family = "security"
+summary = "Noticing attacks, closing weak spots and handling the bad day."
+aws_categories = ["Threat Detection", "Incident Response"]
+keywords = ["guardduty", "security hub", "incident response", "threat detection", "detective", "inspector", "waf", "shield", "vulnerability", "network firewall", "security lake", "ransomware"]
+
+[[skill]]
+id = "attack-basics"
+name = "How cloud attacks happen"
+area = "Concepts"
+level = "beginner"
+summary = "The common ways in, what attackers do next, and the traces they leave."
+check = "describe how a leaked key becomes an incident and where it would show"
+requires = ["shared-responsibility", "aws-core-services"]
+
+[[skill]]
+id = "threat-detection"
+name = "Threat detection"
+area = "Detection"
+level = "intermediate"
+summary = "GuardDuty, Security Hub and Inspector findings."
+check = "triage a finding and decide whether it is real"
+requires = ["iam-basics", "attack-basics"]
+recommends = ["audit-config"]
+
+[[skill]]
+id = "network-protection"
+name = "Network and edge protection"
+area = "Infrastructure"
+level = "intermediate"
+summary = "Firewalls, WAF and protection against denial of service."
+check = "block a class of web attack without blocking real users"
+requires = ["vpc-basics", "iam-basics"]
+
+[[skill]]
+id = "vulnerability-management"
+name = "Finding and fixing weak spots"
+area = "Prevention"
+level = "intermediate"
+summary = "Scanning for known flaws and deciding which to fix first."
+check = "rank a list of findings by real risk and explain the order"
+requires = ["attack-basics", "ec2-basics"]
+recommends = ["systems-manager"]
+
+[[skill]]
+id = "incident-response"
+name = "Incident response"
+area = "Detection"
+level = "advanced"
+summary = "Preparing, containing, investigating and learning."
+check = "contain a leaked credential and reconstruct what it did"
+requires = ["threat-detection", "iam-policies", "audit-config"]
+
+[[skill]]
+id = "security-architecture"
+name = "Security architecture"
+area = "Infrastructure"
+level = "advanced"
+summary = "Layered defences, zero trust and threat modelling."
+check = "threat-model a design and choose controls in order of value"
+requires = ["iam-policies", "data-protection", "network-protection"]
+
+[[project]]
+id = "read-the-findings"
+title = "Read ten security findings"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["attack-basics"]
+brief = "Take ten published sample findings and explain each to a colleague who is not technical."
+criteria = [
+  "Each explanation says what happened and what to do first",
+  "False alarms are separated from real ones",
+  "One finding is traced back to its log entry",
+]
+artifacts = ["Plain-language report", "Priority list"]
+free_option = "AWS documents every finding type publicly; no account is needed."
+
+[[project]]
+id = "fix-first-list"
+title = "What to fix first"
+level = "intermediate"
+hours = 8
+cost = "local"
+skills = ["vulnerability-management"]
+brief = "Scan an old open-source application and turn hundreds of findings into a list of five."
+criteria = [
+  "The order uses exposure, not just the published score",
+  "Two findings are safely ignored with a reason",
+  "A second scan shows the fixes worked",
+]
+artifacts = ["Ranked list", "Fixes", "Before-and-after scan"]
+free_option = "Open-source scanners run on your computer."
+
+[[project]]
+id = "incident-exercise"
+title = "Leaked-key incident exercise"
+level = "advanced"
+hours = 14
+cost = "low-cost"
+skills = ["incident-response", "security-architecture"]
+brief = "Run a tabletop and hands-on exercise in which a fake access key leaks, then contain and investigate it."
+criteria = [
+  "The timeline is rebuilt from logs only",
+  "Containment steps are timed",
+  "Three improvements are made afterwards",
+]
+artifacts = ["Incident report", "Response runbook"]
+free_option = "Investigate published sample CloudTrail logs offline."

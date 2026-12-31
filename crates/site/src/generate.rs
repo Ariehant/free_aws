@@ -27,20 +27,21 @@ macro_rules! page {
 }
 
 type Goals<'a> = &'a [(&'static str, Vec<&'a Goal>)];
+type Choices<'a> = &'a [(String, Vec<(String, String)>)];
 type Groups<'a> = &'a [(&'a str, Vec<&'a Domain>)];
 
 page!(Home, "home.html", { goals: Goals<'a>, main: Goals<'a>, more: Goals<'a>, groups: Groups<'a>, sample: Vec<(&'static str, StepView)>, domain_count: usize });
-page!(Build, "build.html", { goals: Goals<'a>, moves: Vec<&'a Goal>, domains: &'a [Domain] });
+page!(Build, "build.html", { goals: Goals<'a>, moves: Vec<&'a Goal>, choices: Choices<'a> });
 page!(Paths, "paths.html", { goals: Goals<'a>, groups: Groups<'a>, hours: u32 });
 page!(PathPage, "path.html", {
-    summary: &'a str, notice: &'a str, coming_from: Option<&'a Domain>, credential: Option<CredentialView>, facts: String, warnings: Vec<String>, query: String,
+    summary: &'a str, notice: &'a str, coming_from: &'a [&'a Domain], credential: Option<CredentialView>, facts: String, warnings: Vec<String>, query: String,
     steps: Vec<StepView>, graph: String, order: Vec<(String, String, String)>, next: Vec<(String, String)>,
 });
 page!(Map, "map.html", { groups: Vec<(&'a str, Vec<DomainLinks>)> });
 page!(MapDomain, "map_domain.html", {
-    domain: &'a Domain, domains: &'a [Domain], graph: String, skills: Vec<&'a Skill>, leads_to: Vec<(String, String, String)>,
+    domain: &'a Domain, groups: Groups<'a>, graph: String, skills: Vec<&'a Skill>, leads_to: Vec<(String, String, String)>,
 });
-page!(Explore, "explore.html", { goals: Goals<'a>, domains: &'a [Domain], total: usize, retired: usize, counts: Vec<(&'a Domain, usize, usize)> });
+page!(Explore, "explore.html", { goals: Goals<'a>, choices: Choices<'a>, total: usize, retired: usize, counts: Vec<(&'a Domain, usize, usize)> });
 page!(Subject, "subject.html", {
     domain: &'a Domain, areas: Vec<(&'a str, Vec<&'a Skill>)>, projects: Vec<&'a Project>, moves: Vec<&'a Goal>, resources: Vec<ResourceView>,
 });
@@ -48,7 +49,7 @@ page!(SkillPage, "skill.html", {
     domain: &'a Domain, skill: &'a Skill, links: Vec<(&'static str, Vec<(String, String, String)>)>,
     resources: Vec<ResourceView>, projects: Vec<&'a Project>,
 });
-page!(Projects, "projects.html", { groups: Vec<(&'a Domain, Vec<(&'a Project, String, String)>)> });
+page!(Projects, "projects.html", { choices: Choices<'a>, groups: Vec<(&'a Domain, Vec<(&'a Project, String, String)>)> });
 page!(ProjectPage, "project.html", { x: &'a Project, mix: String, moves: Vec<&'a Goal>, skills: Vec<(String, String)>, json: String });
 page!(My, "my.html", {});
 page!(CoveragePage, "coverage.html", { rows: &'a [DomainCoverage], full: usize, partial: usize, none: usize });
@@ -90,13 +91,22 @@ fn data_files(c: &Catalog) -> Result<Vec<(String, Vec<u8>)>> {
     let json = |v: &dyn erased::Json| v.json();
     let graph = Catalog {
         resources: Default::default(),
-        // Shown on the static pages only; the engine does not read it.
+        // Left out: details that only the static pages and tools read.
         goals: c
             .goals
             .iter()
             .map(|g| Goal {
                 credential: None,
                 ..g.clone()
+            })
+            .collect(),
+        domains: c
+            .domains
+            .iter()
+            .map(|d| Domain {
+                aws_categories: Vec::new(),
+                keywords: Vec::new(),
+                ..d.clone()
             })
             .collect(),
         ..c.clone()
@@ -170,6 +180,7 @@ impl Site<'_> {
     fn pages(&self, c: &Catalog, w: &mut Writer) -> Result<()> {
         let goals = goal_groups(c);
         let groups = domain_groups(c);
+        let choices = field_choices(c);
 
         for g in &c.goals {
             let after: Vec<&Goal> = match g.kind {
@@ -177,12 +188,15 @@ impl Site<'_> {
                 GoalKind::Move => c
                     .goals
                     .iter()
-                    .filter(|x| x.kind == GoalKind::Move && x.from == g.into)
+                    .filter(|x| x.kind == GoalKind::Move)
+                    .filter(|x| matches!((&x.from, &g.into), (Some(a), Some(b)) if c.overlap(a, b)))
                     .collect(),
                 _ => Vec::new(),
             };
-            let coming_from = g.from.as_deref().and_then(|d| c.domain(d));
-            let known = coming_from.map_or(Vec::new(), |d| c.domain_targets(&d.id, Level::Intermediate));
+            let known = g
+                .from
+                .as_deref()
+                .map_or(Vec::new(), |d| c.domain_targets(d, Level::Intermediate));
             self.path(
                 c,
                 w,
@@ -191,10 +205,10 @@ impl Site<'_> {
                     title: g.name.clone(),
                     summary: &g.summary,
                     notice: "",
-                    coming_from,
+                    coming_from: g.from.as_deref().map_or(Vec::new(), |d| c.members(d).collect()),
                     credential: g.credential.as_ref().map(|x| credential(c, x)),
-                    query: match coming_from {
-                        Some(d) => format!("goal={}&from={}:intermediate", g.id, d.id),
+                    query: match &g.from {
+                        Some(d) => format!("goal={}&from={d}:intermediate", g.id),
                         None => format!("goal={}", g.id),
                     },
                     request: Request {
@@ -239,7 +253,7 @@ impl Site<'_> {
                         title: format!("{}: {}", d.name, level.label().to_lowercase()),
                         summary: &d.summary,
                         notice: d.notice.as_deref().unwrap_or(""),
-                        coming_from: None,
+                        coming_from: Vec::new(),
                         credential: None,
                         query: format!("subject={}:{}", d.id, level.slug()),
                         request: Request {
@@ -287,7 +301,7 @@ impl Site<'_> {
                     p,
                     goals: &goals,
                     moves: moves.into_iter().flat_map(|(_, v)| v).collect(),
-                    domains: &c.domains,
+                    choices: &choices,
                 }
                 .render()
             },
@@ -351,7 +365,7 @@ impl Site<'_> {
                 Explore {
                     p,
                     goals: &goals,
-                    domains: &c.domains,
+                    choices: &choices,
                     total,
                     retired: c.resources.len() - total,
                     counts,
@@ -368,12 +382,20 @@ impl Site<'_> {
             |p| {
                 Projects {
                     p,
+                    choices: &choices,
                     groups: c
                         .domains
                         .iter()
                         .map(|d| {
                             let list = projects_of(c, &d.id).into_iter();
-                            let row = |x| (x, mix(c, x), c.domains_of_skills(&x.skills).join(" "));
+                            // Every id a filter may ask for: its fields and their families.
+                            let ids = |x: &Project| {
+                                let used = c.domains_of_skills(&x.skills).into_iter().filter_map(|i| c.domain(i));
+                                let all = used.chain([d]).flat_map(|d| [Some(&d.id), d.family.as_ref()]);
+                                let all: BTreeSet<&str> = all.flatten().map(String::as_str).collect();
+                                all.into_iter().collect::<Vec<_>>().join(" ")
+                            };
+                            let row = |x| (x, mix(c, x), ids(x));
                             (d, list.map(row).collect())
                         })
                         .collect(),
@@ -460,7 +482,7 @@ impl Site<'_> {
                     MapDomain {
                         p,
                         domain: d,
-                        domains: &c.domains,
+                        groups: &groups,
                         graph: layout::svg(
                             c,
                             &shown,
@@ -502,7 +524,7 @@ impl Site<'_> {
                         moves: c
                             .goals
                             .iter()
-                            .filter(|g| g.from.as_ref() == Some(&d.id) || g.into.as_ref() == Some(&d.id))
+                            .filter(|g| [&g.from, &g.into].into_iter().flatten().any(|x| c.overlap(x, &d.id)))
                             .collect(),
                         resources: list.into_iter().map(|r| resource(c, r)).collect(),
                     }
@@ -591,7 +613,7 @@ impl Site<'_> {
                     p,
                     summary: spec.summary,
                     notice: spec.notice,
-                    coming_from: spec.coming_from,
+                    coming_from: &spec.coming_from,
                     credential: spec.credential.clone(),
                     facts: facts.clone(),
                     warnings: result.warnings.iter().map(|x| x.message.clone()).collect(),
@@ -613,7 +635,7 @@ struct PathSpec<'a> {
     summary: &'a str,
     notice: &'a str,
     /// The field this path assumes the learner already works in.
-    coming_from: Option<&'a Domain>,
+    coming_from: Vec<&'a Domain>,
     credential: Option<CredentialView>,
     query: String,
     request: Request,

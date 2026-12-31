@@ -1,0 +1,139 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-transform-for-vmware-getting-started"
+title = "AWS Transform for VMware Getting Started"
+url = "https://skillbuilder.aws/learn/8GN2SB52TS/aws-transform-for-vmware-getting-started/HXUDQBJ2JM"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS Transform"]
+skills = ["vmware-migration"]
+outcomes = ["Move VMware environments with an assisted service"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/8GN2SB52TS/aws-transform-for-vmware-getting-started/HXUDQBJ2JM"
+method = "search-index"
+supports = "title, level, duration and free access"
+
+[[resource]]
+id = "docs-amazon-evs-architecture"
+title = "Amazon EVS architecture"
+url = "https://docs.aws.amazon.com/evs/latest/userguide/architecture.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Elastic VMware Service"]
+skills = ["evs-environments"]
+outcomes = ["Draw the network of an environment"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/evs/latest/userguide/architecture.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-aws-transform-migrations-including-vmware"
+title = "AWS Transform: Migrations (including VMware)"
+url = "https://docs.aws.amazon.com/transform/latest/userguide/transform-app-vmware.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["AWS Transform"]
+skills = ["vmware-options", "vmware-migration"]
+outcomes = ["Describe moving virtual machines to native services"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/transform/latest/userguide/transform-app-vmware.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-concepts-and-components-of-amazon-evs"
+title = "Concepts and components of Amazon EVS"
+url = "https://docs.aws.amazon.com/evs/latest/userguide/concepts.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Elastic VMware Service"]
+skills = ["evs-environments"]
+outcomes = ["Name the parts of an environment"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/evs/latest/userguide/concepts.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-amazon-elastic-vmware-service"
+title = "Get started with Amazon Elastic VMware Service"
+url = "https://docs.aws.amazon.com/evs/latest/userguide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Elastic VMware Service"]
+skills = ["evs-environments"]
+outcomes = ["Follow the steps to create an environment"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/evs/latest/userguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-migrate-vmware-workloads-to-amazon-evs-with-hcx"
+title = "Migrate VMware workloads to Amazon EVS with HCX"
+url = "https://docs.aws.amazon.com/evs/latest/userguide/migrate-evs-hcx.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Elastic VMware Service"]
+skills = ["vmware-migration"]
+outcomes = ["Move machines between VMware environments"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/evs/latest/userguide/migrate-evs-hcx.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-resilience-for-amazon-evs"
+title = "Resilience for Amazon EVS"
+url = "https://docs.aws.amazon.com/evs/latest/userguide/disaster-recovery-resiliency.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Elastic VMware Service"]
+skills = ["vmware-resilience"]
+outcomes = ["Know what fails and what recovers"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/evs/latest/userguide/disaster-recovery-resiliency.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-evs"
+title = "What is Amazon EVS?"
+url = "https://docs.aws.amazon.com/evs/latest/userguide/what-is-evs.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["Amazon Elastic VMware Service"]
+skills = ["vmware-options"]
+outcomes = ["Describe running VMware Cloud Foundation on AWS"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/evs/latest/userguide/what-is-evs.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"

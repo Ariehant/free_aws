@@ -1,14 +1,15 @@
 schema_version = 1
 
 [domain]
-id = "generative-ai"
-name = "Generative AI"
-order = 32
+id = "genai-apps"
+name = "Generative AI applications"
+order = 34
 group = "Data and AI"
-summary = "Building useful, safe applications on foundation models."
+family = "generative-ai"
+summary = "Building useful tools on foundation models, and proving they work."
 aws_categories = ["Generative AI"]
-keywords = ["generative ai", "bedrock", "foundation model", "foundation models", "prompt", "amazon q", "llm", "agentic", "agents", "rag", "nova", "agentcore", "kiro"]
-notice = "Amazon Bedrock Agents Classic, Amazon Kendra and Amazon Q Business stopped taking new customers in 2026. Paths here use Bedrock AgentCore and Knowledge Bases."
+keywords = ["generative ai", "bedrock", "foundation model", "foundation models", "prompt", "amazon q", "llm", "rag", "nova", "kiro", "knowledge bases"]
+notice = "Amazon Kendra and Amazon Q Business stopped taking new customers in 2026, and Amazon Q Developer plugins are being replaced by Kiro. Paths here use Bedrock Knowledge Bases."
 
 [[skill]]
 id = "genai-concepts"
@@ -62,15 +63,6 @@ requires = ["bedrock-basics", "prompt-engineering"]
 recommends = ["s3-basics"]
 
 [[skill]]
-id = "genai-agents"
-name = "AI agents"
-area = "Applications"
-level = "advanced"
-summary = "Models that plan and call tools, within limits."
-check = "build an agent with safe tools and a clear stopping rule"
-requires = ["rag", "lambda-basics"]
-
-[[skill]]
 id = "genai-evaluation"
 name = "Evaluating and securing generative AI"
 area = "Production"
@@ -113,17 +105,17 @@ artifacts = ["Application code", "Evaluation report"]
 free_option = "Use an open-weight model and a local vector index."
 
 [[project]]
-id = "bounded-agent"
-title = "Agent with limits"
+id = "release-gate"
+title = "Release gate for an AI feature"
 level = "advanced"
-hours = 24
-cost = "billable"
-skills = ["genai-agents", "genai-evaluation"]
-brief = "Build an agent that completes a real multi-step task using tools it cannot misuse."
+hours = 16
+cost = "low-cost"
+skills = ["genai-evaluation", "rag"]
+brief = "Build a test that decides whether a changed prompt or model is good enough to release."
 criteria = [
-  "Irreversible actions need approval",
-  "An injected instruction is ignored in tests",
-  "Steps and spend have hard limits",
+  "The pass mark is set before the results are seen",
+  "A deliberately worse version is rejected",
+  "Scores from a model are compared with scores from a person",
 ]
-artifacts = ["Agent code", "Safety test suite", "Trace of a full run"]
-free_option = "Run the agent on a local model with mock tools."
+artifacts = ["Evaluation set", "Automated test", "Decision record"]
+free_option = "Use open models on your own computer."

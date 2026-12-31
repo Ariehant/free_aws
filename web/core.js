@@ -185,6 +185,9 @@ export function data(path) {
   return cache.get(path);
 }
 export const graph = () => data("graph.json");
+/** Domain ids an id stands for: itself, or every part of a broad field. */
+export const members = (g, id) => g.domains.filter((d) => d.id === id || d.family === id).map((d) => d.id);
+
 export const shard = (domain) => data(`resources/${encodeURIComponent(domain)}.json`);
 
 export class EngineError extends Error {

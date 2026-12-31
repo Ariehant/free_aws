@@ -1,13 +1,14 @@
 schema_version = 1
 
 [domain]
-id = "health-life-sciences"
-name = "Healthcare and life sciences"
+id = "healthcare"
+name = "Healthcare"
 order = 61
 group = "Research and industry"
-summary = "Handling health data and scientific workflows responsibly."
-aws_categories = ["Healthcare", "Life Sciences", "Healthcare and Life Sciences"]
-keywords = ["healthcare", "health", "life sciences", "genomics", "healthlake", "healthomics", "hipaa", "medical", "clinical"]
+family = "health-life-sciences"
+summary = "Handling patient records and medical images responsibly."
+aws_categories = ["Healthcare", "Healthcare and Life Sciences"]
+keywords = ["healthcare", "health", "healthlake", "hipaa", "medical", "clinical", "fhir", "dicom", "patient", "healthimaging"]
 
 [[skill]]
 id = "health-compliance"
@@ -29,12 +30,12 @@ without_aws = true
 requires = ["health-compliance", "analytics-concepts"]
 
 [[skill]]
-id = "genomics-workflows"
-name = "Genomics workflows"
-area = "Research"
+id = "medical-imaging"
+name = "Medical images"
+area = "Data"
 level = "intermediate"
-summary = "Running bioinformatics pipelines at scale."
-check = "run a sequence pipeline and trace each output to its input"
+summary = "Storing scans in the DICOM format and finding them again quickly."
+check = "import a test scan and retrieve one image from it"
 requires = ["health-compliance", "s3-basics"]
 
 [[skill]]

@@ -1,24 +1,25 @@
 schema_version = 1
 
 [domain]
-id = "space-geospatial"
-name = "Satellite and geospatial"
-order = 43
+id = "satellite"
+name = "Satellite and Earth observation"
+order = 44
 group = "Devices and physical systems"
-summary = "Working with Earth observation, maps and satellite links."
-aws_categories = ["Satellite", "Geospatial"]
-keywords = ["satellite", "ground station", "geospatial", "earth observation", "location service", "space"]
+family = "space-geospatial"
+summary = "Receiving, reading and analysing images of the Earth."
+aws_categories = ["Satellite"]
+keywords = ["satellite", "ground station", "earth observation", "space", "imagery", "sentinel", "landsat", "remote sensing"]
 notice = "SageMaker geospatial capabilities stopped taking new customers in 2026. Paths here use open data and general SageMaker AI features."
 
 [[skill]]
-id = "geospatial-concepts"
-name = "Geospatial data concepts"
+id = "earth-observation-basics"
+name = "Reading satellite images"
 area = "Concepts"
 level = "beginner"
-summary = "Coordinates, rasters, vectors and satellite bands."
-check = "explain the difference between raster and vector data and reproject a point"
+summary = "Bands, resolution, revisit time and clouds, and what an image cannot show."
+check = "pick a public image source for a question and say what it cannot answer"
 without_aws = true
-requires = ["aws-core-services"]
+requires = ["geospatial-concepts"]
 
 [[skill]]
 id = "open-earth-data"
@@ -27,16 +28,7 @@ area = "Data"
 level = "intermediate"
 summary = "Finding and reading public imagery without downloading everything."
 check = "read only the part of an image you need"
-requires = ["geospatial-concepts", "s3-basics"]
-
-[[skill]]
-id = "location-services"
-name = "Maps, routing and tracking"
-area = "Applications"
-level = "intermediate"
-summary = "Adding maps, search and geofences with Amazon Location Service."
-check = "raise an event when a tracked asset leaves an area"
-requires = ["geospatial-concepts", "iam-basics"]
+requires = ["earth-observation-basics", "s3-basics"]
 
 [[skill]]
 id = "ground-station"
@@ -62,7 +54,7 @@ title = "Before-and-after satellite view"
 level = "beginner"
 hours = 5
 cost = "local"
-skills = ["geospatial-concepts"]
+skills = ["geospatial-concepts", "earth-observation-basics"]
 brief = "Compare two public satellite images of a place you know and describe what changed."
 criteria = [
   "Dates, source and resolution are stated",

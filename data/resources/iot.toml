@@ -94,7 +94,7 @@ kind = "documentation"
 level = "intermediate"
 access = "free"
 services = ["AWS IoT SiteWise"]
-skills = ["iot-data"]
+skills = ["iot-data", "industrial-concepts"]
 outcomes = ["Model equipment and store its measurements"]
 verified_on = "2026-12-31"
 
@@ -111,7 +111,7 @@ kind = "documentation"
 level = "intermediate"
 access = "free"
 services = ["AWS IoT TwinMaker"]
-skills = ["iot-data"]
+skills = ["iot-data", "digital-twins"]
 outcomes = ["Explain what a digital twin adds to raw telemetry"]
 verified_on = "2026-12-31"
 

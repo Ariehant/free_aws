@@ -1,0 +1,123 @@
+schema_version = 1
+
+[[resource]]
+id = "building-with-aws-iot-sitewise"
+title = "Building with AWS IoT SiteWise"
+url = "https://skillbuilder.aws/learn/YDNRZCN1WR/building-with-aws-iot-sitewise/3T3Z4DFGHT"
+kind = "course"
+level = "intermediate"
+minutes = 135
+access = "free"
+services = ["AWS IoT SiteWise"]
+skills = ["industrial-data"]
+outcomes = ["Model equipment and collect its data, in the cloud and at the edge"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/YDNRZCN1WR/building-with-aws-iot-sitewise/3T3Z4DFGHT"
+method = "search-index"
+supports = "title, level, duration and free access"
+
+[[resource]]
+id = "docs-configure-edge-data-processing-for-aws-iot-sitewise-models-and-assets"
+title = "Configure edge data processing for AWS IoT SiteWise models and assets"
+url = "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/edge-processing.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS IoT SiteWise"]
+skills = ["connected-factory"]
+outcomes = ["Keep calculations running on site"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/edge-processing.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-aws-iot-twinmaker"
+title = "Getting started with AWS IoT TwinMaker"
+url = "https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS IoT TwinMaker"]
+skills = ["digital-twins"]
+outcomes = ["Create a first workspace and entity"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/iot-twinmaker/latest/guide/twinmaker-gs.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-model-industrial-assets-in-aws-iot-sitewise"
+title = "Model industrial assets in AWS IoT SiteWise"
+url = "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/industrial-asset-models.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS IoT SiteWise"]
+skills = ["industrial-data"]
+outcomes = ["Describe machines as models"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/industrial-asset-models.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-supply-chain-lens"
+title = "Supply Chain Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/supply-chain-lens/supply-chain-lens.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["connected-factory"]
+outcomes = ["Review a supply chain design against published good practice"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/supply-chain-lens/supply-chain-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-use-the-aws-iot-sitewise-demo"
+title = "Use the AWS IoT SiteWise demo"
+url = "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started-demo.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS IoT SiteWise"]
+skills = ["industrial-data"]
+outcomes = ["Explore a ready-made demo factory"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started-demo.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "manufacturing-learning-plan-data-and-machine-learning"
+title = "Manufacturing Learning Plan: Data and Machine Learning"
+url = "https://skillbuilder.aws/learning-plan/QD2B2Z2R1H/manufacturing-learning-plan-data-and-machine-learning/E4K647RZD6"
+kind = "learning-plan"
+level = "beginner"
+minutes = 295
+access = "unverified"
+services = ["Amazon Kinesis", "AWS Glue", "Amazon Athena"]
+skills = ["industrial-concepts"]
+outcomes = ["Bring machine data into AWS and analyse it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learning-plan/QD2B2Z2R1H/manufacturing-learning-plan-data-and-machine-learning/E4K647RZD6"
+method = "search-index"
+supports = "title and duration. Access was not shown"

@@ -69,6 +69,54 @@ method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
 
 [[resource]]
+id = "docs-guide-for-aws-large-migrations"
+title = "Guide for AWS large migrations"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/introduction.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["large-migrations"]
+outcomes = ["Follow the stages of a large migration"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-portfolio-playbook-for-aws-large-migrations"
+title = "Portfolio playbook for AWS large migrations"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-portfolio-playbook/introduction.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["large-migrations", "migration-assessment"]
+outcomes = ["Turn an inventory into waves"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-portfolio-playbook/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-strategy-and-best-practices-for-aws-large-migrations"
+title = "Strategy and best practices for AWS large migrations"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-large-scale-migrations/introduction.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["large-migrations"]
+outcomes = ["Set up people and process for a large move"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-large-scale-migrations/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
 id = "docs-what-is-aws-transform-mgn"
 title = "What Is AWS Transform MGN?"
 url = "https://docs.aws.amazon.com/mgn/latest/ug/what-is-mgn.html"
@@ -84,36 +132,3 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/mgn/latest/ug/what-is-mgn.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
-
-[[resource]]
-id = "getting-started-with-aws-transform"
-title = "Getting Started with AWS Transform"
-url = "https://skillbuilder.aws/learn/YFPGA3F2KW/getting-started-with-aws-transform/6WYTNTB1EA"
-kind = "course"
-level = "beginner"
-access = "unverified"
-services = ["AWS Transform"]
-skills = ["modernization", "migration-assessment"]
-outcomes = ["Describe what AWS Transform automates in a modernisation project"]
-verified_on = "2026-12-31"
-
-[[resource.evidence]]
-url = "https://skillbuilder.aws/learn/YFPGA3F2KW/getting-started-with-aws-transform/6WYTNTB1EA"
-method = "search-index"
-supports = "Title and link only"
-
-[[resource]]
-id = "phased-approach-to-modernizing-applications-process"
-title = "Phased approach to modernizing applications: process"
-url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-phased-approach/process.html"
-kind = "documentation"
-level = "advanced"
-access = "free"
-skills = ["modernization"]
-outcomes = ["Plan modernisation in stages rather than one rewrite"]
-verified_on = "2026-12-31"
-
-[[resource.evidence]]
-url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-phased-approach/process.html"
-method = "search-index"
-supports = "Title, link and public access, from the indexed copy of the page"

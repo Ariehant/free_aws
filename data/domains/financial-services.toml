@@ -1,0 +1,97 @@
+schema_version = 1
+
+[domain]
+id = "financial-services"
+name = "Financial services"
+order = 63
+group = "Research and industry"
+summary = "Payments, market data and systems that may not fail."
+aws_categories = ["Financial Services"]
+keywords = ["financial services", "bank", "banking", "payments", "fintech", "insurance", "capital markets", "trading", "payment cryptography", "open banking"]
+notice = "Amazon FinSpace has closed and Amazon Fraud Detector no longer takes new customers. Paths here use general services."
+
+[[skill]]
+id = "finance-responsibilities"
+name = "Rules that shape financial systems"
+area = "Concepts"
+level = "beginner"
+summary = "What regulators, customers and auditors expect from a bank or insurer in the cloud."
+check = "list what a bank must show before it runs a system in the cloud"
+requires = ["shared-responsibility"]
+
+[[skill]]
+id = "payment-systems"
+name = "Payments"
+area = "Payments"
+level = "intermediate"
+summary = "How a card payment is protected, and who holds which key."
+check = "follow a card payment from tap to approval and name each check"
+requires = ["finance-responsibilities", "data-protection"]
+
+[[skill]]
+id = "financial-data"
+name = "Market, risk and customer data"
+area = "Data"
+level = "intermediate"
+summary = "Sharing financial data between teams without losing track of it."
+check = "design how market or claims data reaches three teams with different rights"
+requires = ["finance-responsibilities", "analytics-concepts"]
+recommends = ["data-lake"]
+
+[[skill]]
+id = "financial-resilience"
+name = "Systems that may not stop"
+area = "Resilience"
+level = "advanced"
+summary = "Surviving the loss of a zone, a Region or your own clean data."
+check = "design recovery for a payment system, including a cyber attack"
+requires = ["finance-responsibilities", "high-availability", "backup-recovery"]
+recommends = ["disaster-recovery"]
+
+[[project]]
+id = "bank-cloud-brief"
+title = "Cloud brief for a small bank"
+level = "beginner"
+hours = 5
+cost = "local"
+skills = ["finance-responsibilities"]
+brief = "Write the two pages a small bank should read before moving its first system."
+criteria = [
+  "Duties of the bank and of AWS are separate",
+  "Public rules for one real country are cited",
+  "It says what to do if the bank wants to leave",
+]
+artifacts = ["Two-page brief", "Question list for the provider"]
+free_option = "A paper exercise using public rules."
+
+[[project]]
+id = "payment-ledger"
+title = "Payment ledger that adds up"
+level = "intermediate"
+hours = 12
+cost = "local"
+skills = ["payment-systems"]
+brief = "Build a small ledger that never loses or repeats a payment, even when requests are sent twice."
+criteria = [
+  "Every entry has an equal and opposite entry",
+  "A repeated request changes nothing",
+  "Secrets and card numbers never reach the logs",
+]
+artifacts = ["Ledger code", "Failure tests", "Data-flow diagram"]
+free_option = "Runs on a local database with made-up card numbers."
+
+[[project]]
+id = "bad-day-plan"
+title = "Bad day at the bank"
+level = "advanced"
+hours = 14
+cost = "local"
+skills = ["financial-resilience"]
+brief = "Plan and rehearse recovery when a payment system and its backups are both under attack."
+criteria = [
+  "Clean data is proven clean before it is used",
+  "Payments made during the outage are reconciled",
+  "Each step has an owner and a time",
+]
+artifacts = ["Recovery plan", "Rehearsal notes", "Reconciliation method"]
+free_option = "A tabletop exercise."

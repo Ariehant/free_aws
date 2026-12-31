@@ -34,6 +34,7 @@ An unknown duration uses a fixed allowance for the resource type (`Kind::assumed
 ## Extending the taxonomy
 
 - **New domain:** add `data/domains/<id>.toml` with its skills and three projects. Pages, paths, map, filters and coverage follow. No code changes.
+- **Splitting a domain:** put the old id in `data/families.toml`, set `family = "<old id>"` on each part and leave skill ids alone. A family id is accepted wherever a person or a move names a field, and means all its parts, so saved answers, links and moves keep working.
 - **New skill:** add it to a domain file. Subject paths include it automatically; goals include it when something they target requires it.
 - **New goal, move or credential:** add it to a file in `data/goals/`. The validator checks that a move's project uses both fields, that exam weights add up to 100, that a path teaches every skill it claims for an exam, and that a badge or microcredential path ends with the thing that awards it.
 - **New resource:** add it to any file in `data/resources/`. The subjects it appears in come from its skills, so a cross-domain course is stored once.

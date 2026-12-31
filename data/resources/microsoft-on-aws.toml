@@ -1,0 +1,170 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-amazon-rds-for-microsoft-sql-server"
+title = "Amazon RDS for Microsoft SQL Server"
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SQLServer.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon RDS"]
+skills = ["sql-server-on-aws"]
+outcomes = ["Describe what a managed SQL Server does and does not allow"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SQLServer.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-aws-managed-microsoft-ad"
+title = "AWS Managed Microsoft AD"
+url = "https://docs.aws.amazon.com/directoryservice/latest/admin-guide/directory_microsoft_ad.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Directory Service"]
+skills = ["windows-workloads"]
+outcomes = ["Run a managed Active Directory"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/directoryservice/latest/admin-guide/directory_microsoft_ad.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-best-practices-and-recommendations-for-sql-server-clustering-on-amazon-ec2"
+title = "Best practices and recommendations for SQL Server clustering on Amazon EC2"
+url = "https://docs.aws.amazon.com/sql-server-ec2/latest/userguide/aws-sql-ec2-clustering.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon EC2"]
+skills = ["microsoft-architecture"]
+outcomes = ["Cluster SQL Server across zones"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sql-server-ec2/latest/userguide/aws-sql-ec2-clustering.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-fsx-for-windows-file-server"
+title = "Getting started with Amazon FSx for Windows File Server"
+url = "https://docs.aws.amazon.com/fsx/latest/WindowsGuide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon FSx for Windows File Server"]
+skills = ["windows-workloads"]
+outcomes = ["Create a Windows file share and connect to it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/fsx/latest/WindowsGuide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-aws-managed-microsoft-ad"
+title = "Getting started with AWS Managed Microsoft AD"
+url = "https://docs.aws.amazon.com/directoryservice/latest/admin-guide/ms_ad_getting_started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Directory Service"]
+skills = ["windows-workloads"]
+outcomes = ["Create a directory and join a server"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/directoryservice/latest/admin-guide/ms_ad_getting_started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-microsoft-workloads-lens"
+title = "Microsoft Workloads Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/microsoft-workloads-lens/microsoft-workloads-lens.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["microsoft-architecture"]
+outcomes = ["Review a Microsoft design against published good practice"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/microsoft-workloads-lens/microsoft-workloads-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-migrating-microsoft-sql-server-databases-to-the-aws-cloud"
+title = "Migrating Microsoft SQL Server databases to the AWS Cloud"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/migration-sql-server/introduction.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["sql-server-on-aws"]
+outcomes = ["Choose a way to move a SQL Server database"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/migration-sql-server/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-optimize-costs-for-microsoft-workloads-on-aws"
+title = "Optimize costs for Microsoft workloads on AWS"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/optimize-costs-microsoft-workloads/introduction.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["enterprise-concepts", "microsoft-architecture"]
+outcomes = ["See what drives the cost of Microsoft systems"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/optimize-costs-microsoft-workloads/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-license-manager"
+title = "What is AWS License Manager?"
+url = "https://docs.aws.amazon.com/license-manager/latest/userguide/license-manager.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["AWS License Manager"]
+skills = ["enterprise-concepts"]
+outcomes = ["Track licences you bring with you"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/license-manager/latest/userguide/license-manager.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-microsoft-sql-server-on-amazon-ec2"
+title = "What is Microsoft SQL Server on Amazon EC2?"
+url = "https://docs.aws.amazon.com/sql-server-ec2/latest/userguide/sql-server-on-ec2-overview.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon EC2"]
+skills = ["sql-server-on-aws"]
+outcomes = ["Describe running SQL Server on your own servers"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sql-server-ec2/latest/userguide/sql-server-on-ec2-overview.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"

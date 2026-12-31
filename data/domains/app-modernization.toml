@@ -1,0 +1,99 @@
+schema_version = 1
+
+[domain]
+id = "app-modernization"
+name = "Application modernisation"
+order = 20
+group = "Build and run"
+family = "migration"
+summary = "Changing old applications so they are easier to run and change."
+aws_categories = ["Migration & Modernization", "Modernization"]
+keywords = ["modernization", "modernize", "modernizing", "mainframe", "monolith", "microservices", "refactor", "cobol", "aws transform"]
+notice = "AWS Mainframe Modernization and the older .NET modernization tools no longer take new customers. AWS Transform is their successor."
+
+[[skill]]
+id = "modernization-choices"
+name = "When to modernise"
+area = "Concepts"
+level = "beginner"
+summary = "Deciding what is worth changing, how far, and what to leave alone."
+check = "say which applications deserve modernising and which do not"
+requires = ["migration-strategies"]
+
+[[skill]]
+id = "splitting-monoliths"
+name = "Splitting a monolith"
+area = "Design"
+level = "intermediate"
+summary = "Finding a clean edge in an old application and moving one part at a time."
+check = "move one part out of an old application while it keeps running"
+requires = ["modernization-choices", "database-choice"]
+recommends = ["event-driven"]
+
+[[skill]]
+id = "code-transformation"
+name = "Updating old code with AI help"
+area = "Tools"
+level = "intermediate"
+summary = "Using AWS Transform on mainframe and .NET code, and checking what it produces."
+check = "plan an assisted code upgrade and prove the result behaves the same"
+requires = ["modernization-choices"]
+recommends = ["ai-assisted-development"]
+
+[[skill]]
+id = "modernization"
+name = "Modernising applications"
+area = "Execution"
+level = "advanced"
+summary = "Splitting monoliths and adopting containers, functions and managed data."
+check = "plan how to extract one service from a monolith safely"
+requires = ["splitting-monoliths", "container-basics", "lambda-basics"]
+recommends = ["server-db-migration"]
+
+[[project]]
+id = "modernise-or-leave"
+title = "Modernise, move or leave?"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["modernization-choices"]
+brief = "Judge eight fictional applications and argue for leaving at least two of them alone."
+criteria = [
+  "Each choice weighs value against effort",
+  "Two applications are left alone with a reason",
+  "Risks of doing nothing are stated",
+]
+artifacts = ["Decision table", "One-page argument"]
+free_option = "A paper exercise."
+
+[[project]]
+id = "prove-it-behaves"
+title = "Prove an upgrade changed nothing"
+level = "intermediate"
+hours = 10
+cost = "local"
+skills = ["code-transformation"]
+brief = "Record how an old program behaves, upgrade it, and show that the behaviour is the same."
+criteria = [
+  "Tests are written before the upgrade",
+  "Edge cases come from real inputs",
+  "Any difference is explained or fixed",
+]
+artifacts = ["Behaviour tests", "Upgraded code", "Difference report"]
+free_option = "Use any old open-source project and tools on your computer."
+
+[[project]]
+id = "strangle-monolith"
+title = "Extract a service from a monolith"
+level = "advanced"
+hours = 20
+cost = "local"
+skills = ["modernization"]
+brief = "Take an open-source monolith and move one capability into its own service behind a routing layer."
+criteria = [
+  "Users see no change in behaviour",
+  "Traffic can be switched back instantly",
+  "Data ownership is explicit",
+]
+artifacts = ["Before-and-after diagrams", "Working code", "Decision record"]
+free_option = "Everything can run in containers on your computer."

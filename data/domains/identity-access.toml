@@ -1,0 +1,96 @@
+schema_version = 1
+
+[domain]
+id = "identity-access"
+name = "Identity and access"
+order = 21
+group = "Protect"
+family = "security"
+summary = "Deciding who and what can do which things, and proving it."
+aws_categories = ["Security, Identity, & Compliance", "Security, Identity & Compliance", "Security, Identity, and Compliance", "Security"]
+keywords = ["iam", "identity", "identity center", "single sign-on", "access analyzer", "permissions", "least privilege", "zero trust", "federation", "directory service"]
+
+[[skill]]
+id = "iam-basics"
+name = "Identity and access basics"
+area = "Identity"
+level = "beginner"
+summary = "Users, groups, roles, policies and least privilege."
+check = "give a person or program only the access it needs, using a role"
+requires = ["shared-responsibility"]
+
+[[skill]]
+id = "iam-policies"
+name = "Advanced access policies"
+area = "Identity"
+level = "intermediate"
+summary = "Conditions, boundaries, cross-account roles and how a decision is evaluated."
+check = "predict whether a request is allowed when several policies apply"
+requires = ["iam-basics"]
+
+[[skill]]
+id = "workforce-access"
+name = "Sign-in for a whole company"
+area = "People"
+level = "intermediate"
+summary = "One sign-in for staff across many accounts with IAM Identity Center."
+check = "give a new colleague access to the right accounts and remove it again"
+requires = ["iam-policies"]
+recommends = ["account-governance"]
+
+[[skill]]
+id = "access-architecture"
+name = "Access design at scale"
+area = "Design"
+level = "advanced"
+summary = "Attributes, guardrails and analysis instead of hundreds of hand-written policies."
+check = "design access for a growing company without writing a policy per person"
+requires = ["iam-policies", "workforce-access"]
+
+[[project]]
+id = "least-privilege"
+title = "Least-privilege policy workshop"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["iam-basics", "shared-responsibility"]
+brief = "Write policies for three roles in a small company and test what each can and cannot do."
+criteria = [
+  "No policy grants every action on every resource",
+  "Each role has a denied test case",
+  "Reasons are written next to each statement",
+]
+artifacts = ["Policy files", "Test table"]
+free_option = "Policies can be checked with open-source linters and simulators."
+
+[[project]]
+id = "joiner-leaver"
+title = "Joiners, movers and leavers"
+level = "intermediate"
+hours = 8
+cost = "low-cost"
+skills = ["workforce-access"]
+brief = "Set up sign-in for three job roles and show what happens when someone changes job or leaves."
+criteria = [
+  "Access comes from a group, never from a person",
+  "A leaver loses every session, and you show how fast",
+  "Emergency access is separate and recorded",
+]
+artifacts = ["Access matrix", "Process description", "Test log"]
+free_option = "Use an open-source identity provider in a container."
+
+[[project]]
+id = "access-perimeter"
+title = "Fence around your data"
+level = "advanced"
+hours = 14
+cost = "low-cost"
+skills = ["access-architecture"]
+brief = "Write guardrails so that only your people, from places you expect, can reach your data."
+criteria = [
+  "Each rule has one request it blocks and one it allows",
+  "An access report finds a sharing mistake you planted",
+  "Exceptions have an owner and an end date",
+]
+artifacts = ["Policy files", "Test table", "Access report"]
+free_option = "Policies can be tested with open-source simulators."

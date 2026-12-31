@@ -1,24 +1,6 @@
 schema_version = 1
 
 [[resource]]
-id = "designing-landing-zone-architectures-with-aws-control-tower"
-title = "Designing Landing Zone Architectures with AWS Control Tower"
-url = "https://skillbuilder.aws/learn/F3FJMAK3DW/designing-landing-zone-architectures-with-aws-control-tower/PGWSRNWBCB"
-kind = "course"
-level = "intermediate"
-minutes = 120
-access = "free"
-services = ["AWS Control Tower", "AWS Organizations"]
-skills = ["multi-account"]
-outcomes = ["Plan a multi-account setup with guardrails"]
-verified_on = "2026-12-31"
-
-[[resource.evidence]]
-url = "https://skillbuilder.aws/learn/F3FJMAK3DW/designing-landing-zone-architectures-with-aws-control-tower/PGWSRNWBCB"
-method = "search-index"
-supports = "Title, level, duration and access, from the indexed copy of the page"
-
-[[resource]]
 id = "docs-application-signals"
 title = "Application Signals (Amazon CloudWatch)"
 url = "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Application-Monitoring-Sections.html"
@@ -36,38 +18,19 @@ method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
 
 [[resource]]
-id = "docs-getting-started-with-aws-cloudtrail-tutorials"
-title = "Getting started with AWS CloudTrail tutorials"
-url = "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-tutorial.html"
+id = "docs-aws-systems-manager-patch-manager"
+title = "AWS Systems Manager Patch Manager"
+url = "https://docs.aws.amazon.com/systems-manager/latest/userguide/patch-manager.html"
 kind = "documentation"
 level = "intermediate"
 access = "free"
-own_account = true
-services = ["AWS CloudTrail"]
-skills = ["audit-config"]
-outcomes = ["Find who changed a resource and keep a lasting record"]
+services = ["AWS Systems Manager"]
+skills = ["systems-manager"]
+outcomes = ["Patch servers on a schedule and check the result"]
 verified_on = "2026-12-31"
 
 [[resource.evidence]]
-url = "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-tutorial.html"
-method = "official-page"
-supports = "Title and link. The page opens without signing in. AWS gives no reading time"
-
-[[resource]]
-id = "docs-getting-started-with-aws-config"
-title = "Getting Started with AWS Config"
-url = "https://docs.aws.amazon.com/config/latest/developerguide/getting-started.html"
-kind = "documentation"
-level = "intermediate"
-access = "free"
-own_account = true
-services = ["AWS Config"]
-skills = ["audit-config"]
-outcomes = ["Record configuration history and check it against rules"]
-verified_on = "2026-12-31"
-
-[[resource.evidence]]
-url = "https://docs.aws.amazon.com/config/latest/developerguide/getting-started.html"
+url = "https://docs.aws.amazon.com/systems-manager/latest/userguide/patch-manager.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
 
@@ -89,19 +52,35 @@ method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
 
 [[resource]]
-id = "docs-organizing-your-aws-environment-using-multiple-accounts"
-title = "Organizing Your AWS Environment Using Multiple Accounts"
-url = "https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment/organizing-your-aws-environment.html"
+id = "docs-logging-and-monitoring-guide-for-application-owners"
+title = "Logging and monitoring guide for application owners"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/logging-monitoring-for-application-owners/introduction.html"
 kind = "documentation"
-level = "advanced"
+level = "intermediate"
 access = "free"
-services = ["AWS Organizations"]
-skills = ["multi-account"]
-outcomes = ["Group accounts by purpose and apply policies to each group"]
+services = ["Amazon CloudWatch"]
+skills = ["monitoring-basics", "observability"]
+outcomes = ["Decide what an application should record"]
 verified_on = "2026-12-31"
 
 [[resource.evidence]]
-url = "https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment/organizing-your-aws-environment.html"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/logging-monitoring-for-application-owners/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-well-architected-operational-excellence"
+title = "Well-Architected: Operational excellence"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/framework/operational-excellence.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["observability"]
+outcomes = ["Judge how ready a team is to run what it built"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/framework/operational-excellence.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
 

@@ -305,10 +305,10 @@ pub fn credential(c: &Catalog, x: &Credential) -> CredentialView {
 
 /// Names of the fields a project joins; empty when it stays in one.
 pub fn mix(c: &Catalog, p: &Project) -> String {
-    let fields = c.domains_of_skills(&p.skills);
-    if fields.len() < 2 {
+    if !c.mixes_fields(&p.skills) {
         return String::new();
     }
+    let fields = c.domains_of_skills(&p.skills);
     let names: Vec<&str> = fields
         .iter()
         .filter_map(|d| c.domain(d))
@@ -327,6 +327,26 @@ pub fn domain_groups(c: &Catalog) -> Vec<(&str, Vec<&Domain>)> {
         }
     }
     out
+}
+
+/// Menu choices under their group headings. A family comes before its first
+/// part, so people who know a field by its broad name find it at once.
+pub fn field_choices(c: &Catalog) -> Vec<(String, Vec<(String, String)>)> {
+    let mut seen = BTreeSet::new();
+    domain_groups(c)
+        .into_iter()
+        .map(|(group, domains)| {
+            let mut out = Vec::new();
+            for d in domains {
+                if let Some(f) = d.family.as_ref().filter(|f| seen.insert((*f).clone())) {
+                    let name = c.field_name(f).unwrap_or(f);
+                    out.push((f.clone(), format!("{name}: all parts")));
+                }
+                out.push((d.id.clone(), d.name.clone()));
+            }
+            (group.to_string(), out)
+        })
+        .collect()
 }
 
 pub struct DomainLinks {

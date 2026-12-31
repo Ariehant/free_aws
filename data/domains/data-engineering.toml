@@ -1,13 +1,14 @@
 schema_version = 1
 
 [domain]
-id = "data-analytics"
-name = "Data engineering and analytics"
+id = "data-engineering"
+name = "Data engineering"
 order = 30
 group = "Data and AI"
-summary = "Collecting, preparing, querying and explaining data."
+family = "data-analytics"
+summary = "Collecting, cleaning and storing data so others can trust it."
 aws_categories = ["Analytics", "Data Analytics", "Data"]
-keywords = ["analytics", "data lake", "glue", "athena", "redshift", "kinesis", "emr", "quicksight", "lake formation", "data engineer", "data engineering", "streaming", "opensearch", "msk"]
+keywords = ["data engineer", "data engineering", "data lake", "glue", "kinesis", "emr", "lake formation", "streaming", "msk", "redshift", "data warehouse"]
 
 [[skill]]
 id = "analytics-concepts"
@@ -29,15 +30,6 @@ check = "turn raw files into partitioned, documented tables"
 requires = ["analytics-concepts", "s3-basics", "iam-basics"]
 
 [[skill]]
-id = "athena-sql"
-name = "Querying with Amazon Athena"
-area = "Lakes"
-level = "intermediate"
-summary = "Running SQL directly on files and keeping queries cheap."
-check = "cut the data a query scans by nine tenths"
-requires = ["data-lake"]
-
-[[skill]]
 id = "redshift"
 name = "Data warehousing with Amazon Redshift"
 area = "Warehousing"
@@ -56,15 +48,6 @@ check = "process events as they arrive and handle late ones"
 requires = ["analytics-concepts"]
 
 [[skill]]
-id = "data-visualization"
-name = "Dashboards and reporting"
-area = "Reporting"
-level = "intermediate"
-summary = "Presenting data so that people act on it."
-check = "build a dashboard that answers one clear question"
-requires = ["analytics-concepts"]
-
-[[skill]]
 id = "data-platform"
 name = "Governed data platforms"
 area = "Platform"
@@ -75,20 +58,20 @@ requires = ["data-lake", "athena-sql"]
 recommends = ["redshift", "step-functions"]
 
 [[project]]
-id = "open-data-story"
-title = "Tell a story with open data"
+id = "clean-messy-data"
+title = "Clean a messy data set"
 level = "beginner"
 hours = 5
 cost = "local"
 skills = ["analytics-concepts"]
-brief = "Pick a public data set, ask one question and answer it with a chart."
+brief = "Take a public data set with real faults and turn it into a table someone else could rely on."
 criteria = [
-  "States the question before the answer",
-  "The chart can be regenerated from raw data",
-  "Notes one limit of the data",
+  "Every fault found is listed with a count",
+  "Running the clean-up twice gives the same result",
+  "Rows you removed are kept and explained",
 ]
-artifacts = ["Notebook", "One chart with a paragraph"]
-free_option = "The Registry of Open Data on AWS is public; analyse it on your computer."
+artifacts = ["Cleaning script", "Before-and-after quality table"]
+free_option = "Public data and free tools on your computer are enough."
 
 [[project]]
 id = "mini-lake"

@@ -1,13 +1,14 @@
 schema_version = 1
 
 [domain]
-id = "migration"
-name = "Migration and modernisation"
+id = "workload-migration"
+name = "Migration"
 order = 19
 group = "Build and run"
-summary = "Moving existing systems to AWS and improving them on the way."
-aws_categories = ["Migration & Transfer", "Migration and Transfer", "Migration & Modernization"]
-keywords = ["migration", "migrate", "migrating", "modernization", "modernize", "application migration service", "dms", "mainframe"]
+family = "migration"
+summary = "Moving servers, databases and data to AWS with little downtime."
+aws_categories = ["Migration & Transfer", "Migration and Transfer"]
+keywords = ["migration", "migrate", "migrating", "application migration service", "dms", "datasync", "portfolio", "cutover", "mgn"]
 notice = "AWS Application Migration Service is now called AWS Transform MGN, and AWS Migration Hub no longer takes new customers."
 
 [[skill]]
@@ -38,13 +39,14 @@ check = "move a database with little downtime and check the result"
 requires = ["migration-assessment", "relational-rds", "ec2-basics"]
 
 [[skill]]
-id = "modernization"
-name = "Modernising applications"
-area = "Execution"
+id = "large-migrations"
+name = "Moving hundreds of systems"
+area = "Scale"
 level = "advanced"
-summary = "Splitting monoliths and adopting containers, functions and managed data."
-check = "plan how to extract one service from a monolith safely"
-requires = ["server-db-migration", "container-basics", "lambda-basics"]
+summary = "Planning waves, teams and cutover when there is too much to move at once."
+check = "plan the first three waves of a large migration and defend the order"
+requires = ["server-db-migration"]
+recommends = ["multi-account"]
 
 [[project]]
 id = "portfolio-sort"
@@ -79,17 +81,17 @@ artifacts = ["Migration runbook", "Validation script"]
 free_option = "Replicate between two PostgreSQL containers with logical replication."
 
 [[project]]
-id = "strangle-monolith"
-title = "Extract a service from a monolith"
+id = "wave-plan"
+title = "Plan the first three waves"
 level = "advanced"
-hours = 20
+hours = 12
 cost = "local"
-skills = ["modernization"]
-brief = "Take an open-source monolith and move one capability into its own service behind a routing layer."
+skills = ["large-migrations", "migration-assessment"]
+brief = "Group sixty fictional applications into waves that respect their dependencies."
 criteria = [
-  "Users see no change in behaviour",
-  "Traffic can be switched back instantly",
-  "Data ownership is explicit",
+  "No application moves before something it depends on",
+  "Each wave has a test, a cutover and a way back",
+  "The first wave is small on purpose",
 ]
-artifacts = ["Before-and-after diagrams", "Working code", "Decision record"]
-free_option = "Everything can run in containers on your computer."
+artifacts = ["Wave plan", "Dependency map", "Cutover checklist"]
+free_option = "A planning exercise with made-up applications."

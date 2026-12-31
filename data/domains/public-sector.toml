@@ -1,0 +1,95 @@
+schema_version = 1
+
+[domain]
+id = "public-sector"
+name = "Public sector and non-profits"
+order = 66
+group = "Research and industry"
+summary = "Services for citizens and members, with public money and public rules."
+aws_categories = ["Public Sector", "Government", "Nonprofit", "Education"]
+keywords = ["public sector", "government", "nonprofit", "non-profit", "govcloud", "fedramp", "nist", "data residency", "sovereign", "charity", "citizen", "digital sovereignty"]
+
+[[skill]]
+id = "public-service-concepts"
+name = "Cloud for public services"
+area = "Concepts"
+level = "beginner"
+summary = "Buying, trust and openness when the money and the data belong to the public."
+check = "explain to a public body what changes when it uses the cloud"
+requires = ["cloud-concepts", "shared-responsibility"]
+
+[[skill]]
+id = "data-residency"
+name = "Keeping data in place"
+area = "Rules"
+level = "intermediate"
+summary = "Where data may live, and the ways to keep it there."
+check = "choose an option that keeps records in the country and say what it costs"
+requires = ["public-service-concepts", "aws-global-infrastructure", "s3-basics"]
+
+[[skill]]
+id = "control-mapping"
+name = "From rules to checks"
+area = "Rules"
+level = "intermediate"
+summary = "Turning a public rule set such as NIST or FedRAMP into checks that run by themselves."
+check = "map ten rules to automatic checks and say what is left for people"
+requires = ["public-service-concepts", "audit-config"]
+
+[[skill]]
+id = "citizen-services"
+name = "Public services at scale"
+area = "Design"
+level = "advanced"
+summary = "Services that reach everyone, on their worst day and on any device."
+check = "design a public service that copes with a deadline-day rush"
+requires = ["public-service-concepts", "high-availability", "lambda-basics"]
+recommends = ["user-auth"]
+
+[[project]]
+id = "plain-cloud-policy"
+title = "Cloud policy in plain words"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["public-service-concepts"]
+brief = "Write a one-page cloud policy a small charity or council could adopt this month."
+criteria = [
+  "A volunteer can follow it",
+  "It says what data may not be uploaded",
+  "It names who decides exceptions",
+]
+artifacts = ["One-page policy", "Data list"]
+free_option = "A paper exercise."
+
+[[project]]
+id = "where-is-it-kept"
+title = "Prove where data is kept"
+level = "intermediate"
+hours = 8
+cost = "low-cost"
+skills = ["data-residency", "control-mapping"]
+brief = "Set up storage that cannot leave one country and collect evidence that it did not."
+criteria = [
+  "An attempt to copy data abroad fails",
+  "Backups and logs are covered too",
+  "Evidence is readable by a non-specialist",
+]
+artifacts = ["Policies", "Evidence report"]
+free_option = "Write the policies and test them with open-source simulators."
+
+[[project]]
+id = "deadline-day"
+title = "Deadline day"
+level = "advanced"
+hours = 16
+cost = "low-cost"
+skills = ["citizen-services"]
+brief = "Build a small application form that stays usable when everyone applies in the last hour."
+criteria = [
+  "The load test copies a real rush",
+  "It works with a keyboard and a screen reader",
+  "Nobody loses an answer they typed",
+]
+artifacts = ["Application code", "Load test", "Accessibility check"]
+free_option = "Use local emulators and an open-source load tester."

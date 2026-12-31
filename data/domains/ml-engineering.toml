@@ -1,13 +1,14 @@
 schema_version = 1
 
 [domain]
-id = "machine-learning"
-name = "Machine learning"
-order = 31
+id = "ml-engineering"
+name = "ML engineering and MLOps"
+order = 32
 group = "Data and AI"
-summary = "Framing problems, training models and running them responsibly."
+family = "machine-learning"
+summary = "Training, deploying and looking after your own models."
 aws_categories = ["Machine Learning", "Artificial Intelligence", "AI/ML"]
-keywords = ["machine learning", "sagemaker", "mlops", "deep learning", "rekognition", "comprehend", "model training", "ml engineer"]
+keywords = ["machine learning", "sagemaker", "mlops", "deep learning", "model training", "ml engineer", "model deployment"]
 
 [[skill]]
 id = "ml-concepts"
@@ -20,13 +21,14 @@ without_aws = true
 requires = ["cloud-concepts"]
 
 [[skill]]
-id = "ai-services"
-name = "Ready-made AI services"
-area = "Services"
-level = "beginner"
-summary = "Vision, speech, text and document services that need no training."
-check = "add a ready-made AI service and handle low-confidence answers"
-requires = ["ml-concepts", "aws-core-services"]
+id = "responsible-ai"
+name = "Responsible AI"
+area = "Practice"
+level = "intermediate"
+summary = "Bias, explainability, privacy and human oversight."
+check = "find a bias in a model and say who it affects"
+without_aws = true
+requires = ["ml-concepts"]
 
 [[skill]]
 id = "sagemaker-basics"
@@ -36,16 +38,6 @@ level = "intermediate"
 summary = "Notebooks, data preparation and training jobs."
 check = "train a model on managed infrastructure and compare it with a baseline"
 requires = ["ml-concepts", "s3-basics", "iam-basics"]
-
-[[skill]]
-id = "responsible-ai"
-name = "Responsible AI"
-area = "Practice"
-level = "intermediate"
-summary = "Bias, explainability, privacy and human oversight."
-check = "find a bias in a model and say who it affects"
-without_aws = true
-requires = ["ml-concepts"]
 
 [[skill]]
 id = "model-training"

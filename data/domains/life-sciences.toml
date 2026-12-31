@@ -1,0 +1,96 @@
+schema_version = 1
+
+[domain]
+id = "life-sciences"
+name = "Life sciences and genomics"
+order = 62
+group = "Research and industry"
+family = "health-life-sciences"
+summary = "Running research pipelines that others can repeat and regulators can trust."
+aws_categories = ["Life Sciences"]
+keywords = ["life sciences", "genomics", "healthomics", "bioinformatics", "gxp", "drug discovery", "pharma", "clinical trial", "protein", "sequencing"]
+notice = "The HealthOmics variant and annotation stores no longer take new customers."
+
+[[skill]]
+id = "life-science-concepts"
+name = "Research data and its rules"
+area = "Concepts"
+level = "beginner"
+summary = "What makes research data sensitive, repeatable and acceptable to a regulator."
+check = "list what a regulator would ask about a research system"
+requires = ["shared-responsibility"]
+
+[[skill]]
+id = "genomics-workflows"
+name = "Genomics workflows"
+area = "Research"
+level = "intermediate"
+summary = "Running bioinformatics pipelines at scale."
+check = "run a sequence pipeline and trace each output to its input"
+requires = ["life-science-concepts", "s3-basics"]
+
+[[skill]]
+id = "sequence-storage"
+name = "Storing sequence data"
+area = "Data"
+level = "intermediate"
+summary = "Keeping very large files findable, traceable and affordable."
+check = "choose where raw and finished sequence files live and for how long"
+requires = ["life-science-concepts", "s3-lifecycle-security"]
+
+[[skill]]
+id = "validated-research"
+name = "Validated research platforms"
+area = "Design"
+level = "advanced"
+summary = "A platform where every result can be traced, repeated and defended."
+check = "trace a published result back to its data, code and approval"
+requires = ["genomics-workflows", "sequence-storage", "audit-config"]
+
+[[project]]
+id = "repeat-a-result"
+title = "Repeat a published result"
+level = "beginner"
+hours = 6
+cost = "local"
+skills = ["life-science-concepts"]
+brief = "Take a small public study and try to get the same number."
+criteria = [
+  "Versions of data and tools are recorded",
+  "Any difference is reported, not hidden",
+  "Someone else could follow your notes",
+]
+artifacts = ["Notebook", "List of what was missing"]
+free_option = "Public data and a laptop are enough for a small study."
+
+[[project]]
+id = "traceable-pipeline"
+title = "Traceable sequence pipeline"
+level = "intermediate"
+hours = 12
+cost = "low-cost"
+skills = ["genomics-workflows", "sequence-storage"]
+brief = "Run a small public sequence through a pipeline and record where every output came from."
+criteria = [
+  "Any output leads back to its inputs and tool versions",
+  "A failed step resumes without starting again",
+  "Cost per sample is reported",
+]
+artifacts = ["Workflow definition", "Provenance record", "Cost note"]
+free_option = "Nextflow or WDL runners work locally with test data."
+
+[[project]]
+id = "validation-pack"
+title = "Validation pack for a research tool"
+level = "advanced"
+hours = 14
+cost = "local"
+skills = ["validated-research"]
+brief = "Write the documents a quality team needs before trusting a pipeline."
+criteria = [
+  "Requirements link to tests, and tests to results",
+  "A change to the pipeline triggers a review",
+  "Access and approvals are recorded",
+]
+artifacts = ["Requirements table", "Test report", "Change process"]
+free_option = "A document exercise based on public guidance."

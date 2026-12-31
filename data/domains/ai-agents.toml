@@ -1,0 +1,97 @@
+schema_version = 1
+
+[domain]
+id = "ai-agents"
+name = "AI agents"
+order = 35
+group = "Data and AI"
+family = "generative-ai"
+summary = "Software that plans, uses tools and acts, within limits you set."
+aws_categories = ["Agentic AI"]
+keywords = ["agentic", "agent", "agents", "agentcore", "strands", "model context protocol", "mcp", "multi-agent"]
+notice = "Amazon Bedrock Agents is now called Agents Classic and stopped taking new customers in 2026. Paths here use Bedrock AgentCore."
+
+[[skill]]
+id = "agent-concepts"
+name = "What AI agents are"
+area = "Concepts"
+level = "beginner"
+summary = "How an agent plans, uses tools and remembers, and when a fixed workflow is better."
+check = "say whether a task needs an agent, a workflow or neither"
+requires = ["genai-concepts"]
+
+[[skill]]
+id = "agent-tools"
+name = "Giving agents tools"
+area = "Building"
+level = "intermediate"
+summary = "Connecting an agent to functions and data through the Model Context Protocol."
+check = "give an agent one tool it can use and cannot misuse"
+requires = ["agent-concepts", "bedrock-basics", "lambda-basics"]
+
+[[skill]]
+id = "genai-agents"
+name = "AI agents"
+area = "Applications"
+level = "advanced"
+summary = "Models that plan and call tools, within limits."
+check = "build an agent with safe tools and a clear stopping rule"
+requires = ["agent-tools", "rag"]
+
+[[skill]]
+id = "agent-operations"
+name = "Running agents safely"
+area = "Operations"
+level = "advanced"
+summary = "Identity, limits, tracing and approval for agents in daily use."
+check = "trace what an agent did and stop it doing more than it should"
+requires = ["genai-agents", "iam-policies"]
+recommends = ["genai-evaluation"]
+
+[[project]]
+id = "agent-or-not"
+title = "Agent, workflow or neither?"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["agent-concepts"]
+brief = "Take six tasks from your own work and decide how much freedom software should have in each."
+criteria = [
+  "Each task lists what could go wrong",
+  "At least one task is better done by a fixed workflow",
+  "Actions that need approval are marked",
+]
+artifacts = ["Decision table", "Diagram of one task"]
+free_option = "A paper exercise."
+
+[[project]]
+id = "one-good-tool"
+title = "One good tool for an agent"
+level = "intermediate"
+hours = 10
+cost = "local"
+skills = ["agent-tools"]
+brief = "Write a tool server that lets an agent look something up, and make it hard to misuse."
+criteria = [
+  "Bad input gets an error the agent can act on",
+  "The tool can do nothing its description does not say",
+  "Tests run without a model",
+]
+artifacts = ["Tool server code", "Tests", "Short usage guide"]
+free_option = "The Model Context Protocol is open source; run the server and an open model locally."
+
+[[project]]
+id = "bounded-agent"
+title = "Agent with limits"
+level = "advanced"
+hours = 24
+cost = "billable"
+skills = ["genai-agents", "genai-evaluation"]
+brief = "Build an agent that completes a real multi-step task using tools it cannot misuse."
+criteria = [
+  "Irreversible actions need approval",
+  "An injected instruction is ignored in tests",
+  "Steps and spend have hard limits",
+]
+artifacts = ["Agent code", "Safety test suite", "Trace of a full run"]
+free_option = "Run the agent on a local model with mock tools."

@@ -1,36 +1,6 @@
 schema_version = 1
 
 [[resource]]
-id = "amazon-kendra-getting-started"
-title = "Amazon Kendra Getting Started"
-url = "https://skillbuilder.aws/learn/K33HPDXZG1/amazon-kendra-getting-started/3FX91GJYHT"
-kind = "course"
-level = "beginner"
-minutes = 90
-access = "free"
-services = ["Amazon Kendra"]
-skills = ["ai-services"]
-outcomes = ["Describe managed enterprise search"]
-verified_on = "2026-12-31"
-status = "deprecated"
-status_note = "AWS listed Amazon Kendra as in maintenance on 30 June 2026. New customers cannot start using it."
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/training/ramp-up-guides/"
-method = "official-listing"
-supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/training/faqs/"
-method = "search-index"
-supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
-
-[[resource.evidence]]
-url = "https://docs.aws.amazon.com/general/latest/gr/maintenance_services.html"
-method = "official-page"
-supports = "Service status"
-
-[[resource]]
 id = "amazon-sagemaker-ai-getting-started"
 title = "Amazon SageMaker AI Getting Started"
 url = "https://skillbuilder.aws/learn/R9R8GZ9TJ1/amazon-sagemaker-ai-getting-started/HDQAT92WP2"
@@ -69,52 +39,6 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/FXFTA818BY/amazon-sagemaker-jumpstart-foundations/JHCWA81C7B"
 method = "search-index"
 supports = "Title and link only"
-
-[[resource]]
-id = "amazon-textract-getting-started"
-title = "Amazon Textract Getting Started"
-url = "https://skillbuilder.aws/learn/W2KFDZAWAK/amazon-textract-getting-started/ZVR1M8TBZW"
-kind = "course"
-level = "beginner"
-minutes = 60
-access = "free"
-services = ["Amazon Textract"]
-skills = ["ai-services"]
-outcomes = ["Read text and tables from scanned documents"]
-verified_on = "2026-12-31"
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/training/ramp-up-guides/"
-method = "official-listing"
-supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/training/faqs/"
-method = "search-index"
-supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
-
-[[resource]]
-id = "amazon-transcribe-getting-started"
-title = "Amazon Transcribe Getting Started"
-url = "https://skillbuilder.aws/learn/22AZF7ATPA/amazon-transcribe-getting-started/4SGMUYJC99"
-kind = "course"
-level = "beginner"
-minutes = 90
-access = "free"
-services = ["Amazon Transcribe"]
-skills = ["ai-services"]
-outcomes = ["Turn speech into text"]
-verified_on = "2026-12-31"
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/training/ramp-up-guides/"
-method = "official-listing"
-supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/training/faqs/"
-method = "search-index"
-supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
 
 [[resource]]
 id = "aws-mlops-demonstrated"
@@ -260,29 +184,6 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/16ASDUHF86/fundamentals-of-machine-learning-and-artificial-intelligence/M7JZCTA94N"
 method = "search-index"
 supports = "Title, level, duration and access, from the indexed copy of the page"
-
-[[resource]]
-id = "getting-started-with-amazon-comprehend"
-title = "Getting Started with Amazon Comprehend"
-url = "https://skillbuilder.aws/learn/UJP5BWF9QA/getting-started-with-amazon-comprehend/5RH7N6SY7G"
-kind = "course"
-level = "beginner"
-minutes = 90
-access = "free"
-services = ["Amazon Comprehend"]
-skills = ["ai-services"]
-outcomes = ["Extract sentiment and entities from text"]
-verified_on = "2026-12-31"
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/training/ramp-up-guides/"
-method = "official-listing"
-supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
-
-[[resource.evidence]]
-url = "https://aws.amazon.com/training/faqs/"
-method = "search-index"
-supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
 
 [[resource]]
 id = "machine-learning-essentials-for-business-and-technical-decision-makers"

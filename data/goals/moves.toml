@@ -240,10 +240,90 @@ into = "generative-ai"
 skills = ["genai-concepts", "prompt-engineering", "ai-assisted-development", "genai-evaluation"]
 projects = ["ai-business-case"]
 
+[[goal]]
+id = "from-data-analytics-into-financial-services"
+name = "Data into financial services"
+kind = "move"
+summary = "Banks run on data that must be right, explained and on time."
+from = "data-analytics"
+into = "financial-services"
+skills = ["finance-responsibilities", "financial-data", "payment-systems"]
+projects = ["suspicious-payments"]
+
+[[goal]]
+id = "from-security-into-financial-services"
+name = "Security into financial services"
+kind = "move"
+summary = "Protect the systems that attackers want most."
+from = "security"
+into = "financial-services"
+skills = ["finance-responsibilities", "payment-systems", "financial-resilience"]
+projects = ["payment-threat-model"]
+
+[[goal]]
+id = "from-iot-into-manufacturing"
+name = "Internet of Things into manufacturing"
+kind = "move"
+summary = "Your devices already talk. Now make a factory understand them."
+from = "iot"
+into = "manufacturing"
+skills = ["industrial-concepts", "industrial-data", "digital-twins"]
+projects = ["line-stoppage-finder"]
+
+[[goal]]
+id = "from-robotics-into-manufacturing"
+name = "Robotics into manufacturing"
+kind = "move"
+summary = "Take one robot to a whole line, with a live model of both."
+from = "robotics"
+into = "manufacturing"
+skills = ["industrial-data", "digital-twins", "connected-factory"]
+projects = ["robot-cell-twin"]
+
+[[goal]]
+id = "from-networking-into-telecom"
+name = "Networking into telecommunications"
+kind = "move"
+summary = "You know how packets move. Learn the networks that carry calls."
+from = "networking"
+into = "telecom"
+skills = ["telecom-concepts", "telecom-edge", "network-functions"]
+projects = ["edge-placement-study"]
+
+[[goal]]
+id = "from-data-analytics-into-advertising-marketing"
+name = "Data into advertising and marketing"
+kind = "move"
+summary = "Measure what works without following people around."
+from = "data-analytics"
+into = "advertising-marketing"
+skills = ["marketing-messages", "customer-matching", "privacy-collaboration"]
+projects = ["campaign-lift"]
+
+[[goal]]
+id = "from-security-into-public-sector"
+name = "Security into the public sector"
+kind = "move"
+summary = "Public bodies need people who can turn rules into working controls."
+from = "security"
+into = "public-sector"
+skills = ["public-service-concepts", "data-residency", "control-mapping"]
+projects = ["rules-to-controls"]
+
+[[goal]]
+id = "from-hpc-research-into-life-sciences"
+name = "Research computing into life sciences"
+kind = "move"
+summary = "Put your batch jobs to work on sequences, and make each result traceable."
+from = "hpc-research"
+into = "life-sciences"
+skills = ["life-science-concepts", "genomics-workflows", "sequence-storage"]
+projects = ["faster-pipeline"]
+
 [[project]]
 id = "attack-your-assistant"
 title = "Attack and defend your own AI assistant"
-domain = "generative-ai"
+domain = "ai-agents"
 level = "advanced"
 hours = 20
 cost = "low-cost"
@@ -261,7 +341,7 @@ free_option = "Run an open model and mock tools on your own computer; policies c
 [[project]]
 id = "unusual-login-detector"
 title = "Find unusual activity in access logs"
-domain = "machine-learning"
+domain = "ml-engineering"
 level = "intermediate"
 hours = 16
 cost = "local"
@@ -297,7 +377,7 @@ free_option = "Open-source scanners run in any free build service or on your own
 [[project]]
 id = "security-data-lake"
 title = "Search months of security logs"
-domain = "data-analytics"
+domain = "data-engineering"
 level = "intermediate"
 hours = 16
 cost = "low-cost"
@@ -315,7 +395,7 @@ free_option = "Use published sample logs with DuckDB or another local SQL engine
 [[project]]
 id = "classifier-or-llm"
 title = "Classic model or language model?"
-domain = "generative-ai"
+domain = "genai-apps"
 level = "intermediate"
 hours = 16
 cost = "low-cost"
@@ -351,7 +431,7 @@ free_option = "ROS 2, an open simulator and a small open model all run locally."
 [[project]]
 id = "readmission-model-card"
 title = "Hospital readmission model, with its limits"
-domain = "health-life-sciences"
+domain = "healthcare"
 level = "advanced"
 hours = 20
 cost = "local"
@@ -369,7 +449,7 @@ free_option = "Synthea creates free synthetic patient records."
 [[project]]
 id = "feature-pipeline"
 title = "Data pipeline a model can trust"
-domain = "data-analytics"
+domain = "data-engineering"
 level = "intermediate"
 hours = 18
 cost = "low-cost"
@@ -387,7 +467,7 @@ free_option = "Parquet files, DuckDB and scikit-learn do the same job locally."
 [[project]]
 id = "demand-forecast"
 title = "Forecast demand from your own tables"
-domain = "machine-learning"
+domain = "ml-engineering"
 level = "intermediate"
 hours = 16
 cost = "local"
@@ -405,7 +485,7 @@ free_option = "Public sales or energy data and open-source tools are enough."
 [[project]]
 id = "ask-your-tables"
 title = "Ask questions of your tables in plain language"
-domain = "generative-ai"
+domain = "genai-apps"
 level = "intermediate"
 hours = 18
 cost = "low-cost"
@@ -441,7 +521,7 @@ free_option = "Use Mosquitto for messaging and a local database."
 [[project]]
 id = "protect-shared-data"
 title = "Share data without oversharing"
-domain = "security"
+domain = "data-compliance"
 level = "intermediate"
 hours = 14
 cost = "low-cost"
@@ -459,7 +539,7 @@ free_option = "PostgreSQL row and column permissions teach the same design local
 [[project]]
 id = "auto-contain"
 title = "Contain a leaked key automatically"
-domain = "security"
+domain = "threat-response"
 level = "advanced"
 hours = 18
 cost = "low-cost"
@@ -477,7 +557,7 @@ free_option = "Replay sample logs through the same logic on your own computer."
 [[project]]
 id = "model-release-pipeline"
 title = "Release a model like software"
-domain = "machine-learning"
+domain = "ml-engineering"
 level = "advanced"
 hours = 22
 cost = "low-cost"
@@ -531,7 +611,7 @@ free_option = "Open-source cost estimators work from code without an AWS account
 [[project]]
 id = "document-intake"
 title = "Document intake that knows when to ask"
-domain = "generative-ai"
+domain = "genai-apps"
 level = "intermediate"
 hours = 18
 cost = "low-cost"
@@ -585,7 +665,7 @@ free_option = "Run the back end locally with AWS SAM."
 [[project]]
 id = "zero-trust-segment"
 title = "Split a flat network safely"
-domain = "security"
+domain = "threat-response"
 level = "intermediate"
 hours = 16
 cost = "low-cost"
@@ -603,7 +683,7 @@ free_option = "Model it with Linux network namespaces or a free network simulato
 [[project]]
 id = "predict-robot-faults"
 title = "Predict a robot fault before it happens"
-domain = "machine-learning"
+domain = "ml-engineering"
 level = "intermediate"
 hours = 20
 cost = "local"
@@ -621,7 +701,7 @@ free_option = "Record faults in simulation; everything runs locally."
 [[project]]
 id = "stolen-device"
 title = "The stolen device exercise"
-domain = "security"
+domain = "threat-response"
 level = "advanced"
 hours = 16
 cost = "low-cost"
@@ -639,7 +719,7 @@ free_option = "Use a local MQTT broker with certificates."
 [[project]]
 id = "live-to-lake"
 title = "Copy a live database without slowing it"
-domain = "data-analytics"
+domain = "data-engineering"
 level = "intermediate"
 hours = 16
 cost = "low-cost"
@@ -657,7 +737,7 @@ free_option = "PostgreSQL logical replication and DuckDB show the same ideas loc
 [[project]]
 id = "ai-business-case"
 title = "AI business case with evidence"
-domain = "generative-ai"
+domain = "genai-apps"
 level = "intermediate"
 hours = 10
 cost = "local"
@@ -671,3 +751,142 @@ criteria = [
 ]
 artifacts = ["Results table", "Two-page business case"]
 free_option = "Any free AI assistant is enough. Do not paste confidential information into it."
+
+[[project]]
+id = "suspicious-payments"
+title = "Spot suspicious payments as they arrive"
+domain = "financial-services"
+level = "intermediate"
+hours = 16
+cost = "local"
+skills = ["streaming-data", "payment-systems"]
+brief = "Stream made-up payments, flag the odd ones within seconds and explain every flag."
+criteria = [
+  "Honest customers wrongly stopped are counted",
+  "Every flag has a reason a person can read",
+  "Late and repeated messages do not change the totals",
+  "No real card number is used",
+]
+artifacts = ["Streaming code", "Error table", "Example explanations"]
+free_option = "Use an open-source stream processor and made-up payments on your computer."
+
+[[project]]
+id = "payment-threat-model"
+title = "Threat model for a payment"
+domain = "financial-services"
+level = "intermediate"
+hours = 12
+cost = "local"
+skills = ["iam-policies", "payment-systems"]
+brief = "Follow one payment through a system and find how each step could be abused."
+criteria = [
+  "Every place a card number exists is marked",
+  "At least ten threats are ranked by harm",
+  "The three worst have a tested control",
+  "Who may use each key is written as a policy",
+]
+artifacts = ["Data-flow diagram", "Threat list", "Policy files"]
+free_option = "A design exercise; policies can be tested with open-source simulators."
+
+[[project]]
+id = "line-stoppage-finder"
+title = "Why did the line stop?"
+domain = "manufacturing"
+level = "intermediate"
+hours = 16
+cost = "low-cost"
+skills = ["iot-core", "industrial-data"]
+brief = "Connect three simulated machines and show which one caused each stoppage."
+criteria = [
+  "A chain of stoppages is traced to its first cause",
+  "Lost connections are not mistaken for stoppages",
+  "A shift leader can read the result in one minute",
+]
+artifacts = ["Simulator", "Asset model", "Stoppage report"]
+free_option = "Use a local message broker and a time series database."
+
+[[project]]
+id = "robot-cell-twin"
+title = "Digital twin of a robot cell"
+domain = "manufacturing"
+level = "intermediate"
+hours = 20
+cost = "low-cost"
+skills = ["robot-connectivity", "digital-twins"]
+brief = "Build a live model of a robot and its conveyor that shows the state of both."
+criteria = [
+  "The model shows when its data is old",
+  "One question is answered faster than by walking over",
+  "Commands to the robot are not possible from the model",
+]
+artifacts = ["Scene and data model", "Simulated robot", "Short video"]
+free_option = "Use a simulated ROS 2 robot and an open-source 3D viewer."
+
+[[project]]
+id = "edge-placement-study"
+title = "Where should this service run?"
+domain = "telecom"
+level = "intermediate"
+hours = 12
+cost = "local"
+skills = ["vpc-design", "telecom-edge"]
+brief = "Choose between a Region, a Local Zone and a mobile network edge for three services."
+criteria = [
+  "Delay is worked out hop by hop",
+  "Address plans do not overlap",
+  "Cost and failure of each place are compared",
+]
+artifacts = ["Comparison", "Network diagrams", "Recommendation"]
+free_option = "A design exercise using public prices and measurements."
+
+[[project]]
+id = "campaign-lift"
+title = "Did the campaign work?"
+domain = "advertising-marketing"
+level = "intermediate"
+hours = 14
+cost = "local"
+skills = ["athena-sql", "customer-matching"]
+brief = "Use made-up customer data to work out what a campaign changed, not just what happened."
+criteria = [
+  "People who saw nothing are compared with people who did",
+  "The effect of wrong matches is measured",
+  "The result is given as a range",
+  "Nobody can be singled out from the report",
+]
+artifacts = ["Queries", "One-page result", "Matching error note"]
+free_option = "DuckDB and made-up data are enough."
+
+[[project]]
+id = "rules-to-controls"
+title = "Turn public rules into working controls"
+domain = "public-sector"
+level = "intermediate"
+hours = 14
+cost = "local"
+skills = ["iam-policies", "control-mapping"]
+brief = "Take ten rules a public body must follow and make as many as you can enforce themselves."
+criteria = [
+  "Each rule is quoted with its source",
+  "Each control is tested with something it must stop",
+  "Rules that need a person name the person",
+]
+artifacts = ["Rule table", "Policy files", "Test results"]
+free_option = "Policies and checks can be tested with open-source tools."
+
+[[project]]
+id = "faster-pipeline"
+title = "Make a sequence pipeline faster, and prove it"
+domain = "life-sciences"
+level = "intermediate"
+hours = 16
+cost = "low-cost"
+skills = ["aws-batch", "genomics-workflows"]
+brief = "Split a slow step of a public pipeline into many jobs and show the answer did not change."
+criteria = [
+  "Results match the slow version exactly or the difference is explained",
+  "Cost and time are both reported",
+  "An interrupted job continues without help",
+]
+artifacts = ["Workflow definition", "Timing and cost table", "Comparison of results"]
+free_option = "Run a small test sample with an open-source workflow runner on your computer."
