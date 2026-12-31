@@ -40,7 +40,7 @@ page!(Map, "map.html", { groups: Vec<(&'a str, Vec<DomainLinks>)> });
 page!(MapDomain, "map_domain.html", {
     domain: &'a Domain, domains: &'a [Domain], graph: String, skills: Vec<&'a Skill>, leads_to: Vec<(String, String, String)>,
 });
-page!(Explore, "explore.html", { goals: Goals<'a>, domains: &'a [Domain], total: usize, counts: Vec<(&'a Domain, usize, usize)> });
+page!(Explore, "explore.html", { goals: Goals<'a>, domains: &'a [Domain], total: usize, retired: usize, counts: Vec<(&'a Domain, usize, usize)> });
 page!(Subject, "subject.html", {
     domain: &'a Domain, areas: Vec<(&'a str, Vec<&'a Skill>)>, projects: Vec<&'a Project>, resources: Vec<ResourceView>,
 });
@@ -320,6 +320,7 @@ impl Site<'_> {
                     goals: &goals,
                     domains: &c.domains,
                     total,
+                    retired: c.resources.len() - total,
                     counts,
                 }
                 .render()

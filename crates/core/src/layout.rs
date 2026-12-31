@@ -8,7 +8,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use std::fmt::Write;
 
 const NODE_W: i32 = 200;
-const NODE_H: i32 = 54;
+const NODE_H: i32 = 60;
 const GAP_X: i32 = 64;
 const GAP_Y: i32 = 18;
 const PAD: i32 = 12;
@@ -99,11 +99,13 @@ pub fn svg(catalog: &Catalog, skills: &BTreeSet<String>, home: Option<&str>, bas
             x + 28,
         );
         let lines = wrap(&s.name, 19);
-        let first = if lines.len() == 1 { 32 } else { 24 };
+        // Centres the block of lines on the box.
+        let first = NODE_H / 2 + 5 - (lines.len() as i32 - 1) * 17 / 2;
         for (i, l) in lines.iter().enumerate() {
             let _ = write!(
                 out,
-                "<tspan x=\"{}\" y=\"{}\">{}</tspan>",
+                // The space keeps words apart for screen readers.
+                "<tspan x=\"{}\" y=\"{}\">{} </tspan>",
                 x + 28,
                 y + first + i as i32 * 17,
                 escape(l)
@@ -192,9 +194,9 @@ fn wrap(s: &str, width: usize) -> Vec<String> {
             _ => lines.push(word.into()),
         }
     }
-    if lines.len() > 2 {
-        lines.truncate(2);
-        lines[1].push('…');
+    if lines.len() > 3 {
+        lines.truncate(3);
+        lines[2].push('…');
     }
     lines
 }

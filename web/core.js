@@ -130,7 +130,7 @@ export function el(tag, props = {}, ...children) {
     else if (k === "class") node.className = v;
     else node.setAttribute(k, v === true ? "" : v);
   }
-  node.append(...children.flat().filter((c) => c !== null && c !== undefined && c !== false && c !== ""));
+  node.append(...children.flat(Infinity).filter((c) => c !== null && c !== undefined && c !== false && c !== ""));
   return node;
 }
 export const $ = (sel, from = document) => from.querySelector(sel);
@@ -200,7 +200,7 @@ let engine;
 export function loadEngine() {
   engine ??= (async () => {
     const [mod, g] = await Promise.all([import("./engine/engine.js"), graph()]);
-    await mod.default();
+    await mod.default({ module_or_path: new URL("./engine/engine_bg.wasm", import.meta.url) });
     const raw = new mod.Engine(JSON.stringify(g));
     const loaded = new Set();
     return {

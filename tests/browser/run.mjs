@@ -7,10 +7,13 @@ const { chromium } = createRequire(import.meta.url)("playwright");
 const base = process.argv[2].replace(/\/$/, "");
 const browser = await chromium.launch();
 const failures = [];
+const queue = [];
+const test = (...args) => queue.push(args);
 
-async function test(name, run, options = {}) {
+async function runTest(name, run, options = {}) {
   const context = await browser.newContext({ viewport: { width: 390, height: 844 }, acceptDownloads: true, ...options });
   const page = await context.newPage();
+  page.setDefaultTimeout(15_000);
   const problems = [];
   page.on("pageerror", (e) => problems.push(String(e)));
   page.on("console", (m) => m.type() === "error" && !options.allowErrors && problems.push(m.text()));
@@ -47,14 +50,14 @@ async function answer(page, { goals, experience = "none", hours = "5", access = 
 }
 const steps = (page) => page.$$eval("#result .step", (x) => x.map((s) => s.dataset.step));
 
-await test("beginner builds, saves and resumes a path", async (page) => {
+test("beginner builds, saves and resumes a path", async (page) => {
   assert.deepEqual(await answer(page, { goals: ["start-from-zero"] }), []);
   const ids = await steps(page);
   assert.ok(ids.some((s) => s.startsWith("learn:")) && ids.some((s) => s.startsWith("project:")));
   await page.click("text=Save and start this path");
   await page.waitForSelector(".next h3");
   const first = await page.textContent(".next h3");
-  await page.check(".next input[type=checkbox]");
+  await page.click(".next input[type=checkbox]");
   await page.waitForFunction((t) => document.querySelector(".next h3").textContent !== t, first);
   await page.reload();
   await page.waitForSelector(".next h3");
@@ -62,7 +65,7 @@ await test("beginner builds, saves and resumes a path", async (page) => {
   assert.match(await page.textContent(".overall"), /^1 of /);
 });
 
-await test("experienced engineer skips the basics", async (page) => {
+test("experienced engineer skips the basics", async (page) => {
   const known = await answer(page, { goals: ["solutions-architect"], experience: "work" });
   assert.ok(known.includes("cloud-concepts"));
   const work = (await steps(page)).length;
@@ -71,12 +74,12 @@ await test("experienced engineer skips the basics", async (page) => {
   assert.ok((await steps(page)).length > work);
 });
 
-await test("free-only never shows paid steps", async (page) => {
+test("free-only never shows paid steps", async (page) => {
   await answer(page, { goals: ["robotics-engineer"] });
   assert.equal(await page.locator("#result .step.learn .meta .badge:is(.subscription,.unverified,.mixed)").count(), 0);
 });
 
-await test("mixed goals and an impossible deadline", async (page) => {
+test("mixed goals and an impossible deadline", async (page) => {
   await answer(page, { goals: ["data-engineer", "build-website"], weeks: "1" });
   assert.match(await page.textContent("#result h2"), / \+ /);
   assert.match(await page.textContent("#result"), /longer than the 1 you allowed/);
@@ -84,12 +87,12 @@ await test("mixed goals and an impossible deadline", async (page) => {
   assert.equal(new Set(ids).size, ids.length);
 });
 
-await test("rebuild keeps finished work; export, import, delete", async (page) => {
+test("rebuild keeps finished work; export, import, delete", async (page) => {
   await answer(page, { goals: ["build-serverless-api"] });
   await page.click("text=Save and start this path");
   await page.waitForSelector(".next h3");
   const done = await page.textContent(".next h3");
-  await page.check(".next input[type=checkbox]");
+  await page.click(".next input[type=checkbox]");
   await page.click("text=Rebuild from what I know now");
   await page.waitForSelector("text=Finished earlier");
   assert.ok((await page.textContent("#dashboard")).includes(done));
@@ -112,7 +115,7 @@ await test("rebuild keeps finished work; export, import, delete", async (page) =
   await page.waitForSelector("text=not valid JSON");
 });
 
-await test("calendar download", async (page) => {
+test("calendar download", async (page) => {
   await answer(page, { goals: ["start-from-zero"] });
   await page.click("text=Save and start this path");
   await page.waitForSelector("#calendar form");
@@ -121,7 +124,7 @@ await test("calendar download", async (page) => {
   assert.ok(text.startsWith("BEGIN:VCALENDAR") && text.includes("BEGIN:VEVENT") && text.includes("https://"));
 });
 
-await test("explorer filters and shares by address", async (page) => {
+test("explorer filters and shares by address", async (page) => {
   await page.goto(`${base}/explore/`);
   await page.waitForSelector("#results .card");
   const all = Number.parseInt(await page.textContent("#count"));
@@ -134,7 +137,7 @@ await test("explorer filters and shares by address", async (page) => {
   await page.waitForSelector("text=Nothing matches");
 });
 
-await test("map explains a skill with the keyboard", async (page) => {
+test("map explains a skill with the keyboard", async (page) => {
   await page.goto(`${base}/map/robotics/`);
   await page.focus('.node[data-skill="ros2-basics"]');
   await page.keyboard.press("Enter");
@@ -143,7 +146,7 @@ await test("map explains a skill with the keyboard", async (page) => {
   assert.ok((await page.locator(".node.lit").count()) >= 2);
 });
 
-await test("theme choice is remembered", async (page) => {
+test("theme choice is remembered", async (page) => {
   await page.goto(`${base}/`);
   await page.click("#theme");
   const theme = await page.evaluate(() => document.documentElement.dataset.theme);
@@ -151,7 +154,7 @@ await test("theme choice is remembered", async (page) => {
   assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), theme);
 });
 
-await test("no horizontal overflow on a phone", async (page) => {
+test("no horizontal overflow on a phone", async (page) => {
   for (const p of ["", "build/", "paths/", "paths/solutions-architect/", "map/", "map/security/", "explore/", "subjects/robotics/", "skills/iam-basics/", "projects/", "projects/first-server/", "my/", "coverage/", "about/"]) {
     await page.goto(`${base}/${p}`);
     const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
@@ -159,7 +162,7 @@ await test("no horizontal overflow on a phone", async (page) => {
   }
 });
 
-await test("works without JavaScript", async (page) => {
+test("works without JavaScript", async (page) => {
   await page.goto(`${base}/`);
   await page.click("text=Start from zero");
   assert.ok((await page.locator(".step.learn h3 a").count()) > 0);
@@ -169,7 +172,7 @@ await test("works without JavaScript", async (page) => {
   assert.ok((await page.locator(".card h3 a").count()) > 0);
 }, { javaScriptEnabled: false });
 
-await test("WebAssembly failure points to the prebuilt path", async (page) => {
+test("WebAssembly failure points to the prebuilt path", async (page) => {
   await page.route("**/*.wasm", (r) => r.abort());
   await page.goto(`${base}/build/`);
   await page.check('input[value="start-from-zero"]');
@@ -178,6 +181,10 @@ await test("WebAssembly failure points to the prebuilt path", async (page) => {
   await page.waitForSelector("#result a[href*='/paths/start-from-zero/']");
 }, { allowErrors: true });
 
+// Each test has its own context, so a few can run at once.
+await Promise.all(Array.from({ length: 3 }, async () => {
+  while (queue.length) await runTest(...queue.shift());
+}));
 await browser.close();
 if (failures.length) {
   console.log(`\n${failures.length} failed`);

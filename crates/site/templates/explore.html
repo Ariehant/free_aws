@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block main %}
 <h1>Course explorer</h1>
-<p class="lead">{{ total }} checked resources. Titles open on the publisher's own site.</p>
+<p class="lead">{{ total }} current resources{% if retired > 0 %}, plus {{ retired }} retired ones kept for reference{% endif %}. Titles open on the publisher's own site.</p>
 <div class="needs-js">
 <form id="filters" class="filters">
 <div class="wide"><label for="q">Search</label><input id="q" name="q" type="search" placeholder="Try “containers” or “DynamoDB”"></div>
