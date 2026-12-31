@@ -71,4 +71,4 @@ cargo catalog discover records.json   # sort raw records into subjects and spot 
 | `crates/wasm` | The engine for the browser, loaded only to build a personal path |
 | `crates/catalog` | The catalog tools |
 
-More: [architecture](docs/ARCHITECTURE.md), [performance](docs/PERFORMANCE.md), [contributing](CONTRIBUTING.md), [licences](LICENSES.md).
+More: [coverage report and build plan](docs/ROADMAP.md), [architecture](docs/ARCHITECTURE.md), [performance](docs/PERFORMANCE.md), [contributing](CONTRIBUTING.md), [licences](LICENSES.md).
