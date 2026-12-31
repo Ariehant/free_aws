@@ -29,11 +29,27 @@ async function runTest(name, run, options = {}) {
   await context.close();
 }
 
-async function answer(page, { goals, experience = "none", hours = "5", access = "free-only", purpose = "projects", weeks }) {
+/** Fill the last row of a "field and level" list. */
+async function pick(page, list, choice) {
+  const [domain, level] = choice.split(":");
+  await page.click(list === "fields" ? "#add-field" : "#add-target");
+  const row = page.locator(`#${list} .row`).last();
+  await row.locator("[data-part=domain]").selectOption(domain);
+  await row.locator("[data-part=level]").selectOption(level);
+}
+
+async function answer(page, { goals = [], fields = [], targets = [], deeper = [], experience = "none", hours = "5", access = "free-only", purpose = "projects", weeks }) {
   await page.goto(`${base}/build/`);
-  for (const g of goals) await page.check(`input[value="${g}"]`);
-  await page.click("#next");
   await page.check(`input[name=experience][value=${experience}]`);
+  for (const f of fields) await pick(page, "fields", f);
+  await page.click("#next");
+  for (const t of targets) await pick(page, "targets", t);
+  for (const d of deeper) await page.check(`input[name=deeper][value="${d}"]`);
+  for (const g of goals) {
+    // Goals sit in folded groups; open the one that holds this goal.
+    await page.$eval(`input[value="${g}"]`, (i) => i.closest("details")?.setAttribute("open", ""));
+    await page.check(`input[value="${g}"]`);
+  }
   await page.click("#next");
   await page.waitForSelector("#known input");
   const known = await page.$$eval("#known input:checked", (x) => x.map((i) => i.value));
@@ -115,6 +131,84 @@ test("rebuild keeps finished work; export, import, delete", async (page) => {
   await page.waitForSelector("text=not valid JSON");
 });
 
+test("moving fields brings a project that joins both", async (page) => {
+  const known = await answer(page, { experience: "work", fields: ["security:intermediate"], goals: ["from-security-into-generative-ai"] });
+  assert.ok(known.includes("iam-policies"));
+  assert.ok((await steps(page)).includes("project:attack-your-assistant"));
+  assert.match(await page.textContent("#result"), /Mixes fields: /);
+});
+
+test("only moves from the chosen field are offered", async (page) => {
+  await page.goto(`${base}/build/`);
+  await pick(page, "fields", "robotics:intermediate");
+  await page.click("#next");
+  assert.ok(await page.isVisible('input[value="from-robotics-into-machine-learning"]'));
+  assert.ok(await page.isVisible('input[name=deeper][value="robotics:advanced"]'));
+  assert.ok(!(await page.isVisible('input[value="from-security-into-devops"]')));
+  await page.click("#next");
+  assert.match(await page.textContent("#problem"), /Choose at least one/);
+});
+
+test("going deeper skips the level already reached", async (page) => {
+  await answer(page, { experience: "work", fields: ["containers:beginner"], deeper: ["containers:advanced"] });
+  const text = await page.textContent("#result");
+  assert.match(text, /Go deeper|Containers/);
+  assert.ok(!(await steps(page)).includes("gap:container-basics"));
+  assert.match(text, /Skipped because you already know them/);
+});
+
+test("several new fields, and honesty when no project joins them", async (page) => {
+  await answer(page, { experience: "work", fields: ["quantum:beginner"], targets: ["media:beginner", "cost:beginner"] });
+  assert.match(await page.textContent("#result h2"), /Media.* \+ .*beginner/i);
+  assert.match(await page.textContent("#result"), /No project in this path joins/);
+});
+
+test("a field expert new to AWS keeps the AWS basics", async (page) => {
+  const known = await answer(page, { fields: ["machine-learning:advanced"], targets: ["generative-ai:beginner"] });
+  assert.ok(known.includes("ml-concepts") && !known.includes("sagemaker-basics"));
+});
+
+test("a badge path ends with the badge, and answers come back", async (page) => {
+  await answer(page, { goals: ["badge-eks"], fields: ["devops:beginner"], targets: ["games:beginner"] });
+  await page.waitForSelector("#result .step.finish >> text=Earn it");
+  await page.click("text=Save and start this path");
+  await page.waitForSelector(".next h3");
+  await page.goto(`${base}/build/`);
+  assert.equal(await page.inputValue("#fields [data-part=domain]"), "devops");
+  assert.equal(await page.inputValue("#targets [data-part=domain]"), "games");
+  assert.ok(await page.isChecked('input[value="badge-eks"]'));
+  // An address with a choice replaces the saved one.
+  await page.goto(`${base}/build/?subject=iot:advanced&from=security:intermediate`);
+  assert.equal(await page.inputValue("#targets [data-part=domain]"), "iot");
+  assert.equal(await page.inputValue("#fields [data-part=domain]"), "security");
+  assert.ok(!(await page.isChecked('input[value="badge-eks"]')));
+});
+
+test("an award step appears even when every skill is known", async (page) => {
+  await page.goto(`${base}/build/?goal=prove-agent-databases`);
+  await page.click("#next");
+  await page.click("#next");
+  await page.waitForSelector("#known input");
+  for (const i of await page.locator("#known input").all()) await i.check();
+  for (let i = 0; i < 3; i++) await page.click("#next");
+  await page.click("#create");
+  await page.waitForSelector("#result .step.finish h3 a");
+});
+
+test("project library shows only mixed projects on request", async (page) => {
+  await page.goto(`${base}/projects/`);
+  await page.check("input[name=mixed]");
+  await page.selectOption("#pd", "robotics");
+  const titles = await page.locator("[data-project]:visible h3").allTextContents();
+  assert.ok(titles.length >= 2 && titles.some((t) => /vision model/.test(t)));
+});
+
+test("explorer finds what earns a microcredential", async (page) => {
+  await page.goto(`${base}/explore/?earns=microcredential`);
+  await page.waitForFunction(() => /^10 results/.test(document.querySelector("#count").textContent));
+  assert.equal(await page.locator("#results .badge.award").count(), 10);
+});
+
 test("calendar download", async (page) => {
   await answer(page, { goals: ["start-from-zero"] });
   await page.click("text=Save and start this path");
@@ -155,7 +249,7 @@ test("theme choice is remembered", async (page) => {
 });
 
 test("no horizontal overflow on a phone", async (page) => {
-  for (const p of ["", "build/", "paths/", "paths/solutions-architect/", "map/", "map/security/", "explore/", "subjects/robotics/", "skills/iam-basics/", "projects/", "projects/first-server/", "my/", "coverage/", "about/"]) {
+  for (const p of ["", "build/", "paths/", "paths/solutions-architect/", "paths/certify-security/", "paths/from-security-into-generative-ai/", "paths/badge-eks/", "projects/attack-your-assistant/", "map/", "map/security/", "explore/", "subjects/robotics/", "skills/iam-basics/", "projects/", "projects/first-server/", "my/", "coverage/", "about/"]) {
     await page.goto(`${base}/${p}`);
     const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
     assert.ok(over <= 0, `${p || "home"} overflows by ${over}px`);
@@ -175,8 +269,8 @@ test("works without JavaScript", async (page) => {
 test("WebAssembly failure points to the prebuilt path", async (page) => {
   await page.route("**/*.wasm", (r) => r.abort());
   await page.goto(`${base}/build/`);
-  await page.check('input[value="start-from-zero"]');
   await page.click("#next");
+  await page.check('input[value="start-from-zero"]');
   await page.click("#next");
   await page.waitForSelector("#result a[href*='/paths/start-from-zero/']");
 }, { allowErrors: true });

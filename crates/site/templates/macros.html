@@ -23,6 +23,7 @@
 <p class="meta"><span>{{ r.kind }}</span> <span>{{ r.level }}</span> <span>{{ r.time }}</span>
 <span class="badge {{ r.access }}">{{ r.access_label }}</span>
 {%- if r.own_account %} <span class="badge billable">Uses your AWS account</span>{% endif %}
+{%- if !r.earns.is_empty() %} <span class="badge award">{{ r.earns }}</span>{% endif %}
 {%- if r.retired %} <span class="badge unverified">{{ r.status }}</span>{% endif %}</p>
 <h3>{% if r.retired %}{{ r.title }}{% else %}<a href="{{ r.url }}">{{ r.title }}</a>{% endif %}</h3>
 {% if !r.status_note.is_empty() %}<p>{{ r.status_note }}</p>{% endif %}

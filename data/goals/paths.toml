@@ -160,35 +160,3 @@ name = "Explore quantum computing"
 kind = "build"
 summary = "Build circuits on a free local simulator before paying for hardware."
 skills = ["braket-basics", "quantum-hybrid"]
-
-[[goal]]
-id = "certify-cloud-practitioner"
-name = "Prepare for Cloud Practitioner"
-kind = "certify"
-summary = "Foundational certification covering cloud concepts, security, services and billing."
-skills = ["cloud-concepts", "aws-global-infrastructure", "aws-core-services", "shared-responsibility", "iam-basics", "billing-basics", "architecture-basics", "monitoring-basics", "migration-strategies"]
-finish = ["practice-set-clf-c02", "practice-exam-clf-c02"]
-
-[[goal]]
-id = "certify-ai-practitioner"
-name = "Prepare for AI Practitioner"
-kind = "certify"
-summary = "Foundational certification covering machine learning, generative AI and responsible use."
-skills = ["ml-concepts", "ai-services", "genai-concepts", "prompt-engineering", "bedrock-basics", "responsible-ai", "shared-responsibility"]
-finish = ["practice-set-aif-c01"]
-
-[[goal]]
-id = "certify-solutions-architect"
-name = "Prepare for Solutions Architect – Associate"
-kind = "certify"
-summary = "Designing secure, resilient, high-performing and cost-aware systems."
-skills = ["iam-policies", "well-architected", "high-availability", "ec2-auto-scaling", "vpc-design", "dns-cdn", "s3-lifecycle-security", "block-file-storage", "relational-rds", "dynamodb-basics", "event-driven", "data-protection", "cost-optimization", "backup-recovery"]
-finish = ["practice-set-saa-c03", "exam-prep-plan-saa-c03"]
-
-[[goal]]
-id = "certify-developer"
-name = "Prepare for Developer – Associate"
-kind = "certify"
-summary = "Developing, securing, deploying and troubleshooting applications."
-skills = ["aws-cli-sdk", "api-gateway", "event-driven", "step-functions", "dynamodb-basics", "user-auth", "data-protection", "ci-cd", "infrastructure-as-code", "observability"]
-finish = ["practice-set-dva-c03"]

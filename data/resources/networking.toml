@@ -20,6 +20,29 @@ method = "search-index"
 supports = "Title, duration and languages. The access tier was not shown"
 
 [[resource]]
+id = "aws-application-networking-demonstrated"
+title = "AWS Application Networking Demonstrated"
+url = "https://skillbuilder.aws/learn/EM5GTXEQB6/aws-application-networking-demonstrated/GS9ZN623HY"
+kind = "assessment"
+level = "intermediate"
+minutes = 100
+access = "free"
+awards = "microcredential"
+skills = ["load-balancing", "network-troubleshooting"]
+outcomes = ["Prove application networking skills in a timed lab"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/EM5GTXEQB6/aws-application-networking-demonstrated/GS9ZN623HY"
+method = "search-index"
+supports = "title and duration; the level is this project's judgement"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/"
+method = "search-index"
+supports = "free access"
+
+[[resource]]
 id = "builder-labs-vpc-and-networking-foundations"
 title = "Builder Labs: VPC and Networking Foundations"
 url = "https://skillbuilder.aws/learning-plan/6VPYDDNK73/builder-labs--vpc-and-networking-foundations/6TGD7GSN32"
@@ -211,3 +234,22 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/PH6Z6EVH8Z/introduction-to-amazon-virtual-private-cloud-vpc/PA8H7FUE15"
 method = "search-index"
 supports = "Title, duration and free access. The listing was last updated in June 2024"
+
+[[resource]]
+id = "networking-core-knowledge-badge-assessment"
+title = "Networking Core Knowledge Badge Assessment"
+url = "https://skillbuilder.aws/learn/YWS1RMVJ99/networking-core-knowledge-badge-assessment/X2AZTSKCTQ"
+kind = "assessment"
+level = "intermediate"
+minutes = 90
+access = "free"
+awards = "badge"
+services = ["Amazon VPC", "AWS Cloud WAN", "Amazon Route 53"]
+skills = ["vpc-design", "dns-cdn"]
+outcomes = ["Show networking knowledge with a score of 80% or more"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/YWS1RMVJ99/networking-core-knowledge-badge-assessment/X2AZTSKCTQ"
+method = "search-index"
+supports = "title, level, duration and free access"

@@ -17,6 +17,7 @@ area = "Concepts"
 level = "beginner"
 summary = "What foundation models do, where they fail and what they cost."
 check = "explain tokens, context and hallucination with examples"
+without_aws = true
 requires = ["cloud-concepts"]
 recommends = ["ml-concepts"]
 
@@ -27,6 +28,7 @@ area = "Practice"
 level = "beginner"
 summary = "Writing and testing instructions for a model."
 check = "improve a prompt and show the improvement on test cases"
+without_aws = true
 requires = ["genai-concepts"]
 
 [[skill]]
@@ -36,6 +38,7 @@ area = "Practice"
 level = "beginner"
 summary = "Using coding assistants while staying responsible for the result."
 check = "use an assistant to write tested code and spot a wrong suggestion"
+without_aws = true
 requires = ["genai-concepts"]
 
 [[skill]]

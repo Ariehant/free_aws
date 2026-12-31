@@ -16,6 +16,7 @@ area = "Concepts"
 level = "beginner"
 summary = "Tightly and loosely coupled work, scaling limits and queues."
 check = "predict whether a job will run faster on more machines"
+without_aws = true
 requires = ["ec2-basics"]
 
 [[skill]]

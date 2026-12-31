@@ -1,7 +1,7 @@
 //! Learner scenarios run against the real catalog in `data/`.
 
 use pathway_core::engine::*;
-use pathway_core::model::{Access, Catalog, Status};
+use pathway_core::model::{Access, Catalog, GoalKind, Level, Project, Status};
 use std::collections::BTreeSet;
 use std::path::Path;
 
@@ -148,4 +148,181 @@ fn finishing_a_step_never_brings_it_back() {
     let p = run(&c, &done);
     assert!(p.steps.iter().all(|s| s.item != step.item));
     assert!(p.total_minutes < first.total_minutes);
+}
+
+#[test]
+fn every_move_includes_work_in_both_fields() {
+    let c = catalog();
+    let moves: Vec<_> = c.goals.iter().filter(|g| g.kind == GoalKind::Move).collect();
+    assert!(moves.len() >= 24);
+    for g in moves {
+        let from = g.from.as_deref().unwrap();
+        let known = c.domain_targets(from, Level::Intermediate);
+        let fresh = run(&c, &request(&[&g.id]));
+        let p = run(
+            &c,
+            &Request {
+                known: known.clone(),
+                ..request(&[&g.id])
+            },
+        );
+        for id in &g.projects {
+            assert!(p.steps.iter().any(|s| s.item == *id), "{}: {id} is missing", g.id);
+            assert!(
+                c.domains_of_skills(&c.projects[id].skills).len() > 1,
+                "{id} is in one field"
+            );
+        }
+        assert!(
+            p.total_minutes < fresh.total_minutes,
+            "{}: experience saves nothing",
+            g.id
+        );
+    }
+}
+
+#[test]
+fn a_known_field_brings_a_mixed_project_without_a_ready_made_move() {
+    let c = catalog();
+    for g in c.goals.iter().filter(|g| g.kind == GoalKind::Move) {
+        let (from, into) = (g.from.as_deref().unwrap(), g.into.as_deref().unwrap());
+        // The project may use an advanced skill of the field they come from.
+        let mut known = c.domain_targets(from, Level::Intermediate);
+        let used = g.projects.iter().flat_map(|x| &c.projects[x].skills);
+        known.extend(used.filter(|s| c.skills[*s].domain == from).cloned());
+        let p = run(
+            &c,
+            &Request {
+                known,
+                skills: c.domain_targets(into, Level::Advanced),
+                ..request(&[])
+            },
+        );
+        let mixed = p.steps.iter().filter_map(|s| c.projects.get(&s.item)).any(|x| {
+            let fields = c.domains_of_skills(&x.skills);
+            fields.contains(&from) && fields.contains(&into)
+        });
+        assert!(mixed, "{from} into {into} has no project that joins them");
+    }
+}
+
+#[test]
+fn a_learner_who_knows_everything_still_gets_the_award_step() {
+    let c = catalog();
+    let g = c.goals.iter().find(|g| g.kind == GoalKind::Microcredential).unwrap();
+    let req = Request {
+        known: c.skills.keys().cloned().collect(),
+        ..request(&[&g.id])
+    };
+    let p = run(&c, &req);
+    let award = p.steps.iter().find(|s| s.item == g.finish[0]).expect("award step");
+    // The browser loads only these files, so the award must be in one of them.
+    let shards = c.shards_for(&relevant_skills(&c, &req).unwrap());
+    let r = &c.resources[&award.item];
+    assert!(c.domains_of(r).iter().any(|d| shards.contains(*d)));
+}
+
+#[test]
+fn award_resources_live_in_a_domain_their_goal_loads() {
+    let c = catalog();
+    for g in &c.goals {
+        let shards = c.shards_for(&relevant_skills(&c, &request(&[&g.id])).unwrap());
+        for f in &g.finish {
+            let found = c.domains_of(&c.resources[f]).iter().any(|d| shards.contains(*d));
+            assert!(found, "{}: the browser never loads {f}", g.id);
+        }
+    }
+}
+
+#[test]
+fn a_field_expert_new_to_aws_keeps_the_basics() {
+    let c = catalog();
+    let base = Request {
+        known: ids(&["ml-concepts", "responsible-ai"]),
+        skills: ids(&["model-training"]),
+        ..request(&[])
+    };
+    assert!(!run(&c, &base).skills.contains(&"cloud-concepts".into()));
+    let new = Request {
+        lacking: ids(&["cloud-concepts", "ml-concepts"]),
+        ..base
+    };
+    let p = run(&c, &new);
+    assert!(p.skills.contains(&"cloud-concepts".into()));
+    assert!(!p.skills.contains(&"ml-concepts".into()), "stated knowledge wins");
+}
+
+#[test]
+fn a_required_project_stays_when_everything_is_known() {
+    let c = catalog();
+    let g = c.goals.iter().find(|g| g.kind == GoalKind::Move).unwrap();
+    let all = run(&c, &request(&[&g.id])).skills;
+    let p = run(
+        &c,
+        &Request {
+            known: all,
+            ..request(&[&g.id])
+        },
+    );
+    assert!(p.skills.is_empty());
+    assert!(p.steps.iter().any(|s| s.item == g.projects[0]));
+}
+
+#[test]
+fn a_badge_or_microcredential_path_ends_with_the_award() {
+    let c = catalog();
+    for g in c
+        .goals
+        .iter()
+        .filter(|g| matches!(g.kind, GoalKind::Microcredential | GoalKind::Badge))
+    {
+        let award = g.credential.as_ref().unwrap().award;
+        let p = run(&c, &request(&[&g.id]));
+        assert!(
+            p.steps
+                .iter()
+                .filter_map(|s| c.resources.get(&s.item))
+                .any(|r| r.awards == Some(award)),
+            "{} never reaches its award",
+            g.id
+        );
+    }
+}
+
+#[test]
+fn knowing_one_field_shortens_the_study_for_another() {
+    let c = catalog();
+    let study = |p: &Plan| {
+        let learn = p.steps.iter().filter(|s| s.kind == StepKind::Learn);
+        learn.map(|s| s.minutes).sum::<u32>()
+    };
+    for into in &c.domains {
+        let fresh = Request {
+            skills: c.domain_targets(&into.id, Level::Advanced),
+            ..request(&[])
+        };
+        let all = study(&run(&c, &fresh));
+        for from in c.domains.iter().filter(|d| d.id != into.id) {
+            let p = run(
+                &c,
+                &Request {
+                    known: c.domain_targets(&from.id, Level::Advanced),
+                    ..fresh.clone()
+                },
+            );
+            assert!(p.gaps.is_empty(), "{} into {}", from.id, into.id);
+            assert!(study(&p) <= all, "{} into {}", from.id, into.id);
+            let joins = |x: &&Project| {
+                let f = c.domains_of_skills(&x.skills);
+                f.contains(&from.id.as_str()) && f.contains(&into.id.as_str())
+            };
+            let n = p
+                .steps
+                .iter()
+                .filter_map(|s| c.projects.get(&s.item))
+                .filter(joins)
+                .count();
+            assert!(n <= 1, "{} into {}: {n} mixed projects", from.id, into.id);
+        }
+    }
 }

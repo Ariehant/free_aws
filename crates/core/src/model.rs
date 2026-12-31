@@ -142,6 +142,32 @@ pub struct Evidence {
     pub supports: String,
 }
 
+/// Something AWS awards. Finishing a path here never awards anything itself.
+#[derive(Serialize, Deserialize, Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+#[serde(rename_all = "kebab-case")]
+pub enum Award {
+    Certification,
+    Microcredential,
+    Badge,
+}
+
+impl Award {
+    pub fn slug(self) -> &'static str {
+        match self {
+            Award::Certification => "certification",
+            Award::Microcredential => "microcredential",
+            Award::Badge => "badge",
+        }
+    }
+    pub fn label(self) -> &'static str {
+        match self {
+            Award::Certification => "Certification",
+            Award::Microcredential => "Microcredential",
+            Award::Badge => "Badge",
+        }
+    }
+}
+
 #[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
 #[serde(deny_unknown_fields)]
 pub struct Resource {
@@ -156,6 +182,9 @@ pub struct Resource {
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub minutes: Option<u32>,
     pub access: Access,
+    /// What AWS gives a learner who completes or passes this.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub awards: Option<Award>,
     /// True when following along creates resources in the learner's own AWS
     /// account, which can be billed.
     #[serde(default, skip_serializing_if = "is_false")]
@@ -219,6 +248,9 @@ pub struct Skill {
     pub related: Vec<String>,
     /// Completes the sentence "I can ...". Used for self-assessment.
     pub check: String,
+    /// People can have this skill without ever using AWS.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub without_aws: bool,
 }
 
 /// What a project can cost to carry out.
@@ -309,6 +341,50 @@ pub enum GoalKind {
     Become,
     Build,
     Certify,
+    Microcredential,
+    Badge,
+    /// From one field into another.
+    Move,
+}
+
+impl GoalKind {
+    /// Goals that end with something AWS awards.
+    pub fn is_credential(self) -> bool {
+        matches!(self, GoalKind::Certify | GoalKind::Microcredential | GoalKind::Badge)
+    }
+}
+
+/// One scored section of an exam, and the skills here that prepare for it.
+#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+#[serde(deny_unknown_fields)]
+pub struct ExamPart {
+    pub name: String,
+    /// Percent of the scored content.
+    pub weight: u32,
+    /// Empty when the catalog teaches nothing for this section.
+    #[serde(default)]
+    pub skills: Vec<String>,
+}
+
+#[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
+#[serde(deny_unknown_fields)]
+pub struct Credential {
+    pub award: Award,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub code: Option<String>,
+    /// The official page that describes it.
+    pub url: String,
+    /// Exam fee before tax. `None` means no fee is stated; the note says more.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub fee_usd: Option<u32>,
+    pub checked_on: String,
+    /// How it is earned, in our own words.
+    pub note: String,
+    /// What the learner must study elsewhere.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub not_covered: Vec<String>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty", rename = "part")]
+    pub parts: Vec<ExamPart>,
 }
 
 #[derive(Serialize, Deserialize, Clone, Debug, PartialEq)]
@@ -319,6 +395,16 @@ pub struct Goal {
     pub kind: GoalKind,
     pub summary: String,
     pub skills: Vec<String>,
+    /// Domains a [`GoalKind::Move`] starts and ends in.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub from: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub into: Option<String>,
+    /// Projects the plan must include. Their skills become targets too.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub projects: Vec<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub credential: Option<Credential>,
     /// Resources to finish with, such as official practice questions.
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub finish: Vec<String>,
@@ -346,12 +432,16 @@ pub struct ResourceFile {
     pub resources: Vec<Resource>,
 }
 
+/// One `data/goals/*.toml` file. Projects that mix fields live beside the
+/// goals that use them; each names its home domain.
 #[derive(Serialize, Deserialize, Clone, Debug)]
 #[serde(deny_unknown_fields)]
 pub struct GoalFile {
     pub schema_version: u32,
     #[serde(default, rename = "goal")]
     pub goals: Vec<Goal>,
+    #[serde(default, rename = "project")]
+    pub projects: Vec<Project>,
 }
 
 #[derive(Serialize, Deserialize, Clone, Debug, Default)]
@@ -379,16 +469,27 @@ impl Catalog {
         }
         for mut project in file.projects {
             project.domain = domain.clone();
-            let id = project.id.clone();
-            if self.projects.insert(id.clone(), project).is_some() {
-                self.duplicates.push(format!("project {id}"));
-            }
+            self.add_project(project);
         }
         if self.domains.iter().any(|d| d.id == domain) {
             self.duplicates.push(format!("domain {domain}"));
         }
         self.domains.push(file.domain);
         self.domains.sort_by(|a, b| (a.order, &a.id).cmp(&(b.order, &b.id)));
+    }
+
+    fn add_project(&mut self, project: Project) {
+        let id = project.id.clone();
+        if self.projects.insert(id.clone(), project).is_some() {
+            self.duplicates.push(format!("project {id}"));
+        }
+    }
+
+    pub fn add_goal_file(&mut self, file: GoalFile) {
+        self.goals.extend(file.goals);
+        for p in file.projects {
+            self.add_project(p);
+        }
     }
 
     pub fn add_resources(&mut self, resources: impl IntoIterator<Item = Resource>) {
@@ -411,8 +512,13 @@ impl Catalog {
     /// Every domain a resource belongs to, primary first. Derived from its
     /// skills, so cross-domain courses are never stored twice.
     pub fn domains_of(&self, r: &Resource) -> Vec<&str> {
+        self.domains_of_skills(&r.skills)
+    }
+
+    /// A project that uses skills from two or more domains mixes fields.
+    pub fn domains_of_skills(&self, skills: &[String]) -> Vec<&str> {
         let mut out: Vec<&str> = Vec::new();
-        for s in &r.skills {
+        for s in skills {
             if let Some(skill) = self.skills.get(s)
                 && !out.contains(&skill.domain.as_str())
             {

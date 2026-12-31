@@ -16,6 +16,7 @@ area = "Concepts"
 level = "beginner"
 summary = "Qubits, superposition, entanglement and what quantum computers may be good for."
 check = "explain why measuring a Bell pair gives matching results"
+without_aws = true
 requires = ["cloud-concepts"]
 
 [[skill]]

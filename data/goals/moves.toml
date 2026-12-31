@@ -1,0 +1,673 @@
+schema_version = 1
+
+[[goal]]
+id = "from-security-into-generative-ai"
+name = "Security into generative AI"
+kind = "move"
+summary = "You already think like an attacker. AI assistants and agents need exactly that."
+from = "security"
+into = "generative-ai"
+skills = ["prompt-engineering", "rag", "genai-agents", "genai-evaluation"]
+projects = ["attack-your-assistant"]
+
+[[goal]]
+id = "from-security-into-machine-learning"
+name = "Security into machine learning"
+kind = "move"
+summary = "Use models to find what fixed rules miss, and learn to protect the models themselves."
+from = "security"
+into = "machine-learning"
+skills = ["sagemaker-basics", "model-training", "responsible-ai"]
+projects = ["unusual-login-detector"]
+
+[[goal]]
+id = "from-security-into-devops"
+name = "Security into DevOps"
+kind = "move"
+summary = "Move your checks into the delivery process, so problems are caught before release."
+from = "security"
+into = "devops"
+skills = ["infrastructure-as-code", "ci-cd", "progressive-delivery"]
+projects = ["security-gate"]
+
+[[goal]]
+id = "from-security-into-data-analytics"
+name = "Security into data engineering"
+kind = "move"
+summary = "Data teams need people who can open data up without letting it leak."
+from = "security"
+into = "data-analytics"
+skills = ["data-lake", "athena-sql", "data-platform"]
+projects = ["security-data-lake"]
+
+[[goal]]
+id = "from-machine-learning-into-generative-ai"
+name = "Machine learning into generative AI"
+kind = "move"
+summary = "Keep your habit of measuring, and apply it to systems that write."
+from = "machine-learning"
+into = "generative-ai"
+skills = ["prompt-engineering", "bedrock-basics", "rag", "genai-evaluation"]
+projects = ["classifier-or-llm"]
+
+[[goal]]
+id = "from-machine-learning-into-robotics"
+name = "Machine learning into robotics"
+kind = "move"
+summary = "Take models out of the notebook and into something that moves."
+from = "machine-learning"
+into = "robotics"
+skills = ["ros2-basics", "robot-edge-deployment", "robot-simulation", "robot-learning"]
+projects = ["perception-on-robot"]
+
+[[goal]]
+id = "from-machine-learning-into-health-life-sciences"
+name = "Machine learning into healthcare"
+kind = "move"
+summary = "Learn what changes when a wrong prediction can hurt someone."
+from = "machine-learning"
+into = "health-life-sciences"
+skills = ["health-compliance", "health-data-standards", "health-analytics"]
+projects = ["readmission-model-card"]
+
+[[goal]]
+id = "from-machine-learning-into-data-analytics"
+name = "Machine learning into data engineering"
+kind = "move"
+summary = "Most model problems are data problems. Learn to fix them at the source."
+from = "machine-learning"
+into = "data-analytics"
+skills = ["data-lake", "streaming-data", "athena-sql", "data-platform"]
+projects = ["feature-pipeline"]
+
+[[goal]]
+id = "from-data-analytics-into-machine-learning"
+name = "Data engineering into machine learning"
+kind = "move"
+summary = "You own the data already. Learn what to do with it next."
+from = "data-analytics"
+into = "machine-learning"
+skills = ["model-training", "model-deployment", "mlops"]
+projects = ["demand-forecast"]
+
+[[goal]]
+id = "from-data-analytics-into-generative-ai"
+name = "Data engineering into generative AI"
+kind = "move"
+summary = "AI assistants are only as good as the data behind them."
+from = "data-analytics"
+into = "generative-ai"
+skills = ["prompt-engineering", "rag", "genai-evaluation"]
+projects = ["ask-your-tables"]
+
+[[goal]]
+id = "from-data-analytics-into-iot"
+name = "Data engineering into the Internet of Things"
+kind = "move"
+summary = "Bring order to data that arrives constantly, late and out of order."
+from = "data-analytics"
+into = "iot"
+skills = ["iot-core", "iot-data", "greengrass-edge"]
+projects = ["sensor-pipeline"]
+
+[[goal]]
+id = "from-data-analytics-into-security"
+name = "Data engineering into security"
+kind = "move"
+summary = "Protect the data you build with, and prove who used it."
+from = "data-analytics"
+into = "security"
+skills = ["iam-policies", "data-protection", "threat-detection"]
+projects = ["protect-shared-data"]
+
+[[goal]]
+id = "from-devops-into-security"
+name = "DevOps into security"
+kind = "move"
+summary = "You already control how software ships. Now control what it is allowed to do."
+from = "devops"
+into = "security"
+skills = ["iam-policies", "threat-detection", "incident-response", "security-architecture"]
+projects = ["auto-contain"]
+
+[[goal]]
+id = "from-devops-into-machine-learning"
+name = "DevOps into machine learning operations"
+kind = "move"
+summary = "Models need releases, tests and rollbacks too, plus a few things software does not."
+from = "devops"
+into = "machine-learning"
+skills = ["sagemaker-basics", "model-training", "model-deployment", "mlops"]
+projects = ["model-release-pipeline"]
+
+[[goal]]
+id = "from-devops-into-containers"
+name = "DevOps into containers and Kubernetes"
+kind = "move"
+summary = "Take your pipelines to the platform most teams run on."
+from = "devops"
+into = "containers"
+skills = ["ecs-fargate", "eks-basics", "eks-operations"]
+projects = ["gitops-cluster"]
+
+[[goal]]
+id = "from-devops-into-cost"
+name = "DevOps into cloud cost management"
+kind = "move"
+summary = "The people who automate infrastructure can automate saving money on it."
+from = "devops"
+into = "cost"
+skills = ["cost-visibility", "cost-optimization", "finops"]
+projects = ["cost-check-on-change"]
+
+[[goal]]
+id = "from-serverless-into-generative-ai"
+name = "Serverless into generative AI"
+kind = "move"
+summary = "Your event-driven habits fit AI systems, which are slow, costly and sometimes wrong."
+from = "serverless"
+into = "generative-ai"
+skills = ["prompt-engineering", "bedrock-basics", "rag", "genai-agents"]
+projects = ["document-intake"]
+
+[[goal]]
+id = "from-serverless-into-games"
+name = "Serverless into games"
+kind = "move"
+summary = "Games need back ends that sit idle all week and explode on Saturday."
+from = "serverless"
+into = "games"
+skills = ["game-servers", "game-backend", "live-game-operations"]
+projects = ["daily-challenge"]
+
+[[goal]]
+id = "from-frontend-mobile-into-serverless"
+name = "Web and mobile into serverless"
+kind = "move"
+summary = "Build the half of the application your users never see."
+from = "frontend-mobile"
+into = "serverless"
+skills = ["lambda-basics", "api-gateway", "event-driven", "step-functions"]
+projects = ["offline-first-app"]
+
+[[goal]]
+id = "from-networking-into-security"
+name = "Networking into security"
+kind = "move"
+summary = "You know how traffic flows. Learn to decide which traffic should."
+from = "networking"
+into = "security"
+skills = ["network-protection", "iam-policies", "threat-detection", "security-architecture"]
+projects = ["zero-trust-segment"]
+
+[[goal]]
+id = "from-robotics-into-machine-learning"
+name = "Robotics into machine learning"
+kind = "move"
+summary = "Turn the data your robots already record into better behaviour."
+from = "robotics"
+into = "machine-learning"
+skills = ["sagemaker-basics", "model-training", "model-deployment"]
+projects = ["predict-robot-faults"]
+
+[[goal]]
+id = "from-iot-into-security"
+name = "Internet of Things into security"
+kind = "move"
+summary = "A thousand devices are a thousand ways in. Learn to close them."
+from = "iot"
+into = "security"
+skills = ["iam-policies", "data-protection", "threat-detection", "incident-response"]
+projects = ["stolen-device"]
+
+[[goal]]
+id = "from-databases-into-data-analytics"
+name = "Databases into data engineering"
+kind = "move"
+summary = "Go from running one database well to connecting many."
+from = "databases"
+into = "data-analytics"
+skills = ["data-lake", "redshift", "streaming-data", "data-visualization"]
+projects = ["live-to-lake"]
+
+[[goal]]
+id = "from-cloud-business-into-generative-ai"
+name = "Business into generative AI"
+kind = "move"
+summary = "Learn enough to tell a good AI project from an expensive one."
+from = "cloud-business"
+into = "generative-ai"
+skills = ["genai-concepts", "prompt-engineering", "ai-assisted-development", "genai-evaluation"]
+projects = ["ai-business-case"]
+
+[[project]]
+id = "attack-your-assistant"
+title = "Attack and defend your own AI assistant"
+domain = "generative-ai"
+level = "advanced"
+hours = 20
+cost = "low-cost"
+skills = ["genai-agents", "genai-evaluation", "iam-policies"]
+brief = "Build a small assistant that can call two tools, attack it with hostile prompts and documents, then close each hole."
+criteria = [
+  "At least fifteen attacks are written down with expected and actual results",
+  "A hostile document can no longer trigger a tool",
+  "Each tool runs with a policy that denies everything it does not need",
+  "The attacks run again automatically after every change",
+]
+artifacts = ["Attack list with before and after results", "Threat model", "Policy files"]
+free_option = "Run an open model and mock tools on your own computer; policies can be checked with open-source simulators."
+
+[[project]]
+id = "unusual-login-detector"
+title = "Find unusual activity in access logs"
+domain = "machine-learning"
+level = "intermediate"
+hours = 16
+cost = "local"
+skills = ["model-training", "threat-detection"]
+brief = "Train a model that flags unusual activity in sample access logs and compare it with simple rules."
+criteria = [
+  "The rules and the model are tested on the same unseen days",
+  "False alarms per day are reported, not just accuracy",
+  "Three flagged events are investigated and explained",
+  "A note says how an attacker could avoid the model",
+]
+artifacts = ["Notebook", "Comparison table", "Investigation notes"]
+free_option = "Public sample logs and open-source tools are enough."
+
+[[project]]
+id = "security-gate"
+title = "Security gate in a delivery pipeline"
+domain = "devops"
+level = "intermediate"
+hours = 14
+cost = "local"
+skills = ["ci-cd", "infrastructure-as-code", "iam-policies"]
+brief = "Add checks that stop a risky change to infrastructure code, permissions or dependencies before it ships."
+criteria = [
+  "Three planted problems are blocked",
+  "A safe change passes in under ten minutes",
+  "Every block message says how to fix the problem",
+  "An exception needs a written reason and an end date",
+]
+artifacts = ["Pipeline definition", "Planted-problem test cases", "Exception policy"]
+free_option = "Open-source scanners run in any free build service or on your own computer."
+
+[[project]]
+id = "security-data-lake"
+title = "Search months of security logs"
+domain = "data-analytics"
+level = "intermediate"
+hours = 16
+cost = "low-cost"
+skills = ["data-lake", "athena-sql", "threat-detection"]
+brief = "Collect security logs in one place, organise them for cheap searching and answer five investigation questions."
+criteria = [
+  "Five questions are answered with saved queries",
+  "Partitioning cuts the data scanned, with numbers",
+  "People who read logs cannot change or delete them",
+  "Personal data in the logs is identified and restricted",
+]
+artifacts = ["Queries", "Before-and-after scan sizes", "Access design"]
+free_option = "Use published sample logs with DuckDB or another local SQL engine."
+
+[[project]]
+id = "classifier-or-llm"
+title = "Classic model or language model?"
+domain = "generative-ai"
+level = "intermediate"
+hours = 16
+cost = "low-cost"
+skills = ["bedrock-basics", "prompt-engineering", "ml-concepts", "model-training"]
+brief = "Solve one text-sorting problem with a trained model and with a language model, then recommend one."
+criteria = [
+  "Both are measured on the same unseen examples",
+  "Cost and time per thousand items are compared",
+  "Ten mistakes from each are explained",
+  "The recommendation says when it would change",
+]
+artifacts = ["Evaluation code", "Comparison table", "One-page recommendation"]
+free_option = "Compare a scikit-learn model with a small open language model on your own computer."
+
+[[project]]
+id = "perception-on-robot"
+title = "Put a vision model on a simulated robot"
+domain = "robotics"
+level = "advanced"
+hours = 28
+cost = "local"
+skills = ["ros2-basics", "robot-edge-deployment", "model-training"]
+brief = "Train or adapt a small vision model and run it as a ROS 2 node that changes how a simulated robot behaves."
+criteria = [
+  "Delay from camera to decision is measured",
+  "The robot stops safely when the model fails or is unsure",
+  "Results are reported in bad light and with blocked views",
+  "One command starts the whole demonstration",
+]
+artifacts = ["ROS 2 package", "Recorded simulation", "Delay and failure report"]
+free_option = "ROS 2, an open simulator and a small open model all run locally."
+
+[[project]]
+id = "readmission-model-card"
+title = "Hospital readmission model, with its limits"
+domain = "health-life-sciences"
+level = "advanced"
+hours = 20
+cost = "local"
+skills = ["health-analytics", "health-compliance", "responsible-ai", "model-training"]
+brief = "Predict readmission from synthetic patient records and write down honestly where the model should not be used."
+criteria = [
+  "Only synthetic data is used, and its source is named",
+  "Results are split by age group and sex",
+  "The model is compared with a simple rule doctors could use",
+  "A model card lists unsafe uses",
+]
+artifacts = ["Notebook", "Model card", "Results by group"]
+free_option = "Synthea creates free synthetic patient records."
+
+[[project]]
+id = "feature-pipeline"
+title = "Data pipeline a model can trust"
+domain = "data-analytics"
+level = "intermediate"
+hours = 18
+cost = "low-cost"
+skills = ["data-lake", "athena-sql", "model-training"]
+brief = "Build a daily pipeline that turns raw records into training data, with checks that stop bad data."
+criteria = [
+  "Training data can be rebuilt for any past date",
+  "Three kinds of bad data are caught before training",
+  "No row uses information from after its date",
+  "A model trained on it beats a simple baseline",
+]
+artifacts = ["Pipeline code", "Data checks", "Lineage diagram"]
+free_option = "Parquet files, DuckDB and scikit-learn do the same job locally."
+
+[[project]]
+id = "demand-forecast"
+title = "Forecast demand from your own tables"
+domain = "machine-learning"
+level = "intermediate"
+hours = 16
+cost = "local"
+skills = ["model-training", "data-lake"]
+brief = "Take a table you prepared, forecast the next four weeks and show whether the forecast is worth using."
+criteria = [
+  "The last four weeks are held back for testing",
+  "The forecast is compared with repeating last week",
+  "The error is explained in units a manager understands",
+  "The forecast runs again with one command",
+]
+artifacts = ["Notebook", "Forecast chart", "Short note for a manager"]
+free_option = "Public sales or energy data and open-source tools are enough."
+
+[[project]]
+id = "ask-your-tables"
+title = "Ask questions of your tables in plain language"
+domain = "generative-ai"
+level = "intermediate"
+hours = 18
+cost = "low-cost"
+skills = ["prompt-engineering", "bedrock-basics", "athena-sql"]
+brief = "Let someone ask a question in plain language, turn it into SQL, and show the query beside the answer."
+criteria = [
+  "Thirty questions have known correct answers",
+  "Accuracy is measured by result, not by how the SQL looks",
+  "Only read access is possible",
+  "Unclear questions get a question back instead of a guess",
+]
+artifacts = ["Question set with results", "Application code", "Access policy"]
+free_option = "Use an open model with DuckDB on your own computer."
+
+[[project]]
+id = "sensor-pipeline"
+title = "From sensor to dashboard"
+domain = "iot"
+level = "intermediate"
+hours = 16
+cost = "low-cost"
+skills = ["iot-core", "iot-data", "streaming-data"]
+brief = "Send readings from several simulated devices through a stream into storage and a live chart."
+criteria = [
+  "A disconnected device catches up without losing readings",
+  "Late and duplicate readings are handled, with a test for each",
+  "A silent device raises an alert",
+  "Daily cost is estimated for a thousand devices",
+]
+artifacts = ["Device simulator", "Pipeline code", "Cost estimate"]
+free_option = "Use Mosquitto for messaging and a local database."
+
+[[project]]
+id = "protect-shared-data"
+title = "Share data without oversharing"
+domain = "security"
+level = "intermediate"
+hours = 14
+cost = "low-cost"
+skills = ["data-protection", "iam-policies", "data-lake"]
+brief = "Give three teams different views of one dataset, hide personal fields and record who read what."
+criteria = [
+  "Each team has a test that it cannot see what it should not",
+  "Personal fields are masked for two of the teams",
+  "Keys are rotated without breaking readers",
+  "One report shows who read the data last week",
+]
+artifacts = ["Access tests", "Data classification table", "Access report"]
+free_option = "PostgreSQL row and column permissions teach the same design locally."
+
+[[project]]
+id = "auto-contain"
+title = "Contain a leaked key automatically"
+domain = "security"
+level = "advanced"
+hours = 18
+cost = "low-cost"
+skills = ["threat-detection", "incident-response", "infrastructure-as-code"]
+brief = "Detect a leaked access key, switch it off automatically and open an incident with the evidence attached."
+criteria = [
+  "The time from leak to switch-off is measured",
+  "A false alarm can be undone in one step",
+  "The automation itself has the least access it needs",
+  "Everything is built from code and can be removed",
+]
+artifacts = ["Infrastructure as code", "Timeline from a test run", "Runbook"]
+free_option = "Replay sample logs through the same logic on your own computer."
+
+[[project]]
+id = "model-release-pipeline"
+title = "Release a model like software"
+domain = "machine-learning"
+level = "advanced"
+hours = 22
+cost = "low-cost"
+skills = ["mlops", "model-deployment", "ci-cd"]
+brief = "Build a pipeline that tests a new model against the current one and releases it only if it is better."
+criteria = [
+  "A worse model is blocked automatically",
+  "A bad release is rolled back in under five minutes",
+  "Any live prediction can be traced to its model and data version",
+  "An alert fires when incoming data changes",
+]
+artifacts = ["Pipeline definition", "Rollback recording", "Release rules"]
+free_option = "MLflow and a local container service cover every step."
+
+[[project]]
+id = "gitops-cluster"
+title = "Cluster that follows a repository"
+domain = "containers"
+level = "intermediate"
+hours = 16
+cost = "local"
+skills = ["eks-basics", "ci-cd"]
+brief = "Run two applications on Kubernetes so that every change goes through a repository, never by hand."
+criteria = [
+  "A manual change is reversed automatically",
+  "A failed release leaves the old version running",
+  "The cluster can be rebuilt from the repository alone",
+  "Secrets are never stored in the repository",
+]
+artifacts = ["Repository", "Rebuild recording", "Release notes"]
+free_option = "kind or minikube runs a full cluster on your own computer."
+
+[[project]]
+id = "cost-check-on-change"
+title = "Show the cost of a change before it ships"
+domain = "cost"
+level = "intermediate"
+hours = 12
+cost = "local"
+skills = ["cost-visibility", "cost-optimization", "infrastructure-as-code"]
+brief = "Estimate what each infrastructure change will cost and post it where the change is reviewed."
+criteria = [
+  "Three past changes are estimated and checked against real or published prices",
+  "Anything over a set limit needs approval",
+  "Missing cost labels stop the change",
+  "Unused resources are listed every week",
+]
+artifacts = ["Pipeline step", "Accuracy table", "Label policy"]
+free_option = "Open-source cost estimators work from code without an AWS account."
+
+[[project]]
+id = "document-intake"
+title = "Document intake that knows when to ask"
+domain = "generative-ai"
+level = "intermediate"
+hours = 18
+cost = "low-cost"
+skills = ["bedrock-basics", "prompt-engineering", "event-driven", "step-functions"]
+brief = "Pull fields from uploaded documents, check them and send doubtful ones to a person."
+criteria = [
+  "Forty documents have known correct answers",
+  "Doubtful results go to a person, and that share is reported",
+  "A failed step retries without paying twice",
+  "Cost per document is measured",
+]
+artifacts = ["Workflow definition", "Accuracy report", "Cost table"]
+free_option = "Use an open model with a local workflow engine or plain scripts."
+
+[[project]]
+id = "daily-challenge"
+title = "Daily challenge with a fair leaderboard"
+domain = "games"
+level = "intermediate"
+hours = 16
+cost = "low-cost"
+skills = ["game-backend", "event-driven", "api-gateway"]
+brief = "Build a daily challenge that takes scores, rejects impossible ones and closes at midnight."
+criteria = [
+  "A score that is too good to be true is rejected",
+  "Two scores sent at once are both counted correctly",
+  "The day closes on time without anyone awake",
+  "A load test shows what a hundred times more players does",
+]
+artifacts = ["API code", "Load test results", "Anti-cheat rules"]
+free_option = "DynamoDB Local and AWS SAM run the back end on your own computer."
+
+[[project]]
+id = "offline-first-app"
+title = "App that works without a signal"
+domain = "serverless"
+level = "intermediate"
+hours = 18
+cost = "low-cost"
+skills = ["api-gateway", "event-driven", "user-auth"]
+brief = "Build an application that saves work offline and sends it when the connection returns."
+criteria = [
+  "Changes made offline arrive exactly once",
+  "Two people changing the same item get a clear result",
+  "One user cannot read another's items, with a test",
+  "The slowest one percent of requests is measured",
+]
+artifacts = ["Application code", "Conflict rules", "Test results"]
+free_option = "Run the back end locally with AWS SAM."
+
+[[project]]
+id = "zero-trust-segment"
+title = "Split a flat network safely"
+domain = "security"
+level = "intermediate"
+hours = 16
+cost = "low-cost"
+skills = ["network-protection", "vpc-design", "threat-detection"]
+brief = "Divide a network where everything can reach everything, without breaking what people use."
+criteria = [
+  "Traffic is recorded before anything is blocked",
+  "Every allowed path has a named reason",
+  "A test from each zone shows what it cannot reach",
+  "Blocked attempts are visible within five minutes",
+]
+artifacts = ["Before-and-after diagrams", "Allowed-path table", "Reachability tests"]
+free_option = "Model it with Linux network namespaces or a free network simulator."
+
+[[project]]
+id = "predict-robot-faults"
+title = "Predict a robot fault before it happens"
+domain = "machine-learning"
+level = "intermediate"
+hours = 20
+cost = "local"
+skills = ["model-training", "robot-connectivity"]
+brief = "Use recorded motor, battery and pose data to warn of a fault before the robot stops."
+criteria = [
+  "The warning time before each fault is reported",
+  "Whole runs are held back for testing, never single rows",
+  "False warnings per working hour are counted",
+  "The model is compared with a simple temperature or current limit",
+]
+artifacts = ["Labelled recordings", "Notebook", "Comparison with the simple limit"]
+free_option = "Record faults in simulation; everything runs locally."
+
+[[project]]
+id = "stolen-device"
+title = "The stolen device exercise"
+domain = "security"
+level = "advanced"
+hours = 16
+cost = "low-cost"
+skills = ["threat-detection", "iam-policies", "iot-fleet-security"]
+brief = "Pretend one device is stolen: work out what it can reach, detect its misuse and cut it off."
+criteria = [
+  "A list shows everything the stolen identity could do",
+  "Misuse is detected without a person watching",
+  "One device is cut off without touching the others",
+  "Permissions are tightened and the exercise is repeated",
+]
+artifacts = ["Exercise report", "Policy changes", "Detection rules"]
+free_option = "Use a local MQTT broker with certificates."
+
+[[project]]
+id = "live-to-lake"
+title = "Copy a live database without slowing it"
+domain = "data-analytics"
+level = "intermediate"
+hours = 16
+cost = "low-cost"
+skills = ["data-lake", "streaming-data", "relational-rds"]
+brief = "Send every change from a running database to analytical storage and prove nothing was lost."
+criteria = [
+  "Row counts and checksums match after an hour of changes",
+  "The live database slows by a measured amount",
+  "Deletes and column changes arrive correctly",
+  "The copy resumes after being stopped",
+]
+artifacts = ["Pipeline code", "Reconciliation report", "Load measurements"]
+free_option = "PostgreSQL logical replication and DuckDB show the same ideas locally."
+
+[[project]]
+id = "ai-business-case"
+title = "AI business case with evidence"
+domain = "generative-ai"
+level = "intermediate"
+hours = 10
+cost = "local"
+skills = ["prompt-engineering", "ai-for-leaders"]
+brief = "Test one real office task with an AI assistant and use the results to argue for or against it."
+criteria = [
+  "Twenty real examples are done with and without the assistant",
+  "Time saved and mistakes made are both counted",
+  "Costs include checking the output",
+  "The case names who is responsible when it is wrong",
+]
+artifacts = ["Results table", "Two-page business case"]
+free_option = "Any free AI assistant is enough. Do not paste confidential information into it."

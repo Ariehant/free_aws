@@ -4,6 +4,7 @@
 <h1>{{ x.title }}</h1>
 <p class="meta"><span>{{ x.level.label() }}</span> <span>about {{ x.hours }} h</span> <span class="badge {{ x.cost.slug() }}">{{ x.cost.label() }}</span></p>
 <p class="lead">{{ x.brief }}</p>
+{% if !mix.is_empty() %}<p>Joins {{ mix }}.{% if !moves.is_empty() %} Part of {% for g in moves %}{% if !loop.first %}, {% endif %}<a href="{{ p.base }}/paths/{{ g.id }}/">{{ g.name }}</a>{% endfor %}.{% endif %}</p>{% endif %}
 {% if x.cost.slug() != "local" %}<p class="notice">This uses your own AWS account. Set a budget alert before you start and delete everything when you finish. Free training does not make the cloud resources free.</p>{% endif %}
 <h2>Without an AWS bill</h2><p>{{ x.free_option }}</p>
 <h2>Skills you will use</h2>

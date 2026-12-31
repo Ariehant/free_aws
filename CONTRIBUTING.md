@@ -39,7 +39,9 @@ Do not delete it. Set `status = "deprecated"`, add a `status_note`, and set `rep
 
 ## Change skills, projects or paths
 
-Edit `data/domains/<subject>.toml` or `data/goals.toml`. Say in the pull request why a prerequisite is required rather than recommended: `requires` puts it in every learner's path.
+Edit `data/domains/<subject>.toml` or a file in `data/goals/`: `paths.toml` (roles and builds), `moves.toml` (field to field, with their projects) or `credentials.toml`. Say in the pull request why a prerequisite is required rather than recommended: `requires` puts it in every learner's path.
+
+A move needs a project that uses skills from both fields. A credential needs its official page, the date you checked it, and a `not_covered` entry for anything the path leaves out. Copy an exam's section names and weights from AWS's guide, but nothing else.
 
 Every project needs objective finish conditions and a `free_option` that really costs nothing.
 

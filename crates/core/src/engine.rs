@@ -6,7 +6,7 @@
 //! Each choice records its reasons so the interface can show them verbatim.
 
 use crate::graph;
-use crate::model::{Access, Catalog, CostClass, GoalKind, Kind, Level, Resource, Skill, Status};
+use crate::model::{Access, Catalog, CostClass, Kind, Level, Resource, Skill, Status};
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
 use std::fmt;
@@ -40,6 +40,10 @@ pub struct Request {
     /// Extra target skills beyond the goals.
     pub skills: Vec<String>,
     pub known: Vec<String>,
+    /// Skills not to assume from `known`. Someone can know machine learning
+    /// well and still need the AWS basics that its AWS courses build on.
+    #[serde(default)]
+    pub lacking: Vec<String>,
     /// Not offered again. The skills they taught belong in `known`: finishing
     /// a course and having the skill are separate claims.
     pub completed_resources: Vec<String>,
@@ -162,8 +166,28 @@ impl std::error::Error for PlanError {}
 /// Skills a plan for `req` could need, before resources are considered.
 /// Lets a caller load only the resource shards that matter.
 pub fn needed_skills(catalog: &Catalog, req: &Request) -> Result<BTreeSet<String>, PlanError> {
-    let known = graph::expand_known(catalog, req.known.iter().cloned());
-    Ok(graph::closure(catalog, targets(catalog, req)?, &known))
+    let known = known_skills(catalog, req);
+    let everything = graph::closure(catalog, targets(catalog, req)?, &BTreeSet::new());
+    Ok(everything.difference(&known).cloned().collect())
+}
+
+/// What the learner can do, including what it builds on, except the skills
+/// they say they lack.
+fn known_skills(catalog: &Catalog, req: &Request) -> BTreeSet<String> {
+    let mut known = graph::expand_known(catalog, req.known.iter().cloned());
+    known.retain(|s| req.known.contains(s) || !req.lacking.contains(s));
+    known
+}
+
+/// Skills whose domains hold every resource a plan can mention: a learner who
+/// already knows everything still needs the step that earns the award.
+pub fn relevant_skills(catalog: &Catalog, req: &Request) -> Result<BTreeSet<String>, PlanError> {
+    let mut out = needed_skills(catalog, req)?;
+    let goals = || req.goals.iter().filter_map(|g| catalog.goal(g));
+    if goals().any(|g| !g.finish.is_empty()) {
+        out.extend(targets(catalog, req)?);
+    }
+    Ok(out)
 }
 
 fn targets(catalog: &Catalog, req: &Request) -> Result<BTreeSet<String>, PlanError> {
@@ -171,6 +195,10 @@ fn targets(catalog: &Catalog, req: &Request) -> Result<BTreeSet<String>, PlanErr
     for id in &req.goals {
         let goal = catalog.goal(id).ok_or_else(|| PlanError::UnknownGoal(id.clone()))?;
         out.extend(goal.skills.iter().cloned());
+        // A required project is only useful with the skills it uses.
+        for p in goal.projects.iter().filter_map(|p| catalog.projects.get(p)) {
+            out.extend(p.skills.iter().cloned());
+        }
     }
     out.extend(req.skills.iter().cloned());
     if out.is_empty() {
@@ -195,21 +223,50 @@ pub fn plan(catalog: &Catalog, req: &Request) -> Result<Plan, PlanError> {
     }
     // Unknown ids in `known` are ignored on purpose: a saved profile must keep
     // working after a skill is renamed or removed from the catalog.
-    let known = graph::expand_known(catalog, req.known.iter().cloned());
+    let known = known_skills(catalog, req);
     let everything = graph::closure(catalog, targets.iter().cloned(), &BTreeSet::new());
     let needed: BTreeSet<String> = everything.difference(&known).cloned().collect();
     let order = graph::order(catalog, &needed).map_err(PlanError::Cycle)?;
 
-    let mut b = Builder {
+    let builder = |needed, covered| Builder {
         catalog,
         req,
         targets: &targets,
-        needed: &needed,
-        covered: known.clone(),
+        needed,
+        covered,
         steps: Vec::new(),
         gaps: Vec::new(),
     };
-    b.choose_resources(&order);
+    let mut b = builder(&needed, known.clone());
+    b.choose_resources(&order, &BTreeMap::new());
+    if needed.len() < everything.len() {
+        // Choosing one resource at a time can make a learner who knows more
+        // study longer. So also try what a newcomer would get, without the
+        // parts already known, and keep whichever is shorter.
+        let all = graph::order(catalog, &everything).map_err(PlanError::Cycle)?;
+        let mut newcomer = builder(&everything, BTreeSet::new());
+        newcomer.choose_resources(&all, &BTreeMap::new());
+        let choices: BTreeMap<String, String> = newcomer
+            .steps
+            .iter()
+            .flat_map(|s| s.skills.iter().map(|k| (k.clone(), s.item.clone())))
+            .collect();
+        // Same order as the newcomer's steps, or a resource could be needed
+        // before everything it teaches is ready.
+        let place = |id: &String| {
+            let taught = |s: &Step| s.skills.contains(id);
+            let first = newcomer.steps.iter().find(|s| taught(s)).map_or(id, |s| &s.skills[0]);
+            all.iter().position(|x| x == first)
+        };
+        let mut sequence = order.clone();
+        sequence.sort_by_key(|id| place(id));
+        let mut other = builder(&needed, known.clone());
+        other.choose_resources(&sequence, &choices);
+        let cost = |b: &Builder| (b.gaps.len(), b.steps.iter().map(|s| s.minutes).sum::<u32>());
+        if cost(&other) < cost(&b) {
+            b = other;
+        }
+    }
     b.insert_projects(&known);
     b.insert_checks();
     b.finish_resources();
@@ -245,7 +302,8 @@ struct Candidate<'a> {
 }
 
 impl<'a> Builder<'a> {
-    fn choose_resources(&mut self, order: &[String]) {
+    /// `choices` names the resource to use for a skill, when it can teach it.
+    fn choose_resources(&mut self, order: &[String], choices: &BTreeMap<String, String>) {
         for id in order {
             if self.covered.contains(id) {
                 continue;
@@ -253,6 +311,9 @@ impl<'a> Builder<'a> {
             let skill = &self.catalog.skills[id];
             let mut candidates = self.candidates(skill);
             candidates.sort_by(|a, b| (b.score, &a.resource.id).cmp(&(a.score, &b.resource.id)));
+            if let Some(i) = candidates.iter().position(|c| choices.get(id) == Some(&c.resource.id)) {
+                candidates[..=i].rotate_right(1);
+            }
             let mut candidates = candidates.into_iter();
             let Some(best) = candidates.next() else {
                 self.report_gap(skill);
@@ -368,7 +429,19 @@ impl<'a> Builder<'a> {
             (Purpose::Certification, Kind::Course | Kind::LearningPlan) => 6,
             _ => 0,
         };
+        // A plan that earns a badge should be the way its skills are learned.
+        if self.finishes_goal(&r.id) {
+            s += 200;
+        }
         s - 25 * self.unmet(r).len() as i64
+    }
+
+    fn finishes_goal(&self, resource: &str) -> bool {
+        self.req
+            .goals
+            .iter()
+            .filter_map(|g| self.catalog.goal(g))
+            .any(|g| g.kind.is_credential() && g.finish.iter().any(|f| f == resource))
     }
 
     fn name(&self, skill: &str) -> &'a str {
@@ -401,16 +474,9 @@ impl<'a> Builder<'a> {
             let shown = &unlocks[..unlocks.len().min(3)];
             let more = unlocks.len() - shown.len();
             out.push(if more > 0 {
-                format!(
-                    "Do this first because {} and {more} more build on it.",
-                    shown.join(", ")
-                )
+                format!("Do this first: you need it for {} and {more} more.", shown.join(", "))
             } else {
-                format!(
-                    "Do this first because {} {} on it.",
-                    join(shown),
-                    if shown.len() == 1 { "builds" } else { "build" }
-                )
+                format!("Do this first: you need it for {}.", join(shown))
             });
         } else if is_target {
             out.push(format!("{} is one of the skills your goal calls for.", skill.name));
@@ -422,6 +488,9 @@ impl<'a> Builder<'a> {
                 c.gain.len(),
                 join(&names)
             ));
+        }
+        if let Some(award) = r.awards {
+            out.push(format!("Completing it earns an AWS {}.", award.label().to_lowercase()));
         }
         out.push(match r.access {
             Access::Free => "Free to take.".into(),
@@ -515,9 +584,28 @@ impl<'a> Builder<'a> {
             .collect();
         struct Fit<'c> {
             project: &'c crate::model::Project,
-            after: usize,
+            /// Position to insert at.
+            at: usize,
+            required: bool,
+            mixes: bool,
             on_target: usize,
         }
+        let required: BTreeSet<&String> = self
+            .req
+            .goals
+            .iter()
+            .filter_map(|g| self.catalog.goal(g))
+            .flat_map(|g| &g.projects)
+            .collect();
+        let has_required = !required.is_empty();
+        // Skills the learner brings from a field they know, not the basics
+        // that every field shares.
+        let brings: BTreeSet<&str> = known
+            .iter()
+            .filter(|k| !self.needed.contains(*k))
+            .filter(|k| self.catalog.skills[*k].level > Level::Beginner)
+            .map(|k| self.catalog.skills[k].domain.as_str())
+            .collect();
         let mut fits: Vec<Fit> = self
             .catalog
             .projects
@@ -529,29 +617,58 @@ impl<'a> Builder<'a> {
                     .all(|s| known.contains(s) || taught.contains_key(s.as_str()))
             })
             .filter_map(|p| {
-                let after = p.skills.iter().filter_map(|s| taught.get(s.as_str())).max()?;
+                let required = required.contains(&p.id);
+                let at = match p.skills.iter().filter_map(|s| taught.get(s.as_str())).max() {
+                    Some(last) => last + 1,
+                    // Nothing new to learn for it, but the goal asks for it.
+                    None if required => self.steps.len(),
+                    None => return None,
+                };
+                let domain = |s: &String| self.catalog.skills[s].domain.as_str();
+                let mixes = p
+                    .skills
+                    .iter()
+                    .filter(|s| self.targets.contains(*s) && taught.contains_key(s.as_str()))
+                    .any(|new| {
+                        p.skills.iter().any(|old| {
+                            known.contains(old) && brings.contains(domain(old)) && domain(old) != domain(new)
+                        })
+                    });
+                // A goal that names its own mixed project needs no others.
+                if mixes && has_required && !required {
+                    return None;
+                }
                 Some(Fit {
                     project: p,
-                    after: *after,
+                    at,
+                    required,
+                    mixes,
                     on_target: p.skills.iter().filter(|s| self.targets.contains(*s)).count(),
                 })
             })
             .collect();
-        // Closest to the goal first; locally runnable breaks ties.
+        // Required ones, then those that join a known field to the new one, then
+        // the closest to the goal; locally runnable breaks ties.
         fits.sort_by_key(|f| {
             (
+                !f.required,
+                !f.mixes,
                 std::cmp::Reverse(f.on_target),
                 f.project.cost != CostClass::Local,
                 f.project.id.clone(),
             )
         });
+        // One project that joins the fields makes the point; more only add hours.
+        let mut joined = false;
+        fits.retain(|f| !f.mixes || f.required || !std::mem::replace(&mut joined, true));
         let limit = match self.req.purpose {
             Purpose::Projects => 6,
             Purpose::Employment => 5,
             Purpose::Certification | Purpose::Research => 3,
         };
         // One per level before any level gets a second.
-        let mut chosen: Vec<Fit> = Vec::new();
+        let extra = fits.partition_point(|f| f.required);
+        let mut chosen: Vec<Fit> = fits.drain(..extra).collect();
         let mut round = 0;
         while chosen.len() < limit && !fits.is_empty() && round < limit {
             for level in Level::ALL {
@@ -564,14 +681,22 @@ impl<'a> Builder<'a> {
             round += 1;
         }
         // Insert from the end so earlier positions stay valid.
-        chosen
-            .sort_by(|a, b| (b.after, b.project.level, &b.project.id).cmp(&(a.after, a.project.level, &a.project.id)));
+        chosen.sort_by(|a, b| (b.at, b.project.level, &b.project.id).cmp(&(a.at, a.project.level, &a.project.id)));
         for f in chosen {
             let p = f.project;
             let mut reasons = vec![format!(
                 "You will have covered everything it uses: {}.",
                 self.list(self.catalog.projects[&p.id].skills.iter())
             )];
+            let fields = self.catalog.domains_of_skills(&p.skills);
+            if fields.len() > 1 {
+                let names: Vec<&str> = fields
+                    .iter()
+                    .filter_map(|d| self.catalog.domain(d))
+                    .map(|d| d.name.as_str())
+                    .collect();
+                reasons.push(format!("Mixes fields: {}.", join(&names)));
+            }
             reasons.push(match p.cost {
                 CostClass::Local => "Runs on your own computer; no AWS account needed.".into(),
                 CostClass::LowCost | CostClass::Billable => {
@@ -579,7 +704,7 @@ impl<'a> Builder<'a> {
                 }
             });
             self.steps.insert(
-                f.after + 1,
+                f.at,
                 Step {
                     id: format!("project:{}", p.id),
                     kind: StepKind::Project,
@@ -642,7 +767,7 @@ impl<'a> Builder<'a> {
     fn finish_resources(&mut self) {
         let mut added: BTreeSet<&str> = BTreeSet::new();
         for goal in self.req.goals.iter().filter_map(|g| self.catalog.goal(g)) {
-            if goal.kind != GoalKind::Certify && self.req.purpose != Purpose::Certification {
+            if !goal.kind.is_credential() && self.req.purpose != Purpose::Certification {
                 continue;
             }
             for id in &goal.finish {
@@ -664,7 +789,10 @@ impl<'a> Builder<'a> {
                     minutes_published: r.minutes.is_some(),
                     start_week: 0,
                     end_week: 0,
-                    reasons: vec![format!("Official preparation for \"{}\".", goal.name)],
+                    reasons: vec![match r.awards {
+                        Some(a) => format!("Pass this and AWS gives you the {}.", a.label().to_lowercase()),
+                        None => format!("Official preparation for \"{}\".", goal.name),
+                    }],
                     alternatives: Vec::new(),
                 });
             }
@@ -702,11 +830,18 @@ fn add_warnings(catalog: &Catalog, req: &Request, plan: &mut Plan) {
         });
     };
     if plan.skills.is_empty() {
+        let next = if plan.steps.is_empty() {
+            "Pick a more advanced goal or a project."
+        } else {
+            "What is left is to prove it."
+        };
         warn(
             "nothing-to-learn",
-            "You already have every skill this goal needs. Pick a more advanced goal or a project.".into(),
+            format!("You already have every skill this goal needs. {next}"),
         );
-        return;
+        if plan.steps.is_empty() {
+            return;
+        }
     }
     if let Some(max) = req.max_weeks
         && plan.total_weeks > max
@@ -719,6 +854,22 @@ fn add_warnings(catalog: &Catalog, req: &Request, plan: &mut Plan) {
                 plan.total_weeks,
                 hours(needed.div_ceil(60) * 60)
             ),
+        );
+    }
+    let left_out: BTreeSet<&str> = req
+        .goals
+        .iter()
+        .filter_map(|g| catalog.goal(g))
+        .filter(|g| g.kind.is_credential() && req.access == AccessPreference::FreeOnly)
+        .flat_map(|g| &g.finish)
+        .filter_map(|f| catalog.resources.get(f))
+        .filter(|r| r.status == Status::Active && r.access != Access::Free)
+        .map(|r| r.title.as_str())
+        .collect();
+    for title in left_out {
+        warn(
+            "preparation-not-free",
+            format!("Left out of this free path because it is not confirmed as free throughout: {title}."),
         );
     }
     if !plan.gaps.is_empty() {

@@ -124,6 +124,7 @@ kind = "assessment"
 level = "intermediate"
 minutes = 140
 access = "free"
+awards = "microcredential"
 services = ["Amazon SageMaker AI"]
 skills = ["mlops", "model-deployment"]
 outcomes = ["Deploy, repair and monitor a model in a timed lab"]

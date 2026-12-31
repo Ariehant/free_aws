@@ -1,6 +1,6 @@
 # Coverage report and build plan
 
-Written 31 December 2026. Our own counts come from the files in `data/`. AWS counts come from AWS pages and carry a link. The plan is a proposal: none of the new fields or paths below exist yet.
+Written 31 December 2026. Our own counts come from the files in `data/`. AWS counts come from AWS pages and carry a link. Steps 1 to 3 of section 6 were built the same day; the rest is a proposal.
 
 ## 1. Where the catalog stands
 
@@ -9,13 +9,14 @@ Written 31 December 2026. Our own counts come from the files in `data/`. AWS cou
 | Fields | 29 | 46 | 17 |
 | Field paths (beginner, intermediate, advanced) | 87 | 138 | 51 |
 | Role paths | 13 | 15 | 2 |
-| Certification paths | 4 | 12 | 8 |
-| Microcredential paths | 0 | 10 | 10 |
-| Field-to-field paths with a mixed project | 0 | 24 | 24 |
+| Certification paths | 12 | 12 | 0 |
+| Microcredential paths | 10 | 10 | 0 |
+| Badge paths | 9 | 9 | 0, until AWS publishes a full list |
+| Field-to-field paths with a mixed project | 24 | 24 | 0 |
 | Start and build-something paths | 10 | 10 | 0 |
-| **All paths** | **114** | **209** | **95** |
+| **All paths** | **165** | **218** | **53** |
 
-Resources: 259 current, of which about 100 are on Skill Builder. AWS's training FAQ says [600+ free digital courses](https://aws.amazon.com/training/faqs/), and other AWS pages give other numbers. AWS's 39 Ramp-Up Guides name roughly 500 different Skill Builder items, about a quarter of them marked as paid. About 60 of ours are among them.
+Resources: 277 current, of which 120 are on Skill Builder. AWS's training FAQ says [600+ free digital courses](https://aws.amazon.com/training/faqs/), and other AWS pages give other numbers. AWS's 39 Ramp-Up Guides name roughly 500 different Skill Builder items, about a quarter of them marked as paid. About 60 of ours are among them.
 
 ## 2. Fields that were merged
 
@@ -41,41 +42,44 @@ A new field is added only if at least three skills can each be taught by a check
 
 **Certifications.** AWS lists [13](https://docs.aws.amazon.com/aws-certification/latest/examguides/aws-certification-exam-guides.html). Advanced Networking – Specialty [closed on 31 December 2026](https://aws.amazon.com/certification/certified-advanced-networking-specialty/), so 12 remain.
 
-- Built: Cloud Practitioner, AI Practitioner, Solutions Architect – Associate, Developer – Associate.
-- To build: AI Business Strategist, CloudOps Engineer, Data Engineer, Machine Learning Engineer, Solutions Architect – Professional, DevOps Engineer – Professional, Generative AI Developer – Professional, Security – Specialty.
+All 12 have a path. Each page shows the exam's sections and weights, which of our skills match them, and what is left out. Two have no official practice questions in the path, because we could not confirm the address: Machine Learning Engineer and Security. DevOps Engineer links to AWS's preparation plan, which is only partly free.
 
-**Microcredentials.** Hands-on AWS assessments, [free since 2026](https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/). AWS names ten. None has a path yet.
+**Microcredentials.** Hands-on AWS assessments, [free since 2026](https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/). AWS names ten and all ten have a path. Data Visualization links to [AWS's list](https://skillbuilder.aws/certification/microcredentials), because its own address was not confirmed.
 
-- Listed as resources: Agentic AI, Data Streaming, Databases for Agentic AI, Incident Response, MLOps.
-- Not in the catalog: Serverless, Application Networking, Data Lakehouse, Data Visualization, Securing Agent Identities.
-
-**Badges.** [Knowledge badges](https://aws.amazon.com/training/badges/) need 80% in the assessment of their learning plan. AWS publishes no full list that we found. [SimuLearn plans](https://aws.amazon.com/blogs/training-and-certification/introducing-aws-simulearn-learning-plan-badges-verifiable-proof-of-hands-on-cloud-skills/) also give badges: 12 plans, 2 of them free.
+**Badges.** AWS publishes no full list that we found, so "every badge" cannot be claimed. Nine have a path: Cloud Essentials, SimuLearn Cloud Practitioner, SimuLearn AI Practitioner, Cloud Quest Cloud Practitioner, AI-Driven Development Lifecycle, Networking Core, Security Champion, Amazon EKS and Amazon Connect Developer. AWS also mentions badges for compute, Amazon ECS, serverless and Amazon Braket. They are left out until a current address is confirmed.
 
 ## 5. Moving between fields
 
-The engine can already plan all 812 moves from one field to another. It leaves out what the learner knows, and none of the 812 has a gap. For example, someone who knows the whole DevOps field needs 45 hours for the whole security field, instead of 65.
+The engine can already plan all 812 moves from one field to another. It leaves out what the learner knows, and none of the 812 has a gap. For example, someone who knows the whole DevOps field needs about 13 hours of study for the whole security field, instead of 26. Study time never goes up because someone knows more. The total sometimes does, because projects that need both fields are larger.
 
-What is missing is the mixing. All 87 projects stay inside one field, so nobody is asked to combine two. Proposed first 24, each with one project that needs both fields:
+24 of these moves have a ready-made path with a project that needs both fields:
 
 | From | Into |
 |---|---|
-| Security | AI agents, machine learning, DevOps, data engineering |
+| Security | Generative AI, machine learning, DevOps, data engineering |
 | Machine learning | Generative AI, robotics, healthcare, data engineering |
-| Data engineering | Machine learning, generative AI, financial services, IoT |
-| DevOps | Security, MLOps, containers, cost |
-| Development | Generative AI, serverless, games, security |
-| Robotics and IoT | Machine learning, AI agents, manufacturing, security |
+| Data engineering | Machine learning, generative AI, IoT, security |
+| DevOps | Security, machine learning operations, containers, cost |
+| Serverless | Generative AI, games |
+| Web and mobile | Serverless |
+| Networking | Security |
+| Robotics | Machine learning |
+| Internet of Things | Security |
+| Databases | Data engineering |
+| Business | Generative AI |
+
+For any other pair, the builder still makes a path. If no project joins the two fields, it says so. For someone who knows all of one field and wants all of another, 37 of the 812 moves have a joining project.
 
 ## 6. How to build it
 
-1. **Entry questions.** Ask "What is your field now?", "At what level?" and "Go deeper, or move into another field?". Allow several target fields.
-2. **Credentials.** Add certification, microcredential and badge as a record type, and as a filter and a goal.
-3. **Split the merged fields** and add the missing ones. Existing skill ids stay, so saved progress survives.
-4. **Field-to-field paths.** Add the 24 mixed projects, then let the engine suggest the nearest fields to anyone who finishes a path.
+1. **Entry questions.** Built. The builder asks for your fields and levels, then offers going deeper, moving to another field, or a ready-made goal.
+2. **Credentials.** Built, except the badges named in section 4.
+3. **Mixed projects.** Built: 24.
+4. **Split the merged fields** and add the missing ones. Existing skill ids stay, so saved progress survives.
 5. **Fill the thin levels**, starting with the nine that have a single resource: foundations, quantum, end-user computing, media and games (advanced), and data engineering, geospatial, games and HPC (beginner).
 6. **Keep it current** from AWS's monthly training announcements.
 
-Order: 2, 1, 4, 3, 5, 6. Credentials and mixed projects add most for the least work.
+Next is step 4. Its moves, such as data engineering into financial services, follow once those fields exist.
 
 ## 7. What "index everything" needs
 

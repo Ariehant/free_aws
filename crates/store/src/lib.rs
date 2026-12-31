@@ -23,10 +23,11 @@ pub fn load(dir: &Path) -> Result<Catalog> {
         version(&path, file.schema_version)?;
         catalog.add_resources(file.resources);
     }
-    let path = dir.join("goals.toml");
-    let file: GoalFile = read(&path)?;
-    version(&path, file.schema_version)?;
-    catalog.goals = file.goals;
+    for path in toml_files(&dir.join("goals"))? {
+        let file: GoalFile = read(&path)?;
+        version(&path, file.schema_version)?;
+        catalog.add_goal_file(file);
+    }
     Ok(catalog)
 }
 

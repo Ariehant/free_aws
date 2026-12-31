@@ -16,6 +16,7 @@ area = "Concepts"
 level = "beginner"
 summary = "Small changes, fast feedback and shared responsibility for running software."
 check = "describe how a change travels from idea to production in your team"
+without_aws = true
 requires = ["cloud-concepts"]
 
 [[skill]]

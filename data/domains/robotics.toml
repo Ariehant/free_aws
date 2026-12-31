@@ -26,6 +26,7 @@ area = "Software"
 level = "beginner"
 summary = "Nodes, topics, services, actions and quality-of-service settings."
 check = "write two nodes that exchange messages and record them"
+without_aws = true
 requires = ["robotics-cloud-concepts"]
 
 [[skill]]

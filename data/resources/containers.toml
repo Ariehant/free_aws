@@ -1,6 +1,25 @@
 schema_version = 1
 
 [[resource]]
+id = "amazon-eks-knowledge-badge-assessment"
+title = "Amazon EKS Knowledge Badge Assessment"
+url = "https://skillbuilder.aws/learn/6WKGMRQCYB/amazon-eks-knowledge-badge-assessment/TXZRQ4V63U"
+kind = "assessment"
+level = "intermediate"
+minutes = 90
+access = "free"
+awards = "badge"
+services = ["Amazon EKS"]
+skills = ["eks-basics", "eks-operations"]
+outcomes = ["Show Kubernetes knowledge with a score of 80% or more"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/6WKGMRQCYB/amazon-eks-knowledge-badge-assessment/TXZRQ4V63U"
+method = "search-index"
+supports = "title, level, duration and free access"
+
+[[resource]]
 id = "amazon-eks-knowledge-badge-readiness-path"
 title = "Amazon EKS Knowledge Badge Readiness Path"
 url = "https://skillbuilder.aws/learning-plan/FRN6Z7KMRY/amazon-eks--knowledge-badge-readiness-path/393YRXJZWC"

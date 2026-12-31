@@ -1,6 +1,6 @@
 // Course explorer: loads only the subject files that a search needs.
 import { $, base, el, graph, hours, plural, safeHref, shard } from "./core.js";
-import { ACCESS } from "./steps.js";
+import { ACCESS, EARNS } from "./steps.js";
 
 const form = $("#filters");
 const out = $("#results");
@@ -23,7 +23,8 @@ const language = (code) => {
 /** Everything a goal needs, so "role" filters follow the graph, not tags. */
 function goalSkills(id) {
   const seen = new Set();
-  const stack = [...(g.goals.find((x) => x.id === id)?.skills || [])];
+  const goal = g.goals.find((x) => x.id === id);
+  const stack = [...(goal?.skills || []), ...(goal?.projects || []).flatMap((p) => g.projects[p]?.skills || [])];
   while (stack.length) {
     const s = stack.pop();
     if (seen.has(s)) continue;
@@ -39,7 +40,7 @@ function card(r) {
   const url = safeHref(r.url);
   return el("li", { class: `card ${retired ? "retired" : ""}` },
     el("p", { class: "meta" }, el("span", {}, r.kindLabel), el("span", {}, LEVEL[r.level]), el("span", {}, r.minutes ? hours(r.minutes) : "Duration not confirmed"),
-      el("span", { class: `badge ${r.access}` }, ACCESS[r.access]), r.own_account && el("span", { class: "badge billable" }, "Uses your AWS account"), retired && el("span", { class: "badge unverified" }, r.status)),
+      el("span", { class: `badge ${r.access}` }, ACCESS[r.access]), r.own_account && el("span", { class: "badge billable" }, "Uses your AWS account"), r.awards && el("span", { class: "badge award" }, EARNS[r.awards]), retired && el("span", { class: "badge unverified" }, r.status)),
     el("h3", {}, url && !retired ? el("a", { href: url, rel: "noopener" }, r.title) : r.title),
     r.status_note ? el("p", {}, r.status_note) : "",
     r.outcomes?.length ? el("ul", {}, r.outcomes.map((o) => el("li", {}, o))) : "",
@@ -57,6 +58,7 @@ function matches(r, f, goal) {
   if (f.level && r.level !== f.level) return false;
   if (f.kind && r.kind !== f.kind) return false;
   if (f.access && r.access !== f.access) return false;
+  if (f.earns && r.awards !== f.earns) return false;
   if (f.service && !r.services?.includes(f.service)) return false;
   if (f.language && !r.languages.includes(f.language)) return false;
   if (f.time && !(r.minutes && r.minutes <= Number(f.time))) return false;

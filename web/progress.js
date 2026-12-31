@@ -30,7 +30,7 @@ if (filter) {
     const f = Object.fromEntries(new FormData(filter));
     let n = 0;
     for (const c of cards) {
-      c.hidden = Boolean((f.level && c.dataset.level !== f.level) || (f.cost && c.dataset.cost !== f.cost) || (f.domain && c.dataset.domain !== f.domain));
+      c.hidden = Boolean((f.level && c.dataset.level !== f.level) || (f.cost && c.dataset.cost !== f.cost) || (f.domain && !c.dataset.domain.split(" ").includes(f.domain)) || (f.mixed && !("mixed" in c.dataset)));
       if (!c.hidden) n++;
     }
     for (const s of $$("[data-group]")) s.hidden = !s.querySelector("[data-project]:not([hidden])");

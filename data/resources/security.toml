@@ -6,7 +6,8 @@ title = "AWS Incident Response Demonstrated"
 url = "https://skillbuilder.aws/learn/UQWKF19DT7/aws-incident-response-demonstrated/VH96JY5RJZ"
 kind = "assessment"
 level = "intermediate"
-access = "unverified"
+access = "free"
+awards = "microcredential"
 services = ["Amazon GuardDuty", "AWS CloudTrail"]
 skills = ["incident-response"]
 outcomes = ["Respond to a staged attack in a timed lab"]
@@ -16,6 +17,48 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/UQWKF19DT7/aws-incident-response-demonstrated/VH96JY5RJZ"
 method = "search-index"
 supports = "Title and level. Only the Spanish listing showed free access"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/"
+method = "search-index"
+supports = "free access to every microcredential"
+
+[[resource]]
+id = "aws-securing-agent-identities-demonstrated"
+title = "AWS Securing Agent Identities Demonstrated"
+url = "https://skillbuilder.aws/learn/Z8M87YZWXB/aws-securing-agent-identities-demonstrated/9ZRC3U51YT"
+kind = "assessment"
+level = "intermediate"
+minutes = 135
+access = "free"
+awards = "microcredential"
+services = ["Amazon Bedrock AgentCore", "Amazon Cognito", "AWS CloudTrail"]
+skills = ["iam-policies", "genai-agents"]
+outcomes = ["Lock down the identities AI agents use, in a timed lab"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/Z8M87YZWXB/aws-securing-agent-identities-demonstrated/9ZRC3U51YT"
+method = "search-index"
+supports = "title, level, free access and time limit"
+
+[[resource]]
+id = "aws-security-champion-badge-assessment"
+title = "AWS Security Champion Badge Assessment"
+url = "https://skillbuilder.aws/learn/2FSGQQ4FH7/aws-security-champion-badge-assessment/G8PN86ZGNS"
+kind = "assessment"
+level = "intermediate"
+minutes = 90
+access = "free"
+awards = "badge"
+skills = ["iam-policies", "data-protection", "network-protection"]
+outcomes = ["Show security knowledge with a score of 80% or more"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/2FSGQQ4FH7/aws-security-champion-badge-assessment/G8PN86ZGNS"
+method = "search-index"
+supports = "title, level, duration and free access; the indexed copy was over a year old"
 
 [[resource]]
 id = "aws-security-fundamentals"

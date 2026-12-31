@@ -29,11 +29,11 @@ macro_rules! page {
 type Goals<'a> = &'a [(&'static str, Vec<&'a Goal>)];
 type Groups<'a> = &'a [(&'a str, Vec<&'a Domain>)];
 
-page!(Home, "home.html", { goals: Goals<'a>, groups: Groups<'a>, sample: Vec<(&'static str, StepView)>, domain_count: usize });
-page!(Build, "build.html", { goals: Goals<'a>, domains: &'a [Domain] });
+page!(Home, "home.html", { goals: Goals<'a>, main: Goals<'a>, more: Goals<'a>, groups: Groups<'a>, sample: Vec<(&'static str, StepView)>, domain_count: usize });
+page!(Build, "build.html", { goals: Goals<'a>, moves: Vec<&'a Goal>, domains: &'a [Domain] });
 page!(Paths, "paths.html", { goals: Goals<'a>, groups: Groups<'a>, hours: u32 });
 page!(PathPage, "path.html", {
-    summary: &'a str, notice: &'a str, facts: String, warnings: Vec<String>, query: String,
+    summary: &'a str, notice: &'a str, coming_from: Option<&'a Domain>, credential: Option<CredentialView>, facts: String, warnings: Vec<String>, query: String,
     steps: Vec<StepView>, graph: String, order: Vec<(String, String, String)>, next: Vec<(String, String)>,
 });
 page!(Map, "map.html", { groups: Vec<(&'a str, Vec<DomainLinks>)> });
@@ -42,14 +42,14 @@ page!(MapDomain, "map_domain.html", {
 });
 page!(Explore, "explore.html", { goals: Goals<'a>, domains: &'a [Domain], total: usize, retired: usize, counts: Vec<(&'a Domain, usize, usize)> });
 page!(Subject, "subject.html", {
-    domain: &'a Domain, areas: Vec<(&'a str, Vec<&'a Skill>)>, projects: Vec<&'a Project>, resources: Vec<ResourceView>,
+    domain: &'a Domain, areas: Vec<(&'a str, Vec<&'a Skill>)>, projects: Vec<&'a Project>, moves: Vec<&'a Goal>, resources: Vec<ResourceView>,
 });
 page!(SkillPage, "skill.html", {
     domain: &'a Domain, skill: &'a Skill, links: Vec<(&'static str, Vec<(String, String, String)>)>,
     resources: Vec<ResourceView>, projects: Vec<&'a Project>,
 });
-page!(Projects, "projects.html", { groups: Vec<(&'a Domain, Vec<&'a Project>)> });
-page!(ProjectPage, "project.html", { x: &'a Project, skills: Vec<(String, String)>, json: String });
+page!(Projects, "projects.html", { groups: Vec<(&'a Domain, Vec<(&'a Project, String, String)>)> });
+page!(ProjectPage, "project.html", { x: &'a Project, mix: String, moves: Vec<&'a Goal>, skills: Vec<(String, String)>, json: String });
 page!(My, "my.html", {});
 page!(CoveragePage, "coverage.html", { rows: &'a [DomainCoverage], full: usize, partial: usize, none: usize });
 page!(About, "about.html", {});
@@ -90,6 +90,15 @@ fn data_files(c: &Catalog) -> Result<Vec<(String, Vec<u8>)>> {
     let json = |v: &dyn erased::Json| v.json();
     let graph = Catalog {
         resources: Default::default(),
+        // Shown on the static pages only; the engine does not read it.
+        goals: c
+            .goals
+            .iter()
+            .map(|g| Goal {
+                credential: None,
+                ..g.clone()
+            })
+            .collect(),
         ..c.clone()
     };
     let mut out = vec![("data/graph.json".to_string(), json(&graph)?)];
@@ -163,10 +172,17 @@ impl Site<'_> {
         let groups = domain_groups(c);
 
         for g in &c.goals {
-            let after = match g.kind {
+            let after: Vec<&Goal> = match g.kind {
                 GoalKind::Start => c.goals.iter().filter(|x| x.kind == GoalKind::Become).take(4).collect(),
-                _ => Vec::<&Goal>::new(),
+                GoalKind::Move => c
+                    .goals
+                    .iter()
+                    .filter(|x| x.kind == GoalKind::Move && x.from == g.into)
+                    .collect(),
+                _ => Vec::new(),
             };
+            let coming_from = g.from.as_deref().and_then(|d| c.domain(d));
+            let known = coming_from.map_or(Vec::new(), |d| c.domain_targets(&d.id, Level::Intermediate));
             self.path(
                 c,
                 w,
@@ -175,10 +191,16 @@ impl Site<'_> {
                     title: g.name.clone(),
                     summary: &g.summary,
                     notice: "",
-                    query: format!("goal={}", g.id),
+                    coming_from,
+                    credential: g.credential.as_ref().map(|x| credential(c, x)),
+                    query: match coming_from {
+                        Some(d) => format!("goal={}&from={}:intermediate", g.id, d.id),
+                        None => format!("goal={}", g.id),
+                    },
                     request: Request {
                         goals: vec![g.id.clone()],
-                        purpose: if g.kind == GoalKind::Certify {
+                        known,
+                        purpose: if g.kind.is_credential() {
                             Purpose::Certification
                         } else {
                             Purpose::Projects
@@ -217,6 +239,8 @@ impl Site<'_> {
                         title: format!("{}: {}", d.name, level.label().to_lowercase()),
                         summary: &d.summary,
                         notice: d.notice.as_deref().unwrap_or(""),
+                        coming_from: None,
+                        credential: None,
                         query: format!("subject={}:{}", d.id, level.slug()),
                         request: Request {
                             skills: c.domain_targets(&d.id, level),
@@ -242,7 +266,11 @@ impl Site<'_> {
         )
         .map_err(|e| e.to_string())?;
         w.page("", "home", "core.js", "Learn AWS in the right order", "Free, independent learning paths for AWS: what to take first, what comes next and why, and a project that proves it.", |p| {
-            Home { p, goals: &goals, groups: &groups, sample: sample(c, &p.base, &first), domain_count: c.domains.len() }.render()
+            // The long lists get names only, so the page stays short.
+            let (main, more): (Vec<_>, Vec<_>) = goals.iter().cloned().partition(|(_, v)| {
+                v.iter().all(|g| matches!(g.kind, GoalKind::Start | GoalKind::Become | GoalKind::Build))
+            });
+            Home { p, goals: &goals, main: &main, more: &more, groups: &groups, sample: sample(c, &p.base, &first), domain_count: c.domains.len() }.render()
         })?;
         w.page(
             "build/",
@@ -251,9 +279,14 @@ impl Site<'_> {
             "Build your path",
             "Answer six questions and get an ordered AWS learning path that fits your time, budget and experience.",
             |p| {
+                let (moves, goals): (Vec<_>, Vec<_>) = goals
+                    .iter()
+                    .cloned()
+                    .partition(|(_, v)| v.iter().all(|g| g.kind == GoalKind::Move));
                 Build {
                     p,
                     goals: &goals,
+                    moves: moves.into_iter().flat_map(|(_, v)| v).collect(),
                     domains: &c.domains,
                 }
                 .render()
@@ -335,7 +368,15 @@ impl Site<'_> {
             |p| {
                 Projects {
                     p,
-                    groups: c.domains.iter().map(|d| (d, projects_of(c, &d.id))).collect(),
+                    groups: c
+                        .domains
+                        .iter()
+                        .map(|d| {
+                            let list = projects_of(c, &d.id).into_iter();
+                            let row = |x| (x, mix(c, x), c.domains_of_skills(&x.skills).join(" "));
+                            (d, list.map(row).collect())
+                        })
+                        .collect(),
                 }
                 .render()
             },
@@ -458,6 +499,11 @@ impl Site<'_> {
                         domain: d,
                         areas: areas.clone(),
                         projects: projects_of(c, &d.id),
+                        moves: c
+                            .goals
+                            .iter()
+                            .filter(|g| g.from.as_ref() == Some(&d.id) || g.into.as_ref() == Some(&d.id))
+                            .collect(),
                         resources: list.into_iter().map(|r| resource(c, r)).collect(),
                     }
                     .render()
@@ -492,6 +538,8 @@ impl Site<'_> {
                     ProjectPage {
                         p,
                         x,
+                        mix: mix(c, x),
+                        moves: c.goals.iter().filter(|g| g.projects.contains(&x.id)).collect(),
                         skills: names(c, &x.skills),
                         json: tick(
                             &format!("project:{}", x.id),
@@ -543,6 +591,8 @@ impl Site<'_> {
                     p,
                     summary: spec.summary,
                     notice: spec.notice,
+                    coming_from: spec.coming_from,
+                    credential: spec.credential.clone(),
                     facts: facts.clone(),
                     warnings: result.warnings.iter().map(|x| x.message.clone()).collect(),
                     query: spec.query.clone(),
@@ -562,6 +612,9 @@ struct PathSpec<'a> {
     title: String,
     summary: &'a str,
     notice: &'a str,
+    /// The field this path assumes the learner already works in.
+    coming_from: Option<&'a Domain>,
+    credential: Option<CredentialView>,
     query: String,
     request: Request,
     next: Vec<(String, String)>,

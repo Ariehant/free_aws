@@ -24,6 +24,10 @@ export function sanitize(raw) {
     out.answers = {
       goals: strings(a.goals, 30),
       skills: strings(a.skills, 300),
+      fields: strings(a.fields, 10),
+      targets: strings(a.targets, 10),
+      deeper: strings(a.deeper, 10),
+      lacking: strings(a.lacking, 100),
       experience: ["none", "some", "work"].includes(a.experience) ? a.experience : "none",
       hours: Math.min(80, Math.max(0.5, Number(a.hours) || 5)),
       weeks: count(a.weeks) || null,
@@ -227,7 +231,9 @@ export function loadEngine() {
   return engine;
 }
 export function domainsOf(g, plan) {
-  return [...new Set(plan.skills.map((s) => g.skills[s]?.domain).filter(Boolean))];
+  // An award step can belong to skills the learner already has.
+  const skills = plan.steps.some((s) => s.kind === "finish") ? [...plan.skills, ...plan.mastered] : plan.skills;
+  return [...new Set(skills.map((s) => g.skills[s]?.domain).filter(Boolean))];
 }
 /** Every resource that a plan could mention, by id. */
 export async function resourcesFor(plan) {
@@ -242,6 +248,7 @@ export function toRequest(answers, state = load()) {
     goals: answers.goals,
     skills: answers.skills,
     known: [...mastered(state)],
+    lacking: answers.lacking || [],
     completed_resources: done.filter((d) => d.kind === "learn" || d.kind === "finish").map((d) => d.item),
     completed_projects: done.filter((d) => d.kind === "project").map((d) => d.item),
     avoid: [],

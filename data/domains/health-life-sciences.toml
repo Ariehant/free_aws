@@ -25,6 +25,7 @@ area = "Data"
 level = "intermediate"
 summary = "FHIR records and medical images on AWS."
 check = "store and query records in a standard format"
+without_aws = true
 requires = ["health-compliance", "analytics-concepts"]
 
 [[skill]]

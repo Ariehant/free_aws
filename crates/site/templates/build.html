@@ -4,21 +4,33 @@
 <p class="lead no-js">Building a personal path needs JavaScript. These work without it: <a href="{{ p.base }}/paths/">prebuilt paths for every goal and subject</a>.</p>
 <form id="builder" class="needs-js" novalidate>
 <div class="stage"><p id="where" aria-live="polite"></p><progress id="progress" max="6" value="1" aria-labelledby="where"></progress></div>
-<fieldset class="question"><legend tabindex="-1">What do you want to become or build?</legend>
-<p>Choose one, or several to combine them.</p>
-{% for (label, goals) in goals %}<fieldset class="group"><legend>{{ label }}</legend><div class="choices">
-{% for g in goals %}<label class="choice"><input type="checkbox" name="goal" value="{{ g.id }}"><span><b>{{ g.name }}</b><small>{{ g.summary }}</small></span></label>{% endfor %}
-</div></fieldset>{% endfor %}
-<div class="group pair"><div><label for="subject">Or a whole subject</label><select id="subject"><option value="">None</option>{% for d in domains %}<option value="{{ d.id }}">{{ d.name }}</option>{% endfor %}</select></div>
-<div><label for="subject-level">Up to level</label><select id="subject-level"><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option></select></div></div>
-</fieldset>
-<fieldset class="question"><legend tabindex="-1">How much have you used AWS?</legend>
-<p>This fills in the next question, where you can correct it.</p>
+<fieldset class="question"><legend tabindex="-1">Where are you now?</legend>
+<fieldset class="group"><legend>How much have you used AWS?</legend>
 <div class="choices">
 <label class="choice"><input type="radio" name="experience" value="none" checked><span><b>Never</b><small>Start me at the beginning.</small></span></label>
 <label class="choice"><input type="radio" name="experience" value="some"><span><b>A little</b><small>I know what the main services are for.</small></span></label>
 <label class="choice"><input type="radio" name="experience" value="work"><span><b>I use it at work</b><small>Skip the basics.</small></span></label>
 </div></fieldset>
+<fieldset class="group"><legend>Which field do you know already?</legend>
+<p>Leave this empty if you are new to all of them. Add several if you work in more than one.</p>
+<div class="rows" id="fields"></div>
+<button type="button" class="quiet" id="add-field">Add a field I know</button></fieldset>
+</fieldset>
+<fieldset class="question"><legend tabindex="-1">What do you want next?</legend>
+<p>Choose one, or several to combine them.</p>
+<fieldset class="group" id="from-field" hidden><legend>From your field</legend>
+<div class="choices"><span id="deeper" hidden></span>{% for g in moves %}<label class="choice" data-from="{{ g.from.as_deref().unwrap_or_default() }}" hidden><input type="checkbox" name="goal" value="{{ g.id }}"><span><b>{{ g.name }}</b><small>{{ g.summary }}</small></span></label>{% endfor %}</div></fieldset>
+<fieldset class="group"><legend>Learn any field, up to the level you choose</legend>
+<div class="rows" id="targets"></div>
+<button type="button" class="quiet" id="add-target">Add a field to learn</button></fieldset>
+<fieldset class="group"><legend>Or pick a ready-made goal</legend>
+{% for (label, goals) in goals %}<details class="goalset"{% if loop.first %} open{% endif %}><summary>{{ label }} ({{ goals.len() }})</summary><div class="choices" role="group" aria-label="{{ label }}">
+{% for g in goals %}<label class="choice"><input type="checkbox" name="goal" value="{{ g.id }}"><span><b>{{ g.name }}</b><small>{{ g.summary }}</small></span></label>{% endfor %}
+</div></details>{% endfor %}</fieldset>
+<template id="row"><div class="row"><div><label>Field<select data-part="domain"><option value="">Choose a field</option>{% for d in domains %}<option value="{{ d.id }}">{{ d.name }}</option>{% endfor %}</select></label></div>
+<div><label><span data-part="ask"></span><select data-part="level"><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option></select></label></div>
+<div><button type="button" class="quiet">Remove</button></div></div></template>
+</fieldset>
 <fieldset class="question"><legend tabindex="-1">What can you already do?</legend>
 <p>Tick only what you could do today without looking it up. Ticked skills, and everything they build on, are left out of your path.</p>
 <div id="known"></div></fieldset>

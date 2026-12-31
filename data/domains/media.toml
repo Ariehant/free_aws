@@ -16,6 +16,7 @@ area = "Concepts"
 level = "beginner"
 summary = "Codecs, containers, bitrates and adaptive streaming."
 check = "explain why a stream changes quality as you watch"
+without_aws = true
 requires = ["aws-core-services"]
 
 [[skill]]

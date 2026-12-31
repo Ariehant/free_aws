@@ -2,7 +2,8 @@
 
 use pathway_core::engine::{Step, StepKind, hours};
 use pathway_core::model::{
-    Access, Catalog, CostClass, Domain, EvidenceMethod, Goal, GoalKind, Project, Resource, Skill, Status,
+    Access, Award, Catalog, CostClass, Credential, Domain, EvidenceMethod, Goal, GoalKind, Project, Resource, Skill,
+    Status,
 };
 use std::collections::BTreeSet;
 
@@ -63,6 +64,7 @@ pub fn step(c: &Catalog, base: &str, s: &Step) -> StepView {
         StepKind::Check => ("check", "Check"),
         StepKind::Project => ("project", "Project"),
         StepKind::Gap => ("gap", "Not covered"),
+        StepKind::Finish if resource.is_some_and(|r| r.awards.is_some()) => ("finish", "Earn it"),
         StepKind::Finish => ("finish", "Prepare"),
     };
     let href = match (s.kind, resource) {
@@ -76,6 +78,9 @@ pub fn step(c: &Catalog, base: &str, s: &Step) -> StepView {
         badges.push((r.access.slug(), r.access.label()));
         if r.own_account {
             badges.push(("billable", "Uses your AWS account"));
+        }
+        if r.awards.is_some() {
+            badges.push(("award", earns(r)));
         }
     }
     if let Some(p) = project {
@@ -151,6 +156,7 @@ pub struct ResourceView {
     pub access: &'static str,
     pub access_label: &'static str,
     pub own_account: bool,
+    pub earns: &'static str,
     pub retired: bool,
     pub status: &'static str,
     pub status_note: String,
@@ -170,6 +176,16 @@ pub fn names(c: &Catalog, ids: &[String]) -> Vec<(String, String)> {
         .collect()
 }
 
+/// Matches `EARNS` in web/steps.js.
+pub fn earns(r: &Resource) -> &'static str {
+    match r.awards {
+        Some(Award::Certification) => "Earns a certification",
+        Some(Award::Microcredential) => "Earns a microcredential",
+        Some(Award::Badge) => "Earns a badge",
+        None => "",
+    }
+}
+
 pub fn resource(c: &Catalog, r: &Resource) -> ResourceView {
     ResourceView {
         id: r.id.clone(),
@@ -182,6 +198,7 @@ pub fn resource(c: &Catalog, r: &Resource) -> ResourceView {
         access: r.access.slug(),
         access_label: r.access.label(),
         own_account: r.own_account,
+        earns: earns(r),
         retired: r.status != Status::Active,
         status: match r.status {
             Status::Active => "Active",
@@ -231,12 +248,73 @@ pub fn goal_groups(c: &Catalog) -> Vec<(&'static str, Vec<&Goal>)> {
         (GoalKind::Start, "Start learning"),
         (GoalKind::Become, "Work toward a role"),
         (GoalKind::Build, "Build something"),
+        (GoalKind::Move, "Move into another field"),
         (GoalKind::Certify, "Prepare for an AWS certification"),
+        (GoalKind::Microcredential, "Earn a free AWS microcredential"),
+        (GoalKind::Badge, "Earn a free AWS badge"),
     ]
     .into_iter()
     .map(|(kind, label)| (label, c.goals.iter().filter(|g| g.kind == kind).collect::<Vec<_>>()))
     .filter(|(_, v)| !v.is_empty())
     .collect()
+}
+
+#[derive(Clone)]
+pub struct PartView {
+    pub name: String,
+    pub weight: u32,
+    pub skills: Vec<(String, String)>,
+}
+
+#[derive(Clone)]
+pub struct CredentialView {
+    pub award: &'static str,
+    pub facts: Vec<String>,
+    pub url: String,
+    pub note: String,
+    pub checked_on: String,
+    pub not_covered: Vec<String>,
+    pub parts: Vec<PartView>,
+}
+
+pub fn credential(c: &Catalog, x: &Credential) -> CredentialView {
+    let mut facts = Vec::new();
+    facts.extend(x.code.as_ref().map(|code| format!("Exam {code}")));
+    facts.push(
+        x.fee_usd
+            .map_or("Free".into(), |fee| format!("The exam costs {fee} USD before tax")),
+    );
+    CredentialView {
+        award: x.award.label(),
+        facts,
+        url: x.url.clone(),
+        note: x.note.clone(),
+        checked_on: x.checked_on.clone(),
+        not_covered: x.not_covered.clone(),
+        parts: x
+            .parts
+            .iter()
+            .map(|p| PartView {
+                name: p.name.clone(),
+                weight: p.weight,
+                skills: names(c, &p.skills),
+            })
+            .collect(),
+    }
+}
+
+/// Names of the fields a project joins; empty when it stays in one.
+pub fn mix(c: &Catalog, p: &Project) -> String {
+    let fields = c.domains_of_skills(&p.skills);
+    if fields.len() < 2 {
+        return String::new();
+    }
+    let names: Vec<&str> = fields
+        .iter()
+        .filter_map(|d| c.domain(d))
+        .map(|d| d.name.as_str())
+        .collect();
+    names.join(" + ")
 }
 
 /// Domains under their group headings, in catalog order.

@@ -54,6 +54,7 @@ kind = "learning-plan"
 level = "intermediate"
 minutes = 1080
 access = "free"
+awards = "badge"
 services = ["Amazon Connect"]
 skills = ["connect-flows", "conversational-ai"]
 outcomes = ["Build and connect contact flows"]
@@ -68,6 +69,11 @@ supports = "Title, link, level and duration, in the Amazon Connect Ramp-Up Guide
 url = "https://aws.amazon.com/training/faqs/"
 method = "search-index"
 supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/badges/"
+method = "search-index"
+supports = "earns a badge"
 
 [[resource]]
 id = "amazon-connect-foundations"

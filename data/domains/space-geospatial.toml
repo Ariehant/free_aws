@@ -17,6 +17,7 @@ area = "Concepts"
 level = "beginner"
 summary = "Coordinates, rasters, vectors and satellite bands."
 check = "explain the difference between raster and vector data and reproject a point"
+without_aws = true
 requires = ["aws-core-services"]
 
 [[skill]]

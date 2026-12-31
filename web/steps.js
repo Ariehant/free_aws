@@ -3,6 +3,8 @@ import { base, el, hours, load, plural, safeHref, save, setDone } from "./core.j
 
 const KIND = { learn: "Learn", check: "Check", project: "Project", gap: "Not covered", finish: "Prepare" };
 export const ACCESS = { free: "Free", mixed: "Partly free", subscription: "Subscription", unverified: "Access unverified" };
+/** Matches `earns` in crates/site/src/views.rs. */
+export const EARNS = { certification: "Earns a certification", microcredential: "Earns a microcredential", badge: "Earns a badge" };
 const COST = { local: "No AWS account needed", "low-cost": "AWS account: small charges possible", billable: "AWS account: billable" };
 
 const badge = (kind, label) => el("span", { class: `badge ${kind}` }, label);
@@ -26,11 +28,12 @@ export function stepNode(step, ctx) {
   const state = load();
   const node = el("li", { class: `step ${step.kind}`, "data-step": step.id });
   node.classList.toggle("done", Boolean(state.done[step.id]));
-  const tags = [el("span", { class: "kind" }, KIND[step.kind])];
+  const tags = [el("span", { class: "kind" }, step.kind === "finish" && resource?.awards ? "Earn it" : KIND[step.kind])];
   if (step.minutes) tags.push(el("span", {}, step.kind === "learn" && !step.minutes_published ? `about ${hours(step.minutes)} (allowance)` : hours(step.minutes)));
   if (step.kind !== "gap") tags.push(el("span", {}, weeks(step)));
   if (resource) tags.push(badge(resource.access, ACCESS[resource.access]));
   if (resource?.own_account) tags.push(badge("billable", "Uses your AWS account"));
+  if (resource?.awards) tags.push(badge("award", EARNS[resource.awards]));
   if (project) tags.push(badge(project.cost, COST[project.cost]));
   const h = ctx.headingLevel || "h3";
   const body = el("div", { class: "body" }, el("p", { class: "meta" }, tags), el(h, {}, heading(step, resource)));

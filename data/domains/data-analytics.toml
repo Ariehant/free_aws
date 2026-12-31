@@ -16,6 +16,7 @@ area = "Concepts"
 level = "beginner"
 summary = "Batch, streaming, lakes and warehouses, and the questions each one answers."
 check = "sketch a pipeline from raw data to a decision"
+without_aws = true
 requires = ["aws-core-services"]
 
 [[skill]]

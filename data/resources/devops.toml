@@ -123,6 +123,28 @@ method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
 
 [[resource]]
+id = "exam-prep-plan-dop-c02"
+title = "Exam Prep Plan: AWS Certified DevOps Engineer - Professional (DOP-C02)"
+url = "https://skillbuilder.aws/category/exam-prep/devops-engineer-professional-DOP-C02"
+kind = "learning-plan"
+level = "advanced"
+minutes = 830
+access = "mixed"
+skills = ["progressive-delivery"]
+outcomes = ["Take the free official practice questions in step one"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/category/exam-prep/devops-engineer-professional-DOP-C02"
+method = "search-index"
+supports = "title and duration. AWS says the exam guide and official practice questions cost nothing; other parts may need a subscription"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/certification/"
+method = "search-index"
+supports = "free access to the official practice questions"
+
+[[resource]]
 id = "getting-started-with-devops-on-aws"
 title = "Getting Started with DevOps on AWS"
 url = "https://skillbuilder.aws/learn/R4B13K95YQ/getting-started-with-devops-on-aws/38NHHYRV1R"

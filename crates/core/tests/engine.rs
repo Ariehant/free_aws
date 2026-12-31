@@ -116,7 +116,7 @@ fn beginner_gets_prerequisites_in_order() {
     let at = |id: &str| p.steps.iter().position(|s| s.item == id).unwrap();
     assert!(at("p1") > at("r-cloud") && at("p2") > at("r-vpc") && at("p3") > at("r-scale-paid"));
     assert!(p.steps.iter().all(|s| !s.reasons.is_empty()));
-    assert!(p.steps[0].reasons[0].contains("build on it"));
+    assert!(p.steps[0].reasons[0].contains("you need it for"));
 }
 
 #[test]
@@ -484,4 +484,48 @@ fn closure_stops_at_known_skills() {
     let known = BTreeSet::from(["vpc".to_string()]);
     let got = graph::closure(&c, ["scale".to_string()], &known);
     assert_eq!(got.into_iter().collect::<Vec<_>>(), ["cloud", "compute", "scale"]);
+}
+
+#[test]
+fn moves_and_credentials_must_be_honest() {
+    let codes = |goal: Value| {
+        let mut c = catalog();
+        c.goals.push(serde_json::from_value(goal).unwrap());
+        validate(&c, Date::parse("2026-01-02").unwrap())
+            .into_iter()
+            .filter(|i| i.severity == Severity::Error && i.record.contains("new"))
+            .map(|i| i.code)
+            .collect::<Vec<_>>()
+    };
+    let goal = |kind: &str, more: Value| {
+        let mut v = json!({"id": "new", "name": "N", "kind": kind, "summary": "s", "skills": ["cloud"]});
+        for (k, x) in more.as_object().unwrap() {
+            v[k] = x.clone();
+        }
+        v
+    };
+    // A move needs work in two fields, and only a move has them.
+    assert!(codes(goal("move", json!({"from": "d", "into": "d", "projects": ["p1"]}))).contains(&"bad-move"));
+    assert!(codes(goal("build", json!({"from": "d", "into": "d"}))).contains(&"bad-move"));
+    assert!(codes(goal("build", json!({"projects": ["nope"]}))).contains(&"missing-project"));
+
+    assert!(codes(goal("badge", json!({}))).contains(&"no-credential"));
+    let exam = |weight: u32, skill: &str| {
+        json!({"credential": {
+            "award": "certification", "url": "https://aws.amazon.com/x", "checked_on": "2026-01-01", "note": "n",
+            "part": [{"name": "One", "weight": weight, "skills": [skill]}]
+        }})
+    };
+    assert_eq!(codes(goal("certify", exam(100, "cloud"))), Vec::<&str>::new());
+    assert_eq!(codes(goal("certify", exam(90, "cloud"))), ["bad-credential"], "weights");
+    assert_eq!(
+        codes(goal("certify", exam(100, "scale"))),
+        ["bad-credential"],
+        "claims an untaught skill"
+    );
+    // A badge path has to reach something that awards the badge.
+    let badge = json!({"finish": ["r-cloud"], "credential": {
+        "award": "badge", "url": "https://aws.amazon.com/x", "checked_on": "2026-01-01", "note": "n"
+    }});
+    assert_eq!(codes(goal("badge", badge)), ["bad-credential"]);
 }

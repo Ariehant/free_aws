@@ -12,6 +12,7 @@
 <button class="primary">Build my path</button>
 </form>
 <p class="no-js"><a class="button primary" href="{{ p.base }}/paths/start-from-zero/">Start from zero</a></p>
+<p class="needs-js">Already work in security, data, robotics or another field? <a href="{{ p.base }}/build/">Start from what you know</a>.</p>
 <p class="fine">Free, with no account and no tracking. Your progress stays in your browser.</p>
 </div>
 <div class="sample">
@@ -25,9 +26,12 @@
 <p><a href="{{ p.base }}/paths/start-from-zero/">See the whole beginner path</a></p>
 </div>
 </div>
-{% for (label, goals) in goals %}
+{% for (label, goals) in main %}
 <section><h2>{{ label }}</h2>
 <ul class="goals">{% for g in goals %}<li><a href="{{ p.base }}/paths/{{ g.id }}/">{{ g.name }}</a><p>{{ g.summary }}</p></li>{% endfor %}</ul></section>
+{% endfor %}
+{% for (label, goals) in more %}
+<section><h2>{{ label }}</h2><p>{% for g in goals %}{% if !loop.first %} · {% endif %}<a href="{{ p.base }}/paths/{{ g.id }}/">{{ g.name }}</a>{% endfor %}</p></section>
 {% endfor %}
 <section><h2>Or go by subject</h2>
 <p>{{ domain_count }} subjects, each with a beginner, intermediate and advanced path. <a href="{{ p.base }}/map/">See how they connect</a>.</p>

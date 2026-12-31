@@ -2,7 +2,7 @@
 
 A free, open-source site that answers three questions for anyone learning AWS: where should I start, what comes next and why, and what can I build to prove I understand it?
 
-Pick a goal, say what you already know and how much time you have, and it builds an ordered path of official AWS training, with a reason for every step, projects to build, and a calendar. There is no account, tracking, paid API or server.
+Say which field you know and how well, pick what you want next and how much time you have, and it builds an ordered path of official AWS training, with a reason for every step, projects to build, and a calendar. There is no account, tracking, paid API or server.
 
 It links to AWS's own training. It does not copy courses, get around subscriptions or award AWS certifications. Independent project, not affiliated with AWS.
 
@@ -12,9 +12,10 @@ It links to AWS's own training. It does not copy courses, get around subscriptio
 |---|---|
 | Subjects | 29, from cloud foundations to robotics |
 | Skills | 145, connected by prerequisites. Every one has a free resource |
-| Resources | 265: 259 current and 6 retired, kept for reference |
-| Projects | 87. Each has finish conditions and a way to do it without an AWS bill |
-| Goals | 27 roles, builds and certifications |
+| Resources | 283: 277 current and 6 retired, kept for reference |
+| Projects | 111, of which 24 join two fields. Each has finish conditions and a way to do it without an AWS bill |
+| Subject paths | 87: beginner, intermediate and advanced for every subject |
+| Goal paths | 78: 1 start, 13 roles, 9 builds, 24 moves between fields, 12 certifications, 10 microcredentials and 9 badges |
 
 **The catalog is a selection, not all of AWS Skill Builder.** No subject can be called complete, because AWS publishes no count per subject. AWS's terms rule out crawling its training site, so records are added by hand. Many were confirmed through a search engine's copy of the course page, or through an AWS training guide, rather than on the page itself. Each record says which. See [coverage](docs/COVERAGE.md) and the [data-sourcing policy](docs/DATA_SOURCING.md).
 

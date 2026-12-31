@@ -183,3 +183,20 @@ supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide 
 url = "https://aws.amazon.com/training/faqs/"
 method = "search-index"
 supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "practice-set-aib-c01"
+title = "Official Practice Question Set: AWS Certified AI Business Strategist (AIB-C01)"
+url = "https://skillbuilder.aws/learn/NN5MQE4G3M/official-practice-question-set-aws-certified-ai-business-strategist-aibc01--english/9TUSJ7NJ7N"
+kind = "assessment"
+level = "beginner"
+minutes = 30
+access = "free"
+skills = ["ai-for-leaders"]
+outcomes = ["Check readiness for AIB-C01 with 20 AWS-written questions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/NN5MQE4G3M/official-practice-question-set-aws-certified-ai-business-strategist-aibc01--english/9TUSJ7NJ7N"
+method = "search-index"
+supports = "title, question count, duration and free access"

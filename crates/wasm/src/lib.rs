@@ -48,8 +48,8 @@ impl Engine {
     /// Resource shards to load before calling [`Engine::plan`].
     pub fn shards(&self, request: &str) -> String {
         let req: Request = parse!(request);
-        match engine::needed_skills(&self.catalog, &req) {
-            Ok(needed) => success(self.catalog.shards_for(&needed)),
+        match engine::relevant_skills(&self.catalog, &req) {
+            Ok(relevant) => success(self.catalog.shards_for(&relevant)),
             Err(e) => failure(e.code(), e),
         }
     }

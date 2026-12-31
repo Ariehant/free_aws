@@ -36,6 +36,7 @@ kind = "game"
 level = "beginner"
 minutes = 720
 access = "free"
+awards = "badge"
 services = ["Amazon S3", "Amazon EC2", "Amazon VPC"]
 skills = ["aws-core-services", "static-hosting", "ec2-basics"]
 outcomes = ["Complete guided console tasks in a provided AWS environment"]
@@ -45,6 +46,11 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/FU5WCYVGKY/aws-cloud-quest-cloud-practitioner/JF9TKU68GT"
 method = "search-index"
 supports = "Title, duration and free access. A Ramp-Up Guide links this page beside a paid Cloud Quest role, so the listing itself was used"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/badges/"
+method = "search-index"
+supports = "earns a badge"
 
 [[resource]]
 id = "aws-command-line-interface-aws-cli-getting-started"
@@ -83,6 +89,29 @@ method = "search-index"
 supports = "Title, level, duration and access, from the indexed copy of the page"
 
 [[resource]]
+id = "aws-simulearn-cloud-practitioner"
+title = "AWS SimuLearn: Cloud Practitioner"
+url = "https://skillbuilder.aws/learning-plan/EKHCUEWUUC/aws-simulearn-cloud-practitioner/1UQVR262ZB"
+kind = "learning-plan"
+level = "beginner"
+minutes = 720
+access = "free"
+awards = "badge"
+skills = ["cloud-concepts", "aws-core-services", "shared-responsibility", "billing-basics"]
+outcomes = ["Propose a solution to a simulated customer", "Build it in twelve labs"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learning-plan/EKHCUEWUUC/aws-simulearn-cloud-practitioner/1UQVR262ZB"
+method = "search-index"
+supports = "title, level and duration"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/introducing-aws-simulearn-learning-plan-badges-verifiable-proof-of-hands-on-cloud-skills/"
+method = "search-index"
+supports = "free access and the badge"
+
+[[resource]]
 id = "aws-technical-essentials"
 title = "AWS Technical Essentials"
 url = "https://skillbuilder.aws/learn/K8C2FNZM6X/aws-technical-essentials/N7Q3SXQCDY"
@@ -104,6 +133,24 @@ supports = "Title, level, duration and access, from the indexed copy of the page
 url = "https://aws.amazon.com/training/ramp-up-guides/"
 method = "official-listing"
 supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025)"
+
+[[resource]]
+id = "cloud-essentials-knowledge-badge-assessment"
+title = "Cloud Essentials Knowledge Badge Assessment"
+url = "https://skillbuilder.aws/learn/63URRERNTS/cloud-essentials-knowledge-badge-assessment/VYB4663QV9"
+kind = "assessment"
+level = "beginner"
+minutes = 90
+access = "free"
+awards = "badge"
+skills = ["cloud-concepts", "aws-core-services"]
+outcomes = ["Show you know the basics with a score of 80% or more"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/63URRERNTS/cloud-essentials-knowledge-badge-assessment/VYB4663QV9"
+method = "search-index"
+supports = "title, level, duration and free access"
 
 [[resource]]
 id = "docs-aws-regions-and-availability-zones"

@@ -2,9 +2,9 @@
 
 use crate::date::Date;
 use crate::graph;
-use crate::model::{Access, Catalog, Level, Status};
+use crate::model::{Access, Award, Catalog, Goal, GoalKind, Level, Status};
 use serde::Serialize;
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 
 #[derive(Serialize, Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
 #[serde(rename_all = "kebab-case")]
@@ -348,6 +348,13 @@ pub fn validate(c: &Catalog, today: Date) -> Vec<Issue> {
                 r.error("missing-prerequisite", &rec, format!("targets unknown skill \"{id}\""));
             }
         }
+        for id in &g.projects {
+            if !c.projects.contains_key(id) {
+                r.error("missing-project", &rec, format!("needs unknown project \"{id}\""));
+            }
+        }
+        check_move(c, g, &rec, &mut r);
+        check_credential(c, g, &rec, today, &mut r);
         for id in &g.finish {
             if !c.resources.contains_key(id) {
                 r.error(
@@ -361,6 +368,84 @@ pub fn validate(c: &Catalog, today: Date) -> Vec<Issue> {
     let mut out = r.0;
     out.sort_by(|a, b| (a.severity, &a.record, a.code).cmp(&(b.severity, &b.record, b.code)));
     out
+}
+
+/// A move must name two real fields and prove itself with work in both.
+fn check_move(c: &Catalog, g: &Goal, rec: &str, r: &mut Report) {
+    let (GoalKind::Move, Some(from), Some(into)) = (g.kind, &g.from, &g.into) else {
+        if g.kind == GoalKind::Move || g.from.is_some() || g.into.is_some() {
+            r.error("bad-move", rec, "a move, and only a move, needs both from and into");
+        }
+        return;
+    };
+    for d in [from, into] {
+        if c.domain(d).is_none() {
+            r.error("bad-move", rec, format!("unknown domain \"{d}\""));
+        }
+    }
+    let mixes = g.projects.iter().filter_map(|p| c.projects.get(p)).any(|p| {
+        let fields = c.domains_of_skills(&p.skills);
+        fields.contains(&from.as_str()) && fields.contains(&into.as_str())
+    });
+    if from == into || !mixes {
+        r.error("bad-move", rec, "needs a project that uses skills from both fields");
+    }
+}
+
+fn check_credential(c: &Catalog, g: &Goal, rec: &str, today: Date, r: &mut Report) {
+    let Some(x) = &g.credential else {
+        if g.kind.is_credential() {
+            r.error("no-credential", rec, "say what AWS awards and where it is described");
+        }
+        return;
+    };
+    let expected = match x.award {
+        Award::Certification => GoalKind::Certify,
+        Award::Microcredential => GoalKind::Microcredential,
+        Award::Badge => GoalKind::Badge,
+    };
+    if g.kind != expected {
+        r.error("bad-credential", rec, "goal kind and award do not match");
+    }
+    if !is_official(&x.url) {
+        r.error("bad-credential", rec, "url must be an official AWS page");
+    }
+    r.text(rec, "credential.note", &x.note);
+    for t in &x.not_covered {
+        r.text(rec, "credential.not_covered", t);
+    }
+    match Date::parse(&x.checked_on) {
+        Some(d) if d > today => r.error("bad-date", rec, "checked_on is in the future"),
+        Some(d) if today.days() - d.days() > STALE_AFTER_DAYS => {
+            r.warn("stale", rec, format!("not re-checked for over {STALE_AFTER_DAYS} days"));
+        }
+        Some(_) => {}
+        None => r.error("bad-date", rec, "checked_on must be YYYY-MM-DD"),
+    }
+    if x.award == Award::Certification && x.parts.iter().map(|p| p.weight).sum::<u32>() != 100 {
+        r.error("bad-credential", rec, "exam sections must add up to 100 percent");
+    }
+    let taught = graph::closure(c, g.skills.iter().cloned(), &BTreeSet::new());
+    for p in &x.parts {
+        r.text(rec, "credential.part.name", &p.name);
+        for s in p.skills.iter().filter(|s| !taught.contains(*s)) {
+            r.error(
+                "bad-credential",
+                rec,
+                format!("\"{}\" counts \"{s}\", which the path does not teach", p.name),
+            );
+        }
+    }
+    // The award itself must be reachable, or the path has no end.
+    if x.award != Award::Certification
+        && !g
+            .finish
+            .iter()
+            .filter_map(|f| c.resources.get(f))
+            .any(|f| f.awards == Some(x.award))
+    {
+        r.error("bad-credential", rec, "must finish with a resource that awards it");
+    }
 }
 
 #[cfg(test)]

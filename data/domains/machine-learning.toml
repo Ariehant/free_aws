@@ -16,6 +16,7 @@ area = "Concepts"
 level = "beginner"
 summary = "What models learn, how they are judged and when not to use one."
 check = "frame a problem as prediction and choose a sensible measure"
+without_aws = true
 requires = ["cloud-concepts"]
 
 [[skill]]
@@ -43,6 +44,7 @@ area = "Practice"
 level = "intermediate"
 summary = "Bias, explainability, privacy and human oversight."
 check = "find a bias in a model and say who it affects"
+without_aws = true
 requires = ["ml-concepts"]
 
 [[skill]]
