@@ -16,7 +16,7 @@ jobs:
   rust:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       # rustup reads rust-toolchain.toml.
       - run: rustup show
       - run: cargo fmt --all --check
@@ -28,7 +28,7 @@ jobs:
   site:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - run: rustup show
       - run: cargo site build --base /free_aws
       - run: cargo site size
@@ -47,7 +47,7 @@ jobs:
   supply-chain:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - run: cargo install --locked cargo-audit@0.23.0 cargo-deny@0.22.3
       # RUSTSEC-2026-0374: basic-toml is unmaintained and has no replacement
       # release. Askama reads its own config with it at build time only.
