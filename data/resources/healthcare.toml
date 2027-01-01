@@ -119,3 +119,40 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/healthlake/latest/devguide/what-is.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-amazon-connect-health"
+title = "Introduction to Amazon Connect Health"
+url = "https://skillbuilder.aws/learn/J28AJNSFZ2/introduction-to-amazon-connect-health/GQBRWZMARX"
+kind = "course"
+level = "beginner"
+minutes = 45
+access = "free"
+services = ["Amazon Connect Health"]
+skills = ["clinical-workflows"]
+outcomes = ["Describe where AI can help with visit notes, coding and patient contact"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/J28AJNSFZ2/introduction-to-amazon-connect-health/GQBRWZMARX"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "amazon-healthlake-getting-started"
+title = "Amazon HealthLake Getting Started"
+url = "https://skillbuilder.aws/search?searchText=amazon-healthlake-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS HealthLake"]
+skills = ["health-data-standards"]
+outcomes = ["Store and query health records in the FHIR format"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-security-lake-getting-started"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. Access is not shown"

@@ -120,16 +120,17 @@ title = "Getting Started with AWS Transform"
 url = "https://skillbuilder.aws/learn/YFPGA3F2KW/getting-started-with-aws-transform/6WYTNTB1EA"
 kind = "course"
 level = "beginner"
-access = "unverified"
+minutes = 45
+access = "free"
 services = ["AWS Transform"]
 skills = ["modernization", "migration-assessment", "code-transformation"]
 outcomes = ["Describe what AWS Transform automates in a modernisation project"]
-verified_on = "2026-12-31"
+verified_on = "2027-01-01"
 
 [[resource.evidence]]
 url = "https://skillbuilder.aws/learn/YFPGA3F2KW/getting-started-with-aws-transform/6WYTNTB1EA"
 method = "search-index"
-supports = "Title and link only"
+supports = "Title, level, duration and free access"
 
 [[resource]]
 id = "phased-approach-to-modernizing-applications-process"
@@ -146,3 +147,22 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-phased-approach/process.html"
 method = "search-index"
 supports = "Title, link and public access, from the indexed copy of the page"
+
+[[resource]]
+id = "aws-transform-for-net-getting-started"
+title = "AWS Transform for .NET Getting Started"
+url = "https://skillbuilder.aws/search?searchText=aws-transform-for-net-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Transform"]
+skills = ["code-transformation"]
+outcomes = ["Move an old .NET Framework application to current .NET with assistance"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/category/domain/migration-and-transfer?p=hub&c=mm&z=0&pageSize=5&page=1"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing. Access is not shown"

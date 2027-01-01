@@ -176,3 +176,40 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/U4Z3BPGK9Y/introduction-to-kubernetes-core-concepts/DZCQ4QTSJT"
 method = "search-index"
 supports = "Title and link only"
+
+[[resource]]
+id = "amazon-ecs-getting-started"
+title = "Amazon ECS Getting Started"
+url = "https://skillbuilder.aws/learn/CY2F57HH7V/amazon-ecs-getting-started/4QUDNRVSNC"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon ECS"]
+skills = ["ecs-fargate", "container-basics"]
+outcomes = ["Explain clusters, tasks and services", "Say when a managed container service is enough"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/CY2F57HH7V/amazon-ecs-getting-started/4QUDNRVSNC"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "boost-amazon-eks-efficiency-eks-auto-mode-aws-graviton-and-amazon-ec2-spot"
+title = "Boost Amazon EKS Efficiency: EKS Auto Mode, AWS Graviton, and Amazon EC2 Spot"
+url = "https://skillbuilder.aws/search?searchText=boost-amazon-eks-efficiency-eks-auto-mode-aws-graviton-and-amazon-ec2-spot"
+kind = "course"
+level = "advanced"
+minutes = 90
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon EKS", "AWS Graviton", "Amazon EC2 Spot"]
+skills = ["eks-operations", "ec2-cost-performance"]
+outcomes = ["Let the cluster manage its own nodes and scaling", "Move containers to Graviton and survive Spot interruptions"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/new-digital-courses-for-how-to-optimize-ai-compute-and-containers-on-aws/"
+method = "search-index"
+supports = "Title, level, duration and free enrolment, in AWS's announcement"

@@ -58,6 +58,12 @@ Records are found in three ways instead:
 
 Some courses appear only in a Ramp-Up Guide. They are recorded as free when the guide does not mark them as paid **and** AWS's training FAQ says self-paced digital courses are free. The evidence on each such record says that its own page was not checked.
 
+AWS retires courses without updating its guides, so a guide alone is not enough for a new record: the search index must also show the course in the current catalog.
+
+AWS's training blog announces new courses. Read it through the search index or in a browser, like the rest of `aws.amazon.com`. Do not download it with a script: the same terms apply.
+
+Some courses are in the catalog, but the index does not show their current address. Their link opens a Skill Builder search for the exact title, `status_note` tells the learner so, and the evidence names the page where the listing was seen. Replace the link when the address is known.
+
 Importing the full catalog would need written permission from AWS. Whoever runs this site can ask for it. `cargo catalog import` and `cargo catalog discover` accept such data if it is ever granted.
 
 ## Automated requests

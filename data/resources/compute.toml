@@ -140,3 +140,97 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/U1SN4M74JS/introduction-to-aws-auto-scaling/KWG86X9CDR"
 method = "search-index"
 supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "aws-ai-chips-trainium-and-inferentia-fundamentals"
+title = "AWS AI Chips - Trainium and Inferentia Fundamentals"
+url = "https://skillbuilder.aws/learn/MC65SWUD7Q/aws-ai-chips--trainium-and-inferentia-fundamentals/ARNDCQYXAE"
+kind = "course"
+level = "beginner"
+minutes = 30
+access = "free"
+services = ["AWS Trainium", "AWS Inferentia"]
+skills = ["ec2-cost-performance"]
+outcomes = ["Say what purpose-built AI chips are for and how to adopt them"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/MC65SWUD7Q/aws-ai-chips--trainium-and-inferentia-fundamentals/ARNDCQYXAE"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "assembling-the-complete-ai-stack-optimizing-your-ai-hardware-on-aws"
+title = "Assembling the Complete AI Stack: Optimizing Your AI Hardware on AWS"
+url = "https://skillbuilder.aws/search?searchText=assembling-the-complete-ai-stack-optimizing-your-ai-hardware-on-aws"
+kind = "course"
+level = "advanced"
+minutes = 120
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon EC2", "AWS Trainium", "AWS Inferentia", "AWS Graviton"]
+skills = ["ec2-cost-performance"]
+outcomes = ["Match each stage of an AI pipeline to suitable hardware", "Size capacity and cost from the size of a model"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/new-digital-courses-for-how-to-optimize-ai-compute-and-containers-on-aws/"
+method = "search-index"
+supports = "Title, level, duration and free enrolment, in AWS's announcement"
+
+[[resource]]
+id = "aws-graviton-processors-fundamentals"
+title = "AWS Graviton Processors Fundamentals"
+url = "https://skillbuilder.aws/search?searchText=aws-graviton-processors-fundamentals"
+kind = "course"
+level = "beginner"
+minutes = 30
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Graviton"]
+skills = ["ec2-cost-performance"]
+outcomes = ["Explain what Graviton changes about price and performance"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/new-digital-courses-about-aws-graviton-processors/"
+method = "search-index"
+supports = "Title, level and duration, in AWS's announcement. Access is not stated"
+
+[[resource]]
+id = "migrating-to-aws-graviton"
+title = "Migrating to AWS Graviton"
+url = "https://skillbuilder.aws/search?searchText=migrating-to-aws-graviton"
+kind = "course"
+level = "intermediate"
+minutes = 150
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Graviton"]
+skills = ["ec2-cost-performance"]
+outcomes = ["Check whether an application can move to Graviton", "Build container images for two processor types"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/new-digital-courses-about-aws-graviton-processors/"
+method = "search-index"
+supports = "Title, level and duration, in AWS's announcement. Access is not stated"
+
+[[resource]]
+id = "optimization-with-aws-graviton"
+title = "Optimization with AWS Graviton"
+url = "https://skillbuilder.aws/search?searchText=optimization-with-aws-graviton"
+kind = "course"
+level = "intermediate"
+minutes = 40
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Graviton"]
+skills = ["ec2-cost-performance"]
+outcomes = ["Set a baseline and measure the effect of moving to Graviton"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/new-digital-courses-about-aws-graviton-processors/"
+method = "search-index"
+supports = "Title, level and duration, in AWS's announcement. Access is not stated"

@@ -200,3 +200,20 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/NN5MQE4G3M/official-practice-question-set-aws-certified-ai-business-strategist-aibc01--english/9TUSJ7NJ7N"
 method = "search-index"
 supports = "title, question count, duration and free access"
+
+[[resource]]
+id = "aws-ai-business-strategist-learning-plan"
+title = "AWS AI Business Strategist Learning Plan"
+url = "https://skillbuilder.aws/learning-plan/TSP9R1XQ6P/aws-ai-business-strategist-learning-plan/BDE88AHVZN"
+kind = "learning-plan"
+level = "beginner"
+minutes = 870
+access = "unverified"
+skills = ["ai-for-leaders"]
+outcomes = ["Link an AI idea to business value, risk and the people it affects"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learning-plan/TSP9R1XQ6P/aws-ai-business-strategist-learning-plan/BDE88AHVZN"
+method = "search-index"
+supports = "Title, level and duration. Access to each course in it was not confirmed"

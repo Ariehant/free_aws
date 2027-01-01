@@ -98,3 +98,20 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/whatis.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "digital-sovereignty-on-aws"
+title = "Digital Sovereignty on AWS"
+url = "https://skillbuilder.aws/learn/AE4SPC23S2/digital-sovereignty-on-aws/NG9W3TGNWD"
+kind = "course"
+level = "intermediate"
+minutes = 120
+access = "free"
+skills = ["data-residency"]
+outcomes = ["Explain what digital sovereignty asks for beyond where data is stored", "Plan a design that covers compliance, control and continuity"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/AE4SPC23S2/digital-sovereignty-on-aws/NG9W3TGNWD"
+method = "search-index"
+supports = "Title, level, duration and free access"

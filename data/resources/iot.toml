@@ -137,3 +137,51 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/KU97QVK2RE/getting-started-with-aws-iot/TQTAXWE81D"
 method = "search-index"
 supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "managing-aws-iot-devices-at-scale"
+title = "Managing AWS IoT Devices at Scale"
+url = "https://skillbuilder.aws/search?searchText=managing-aws-iot-devices-at-scale"
+kind = "course"
+level = "intermediate"
+minutes = 210
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS IoT Device Management"]
+skills = ["iot-fleet-security"]
+outcomes = ["Organise, update and watch a large fleet of devices"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=handling-aws-iot-device-data-and-states"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the AWS IoT Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "handling-aws-iot-device-data-and-states"
+title = "Handling AWS IoT Device Data and States"
+url = "https://skillbuilder.aws/search?searchText=handling-aws-iot-device-data-and-states"
+kind = "course"
+level = "intermediate"
+minutes = 120
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS IoT Core"]
+skills = ["iot-data", "iot-core"]
+outcomes = ["Send device readings with publish and subscribe", "Keep a usable state for a device that is offline"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=handling-aws-iot-device-data-and-states"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the AWS IoT Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"

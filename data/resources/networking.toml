@@ -253,3 +253,45 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/YWS1RMVJ99/networking-core-knowledge-badge-assessment/X2AZTSKCTQ"
 method = "search-index"
 supports = "title, level, duration and free access"
+
+[[resource]]
+id = "aws-networking-basics"
+title = "AWS Networking Basics"
+url = "https://skillbuilder.aws/learn/S1VYRYHD8V/aws-networking-basics/SKP7248UVF"
+kind = "course"
+level = "beginner"
+minutes = 120
+access = "free"
+services = ["Amazon VPC"]
+skills = ["vpc-basics"]
+outcomes = ["Describe the main AWS networking services and when each is used"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/S1VYRYHD8V/aws-networking-basics/SKP7248UVF"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "aws-network-connectivity-options"
+title = "AWS Network Connectivity Options"
+url = "https://skillbuilder.aws/search?searchText=aws-network-connectivity-options"
+kind = "course"
+level = "intermediate"
+minutes = 150
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Direct Connect", "AWS Transit Gateway", "AWS Site-to-Site VPN"]
+skills = ["hybrid-connectivity", "vpc-design"]
+outcomes = ["Choose between VPN, Direct Connect, peering and a transit hub"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-network-connectivity-options"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. The guide says 1.5 hours"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Architect Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"

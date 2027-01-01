@@ -8,48 +8,48 @@ A domain counts as fully indexed only when AWS publishes a count for it and this
 
 | Domain | Status | Records | Free | Access unverified | Duration unknown | Indirect | Retired | Official count | Skills taught | Taught free | Oldest check |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|---|
-| Cloud foundations | Partially indexed | 16 | 15 | 0 | 7 | 7 | 0 | not published | 6/6 | 6/6 | 2026-12-31 |
-| Solutions architecture | Partially indexed | 10 | 9 | 0 | 9 | 4 | 0 | not published | 6/6 | 6/6 | 2026-12-31 |
-| Compute | Partially indexed | 11 | 11 | 0 | 6 | 4 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Storage and backup | Partially indexed | 11 | 10 | 0 | 8 | 3 | 0 | not published | 5/5 | 5/5 | 2026-12-31 |
-| Networking and content delivery | Partially indexed | 15 | 13 | 2 | 8 | 6 | 0 | not published | 6/6 | 6/6 | 2026-12-31 |
-| Databases | Partially indexed | 10 | 9 | 1 | 7 | 3 | 0 | not published | 6/6 | 6/6 | 2026-12-31 |
+| Cloud foundations | Partially indexed | 17 | 16 | 0 | 7 | 8 | 0 | not published | 6/6 | 6/6 | 2026-12-31 |
+| Solutions architecture | Partially indexed | 13 | 10 | 1 | 10 | 6 | 0 | not published | 6/6 | 6/6 | 2026-12-31 |
+| Compute | Partially indexed | 17 | 14 | 3 | 6 | 10 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Storage and backup | Partially indexed | 15 | 14 | 0 | 8 | 5 | 0 | not published | 5/5 | 5/5 | 2026-12-31 |
+| Networking and content delivery | Partially indexed | 17 | 15 | 2 | 8 | 7 | 0 | not published | 6/6 | 6/6 | 2026-12-31 |
+| Databases | Partially indexed | 12 | 10 | 2 | 7 | 5 | 0 | not published | 6/6 | 6/6 | 2026-12-31 |
 | Serverless and integration | Partially indexed | 12 | 10 | 2 | 9 | 5 | 1 | not published | 5/5 | 5/5 | 2026-12-31 |
-| Containers | Partially indexed | 10 | 6 | 3 | 7 | 6 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Containers | Partially indexed | 12 | 8 | 3 | 7 | 8 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
 | DevOps and developer tools | Partially indexed | 11 | 9 | 0 | 7 | 5 | 0 | not published | 5/5 | 5/5 | 2026-12-31 |
-| Cloud operations and monitoring | Partially indexed | 9 | 9 | 0 | 8 | 1 | 0 | not published | 3/3 | 3/3 | 2026-12-31 |
-| Governance | Partially indexed | 12 | 12 | 0 | 11 | 2 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Cloud cost management | Partially indexed | 15 | 13 | 0 | 9 | 7 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Migration | Partially indexed | 10 | 9 | 1 | 8 | 2 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Application modernisation | Partially indexed | 10 | 9 | 1 | 10 | 2 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Cloud operations and monitoring | Partially indexed | 12 | 10 | 1 | 9 | 3 | 0 | not published | 3/3 | 3/3 | 2026-12-31 |
+| Governance | Partially indexed | 14 | 14 | 0 | 11 | 3 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Cloud cost management | Partially indexed | 17 | 15 | 0 | 9 | 9 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Migration | Partially indexed | 10 | 10 | 0 | 7 | 2 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Application modernisation | Partially indexed | 11 | 10 | 1 | 9 | 3 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
 | Identity and access | Partially indexed | 18 | 17 | 1 | 13 | 5 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Threat detection and incident response | Partially indexed | 17 | 17 | 0 | 14 | 4 | 0 | not published | 6/6 | 6/6 | 2026-12-31 |
+| Threat detection and incident response | Partially indexed | 20 | 18 | 0 | 15 | 6 | 0 | not published | 6/6 | 6/6 | 2026-12-31 |
 | Data protection and compliance | Partially indexed | 16 | 14 | 1 | 9 | 8 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Data engineering | Partially indexed | 11 | 11 | 0 | 5 | 5 | 0 | not published | 5/5 | 5/5 | 2026-12-31 |
+| Data engineering | Partially indexed | 12 | 11 | 0 | 5 | 6 | 0 | not published | 5/5 | 5/5 | 2026-12-31 |
 | Analytics and dashboards | Partially indexed | 10 | 10 | 0 | 6 | 2 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
 | ML engineering and MLOps | Partially indexed | 15 | 14 | 1 | 8 | 5 | 0 | not published | 6/6 | 6/6 | 2026-12-31 |
 | Ready-made AI services | Partially indexed | 15 | 15 | 0 | 10 | 1 | 1 | not published | 4/4 | 4/4 | 2026-12-31 |
 | Generative AI applications | Partially indexed | 23 | 20 | 1 | 7 | 11 | 0 | not published | 6/6 | 6/6 | 2026-12-31 |
 | AI agents | Partially indexed | 17 | 16 | 0 | 9 | 7 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Internet of Things | Partially indexed | 8 | 8 | 0 | 7 | 1 | 0 | not published | 5/5 | 5/5 | 2026-12-31 |
+| Internet of Things | Partially indexed | 10 | 10 | 0 | 7 | 1 | 0 | not published | 5/5 | 5/5 | 2026-12-31 |
 | Robotics | Partially indexed | 11 | 11 | 0 | 11 | 7 | 1 | not published | 7/7 | 7/7 | 2026-12-31 |
-| Quantum computing | Partially indexed | 4 | 4 | 0 | 3 | 1 | 0 | not published | 3/3 | 3/3 | 2026-12-31 |
+| Quantum computing | Partially indexed | 5 | 5 | 0 | 3 | 2 | 0 | not published | 3/3 | 3/3 | 2026-12-31 |
 | Maps and geospatial | Partially indexed | 9 | 9 | 0 | 9 | 1 | 1 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Satellite and Earth observation | Partially indexed | 6 | 6 | 0 | 6 | 3 | 1 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Satellite and Earth observation | Partially indexed | 7 | 7 | 0 | 6 | 4 | 1 | not published | 4/4 | 4/4 | 2026-12-31 |
 | Web and mobile applications | Partially indexed | 9 | 9 | 0 | 7 | 4 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
 | Contact centres and engagement | Partially indexed | 12 | 12 | 0 | 4 | 0 | 0 | not published | 5/5 | 5/5 | 2026-12-31 |
-| End-user computing | Partially indexed | 4 | 4 | 0 | 3 | 1 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Media services | Partially indexed | 5 | 5 | 0 | 4 | 1 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Game technology | Partially indexed | 2 | 2 | 0 | 2 | 0 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Microsoft on AWS | Partially indexed | 10 | 10 | 0 | 10 | 0 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| SAP on AWS | Partially indexed | 12 | 12 | 0 | 11 | 1 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| VMware on AWS | Partially indexed | 8 | 8 | 0 | 7 | 1 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| High performance and research computing | Partially indexed | 6 | 6 | 0 | 6 | 0 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Healthcare | Partially indexed | 7 | 7 | 0 | 7 | 0 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| End-user computing | Partially indexed | 5 | 5 | 0 | 3 | 2 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Media services | Partially indexed | 6 | 6 | 0 | 4 | 2 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Game technology | Partially indexed | 6 | 4 | 2 | 2 | 3 | 0 | not published | 5/5 | 5/5 | 2026-12-31 |
+| Microsoft on AWS | Partially indexed | 11 | 11 | 0 | 11 | 1 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| SAP on AWS | Partially indexed | 14 | 12 | 2 | 11 | 3 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| VMware on AWS | Partially indexed | 9 | 8 | 1 | 7 | 2 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| High performance and research computing | Partially indexed | 8 | 8 | 0 | 6 | 0 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Healthcare | Partially indexed | 9 | 8 | 1 | 7 | 2 | 0 | not published | 5/5 | 5/5 | 2026-12-31 |
 | Life sciences and genomics | Partially indexed | 7 | 7 | 0 | 6 | 1 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
 | Financial services | Partially indexed | 9 | 9 | 0 | 9 | 0 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
 | Manufacturing | Partially indexed | 9 | 8 | 1 | 7 | 2 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Telecommunications | Partially indexed | 10 | 10 | 0 | 10 | 0 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
-| Public sector and non-profits | Partially indexed | 7 | 7 | 0 | 7 | 0 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Telecommunications | Partially indexed | 11 | 11 | 0 | 10 | 1 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Public sector and non-profits | Partially indexed | 8 | 8 | 0 | 7 | 1 | 0 | not published | 4/4 | 4/4 | 2026-12-31 |
 | Advertising and marketing | Partially indexed | 12 | 12 | 0 | 11 | 1 | 0 | not published | 5/5 | 5/5 | 2026-12-31 |
-| Cloud for business and leadership | Partially indexed | 10 | 10 | 0 | 2 | 2 | 1 | not published | 4/4 | 4/4 | 2026-12-31 |
+| Cloud for business and leadership | Partially indexed | 11 | 10 | 1 | 2 | 3 | 1 | not published | 4/4 | 4/4 | 2026-12-31 |

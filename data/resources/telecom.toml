@@ -166,3 +166,21 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/wavelength/latest/developerguide/what-is-wavelength.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-aws-local-zones"
+title = "Introduction to AWS Local Zones"
+url = "https://skillbuilder.aws/learn/6MN63XU1T3"
+kind = "course"
+level = "beginner"
+minutes = 45
+access = "free"
+services = ["AWS Local Zones"]
+skills = ["telecom-edge"]
+outcomes = ["Say when a Local Zone is a better fit than a Region"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/6MN63XU1T3"
+method = "search-index"
+supports = "Title, level, duration and free access"

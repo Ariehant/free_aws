@@ -69,3 +69,21 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/workspaces/latest/adminguide/amazon-workspaces.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-aws-end-user-computing-services"
+title = "Introduction to AWS End User Computing Services"
+url = "https://skillbuilder.aws/learn/KR1BRQ9KRE/introduction-to-aws-end-user-computing-services/YKT5AN61G6"
+kind = "course"
+level = "beginner"
+minutes = 30
+access = "free"
+services = ["Amazon WorkSpaces"]
+skills = ["euc-concepts"]
+outcomes = ["Compare full desktops with streamed applications"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/KR1BRQ9KRE/introduction-to-aws-end-user-computing-services/YKT5AN61G6"
+method = "search-index"
+supports = "Title, level, duration and free access"

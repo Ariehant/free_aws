@@ -11,9 +11,9 @@ It links to AWS's own training. It does not copy courses, get around subscriptio
 | | |
 |---|---|
 | Subjects | 45, from cloud foundations to robotics, banking and telecoms. Nine broad ones, such as security, are split into parts and can still be picked whole |
-| Skills | 202, connected by prerequisites. Every one has a free resource |
-| Resources | 436: 430 current and 6 retired, kept for reference |
-| Projects | 167, of which 32 were made to join two fields. Each has finish conditions and a way to do it without an AWS bill |
+| Skills | 204, connected by prerequisites. Every one has a free resource |
+| Resources | 487: 481 current and 6 retired, kept for reference |
+| Projects | 169, of which 32 were made to join two fields. Each has finish conditions and a way to do it without an AWS bill |
 | Subject paths | 135: beginner, intermediate and advanced for every subject |
 | Goal paths | 87: 1 start, 13 roles, 9 builds, 32 moves between fields, 12 certifications, 10 microcredentials and 10 badges |
 

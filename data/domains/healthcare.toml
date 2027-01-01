@@ -39,6 +39,15 @@ check = "import a test scan and retrieve one image from it"
 requires = ["health-compliance", "s3-basics"]
 
 [[skill]]
+id = "clinical-workflows"
+name = "AI for clinical work"
+area = "Care"
+level = "intermediate"
+summary = "AI help with visit notes, medical coding and patient contact, with staff checking the result."
+check = "decide which clinical task AI may draft and who must approve it"
+requires = ["health-compliance", "ai-services"]
+
+[[skill]]
 id = "health-analytics"
 name = "Health analytics"
 area = "Data"
@@ -78,6 +87,22 @@ criteria = [
 ]
 artifacts = ["Loading code", "Query results"]
 free_option = "Synthea and an open-source FHIR server run locally."
+
+[[project]]
+id = "visit-note-review"
+title = "Reviewing AI-drafted visit notes"
+level = "intermediate"
+hours = 8
+cost = "local"
+skills = ["clinical-workflows"]
+brief = "Write invented visits, have a model draft the notes, and measure what a reviewer must correct."
+criteria = [
+  "Every visit is invented, with no real patient data",
+  "Missing and made-up facts are counted separately",
+  "The approval step names who signs off and what they check",
+]
+artifacts = ["Scored notes", "Approval checklist"]
+free_option = "Any small local language model is enough."
 
 [[project]]
 id = "cohort-study"

@@ -19,6 +19,15 @@ check = "sketch what happens between pressing play and joining a match"
 requires = ["aws-core-services"]
 
 [[skill]]
+id = "game-production"
+name = "Making games in the cloud"
+area = "Production"
+level = "intermediate"
+summary = "Remote workstations, versioned art and code, and automatic builds for a game team."
+check = "choose where a team works, where the project is versioned and how each build is made"
+requires = ["game-cloud-concepts"]
+
+[[skill]]
 id = "game-servers"
 name = "Hosting game servers"
 area = "Servers"
@@ -60,6 +69,22 @@ criteria = [
 ]
 artifacts = ["Simulator", "Charts"]
 free_option = "Any programming language on your computer."
+
+[[project]]
+id = "repeatable-game-build"
+title = "A game build anyone can repeat"
+level = "intermediate"
+hours = 8
+cost = "local"
+skills = ["game-production"]
+brief = "Take a small open-source game and make every change produce a tested, downloadable build."
+criteria = [
+  "Large art files are versioned without slowing everyone down",
+  "A change triggers a build with no manual step",
+  "A short note compares the cost of cloud and local workstations",
+]
+artifacts = ["Build pipeline", "Cost comparison"]
+free_option = "Godot, Git LFS and a local runner need no AWS account."
 
 [[project]]
 id = "leaderboard-service"

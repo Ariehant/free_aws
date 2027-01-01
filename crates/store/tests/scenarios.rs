@@ -27,6 +27,20 @@ fn check(c: &Catalog, req: &Request, p: &Plan) {
             if req.access == AccessPreference::FreeOnly {
                 assert_eq!(r.access, Access::Free, "{} is not confirmed free", r.id);
             }
+            // The plan may only promise material at the right level if it lists some.
+            if s.reasons
+                .iter()
+                .any(|x| x.contains("alternatives include material at this step's level"))
+            {
+                let fits = |id: &String| {
+                    let level = c.resources[id].level;
+                    level != r.level && s.skills.iter().any(|k| c.skills[k].level == level)
+                };
+                assert!(s.alternatives.iter().any(fits), "{} lists nothing at its level", s.id);
+            }
+            if let Some(note) = &r.status_note {
+                assert!(s.reasons.contains(note), "{} hides its note", s.id);
+            }
             for skill in &s.skills {
                 for need in &c.skills[skill].requires {
                     assert!(

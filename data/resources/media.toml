@@ -86,3 +86,21 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/medialive/latest/ug/what-is.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-aws-media-services-by-use-case"
+title = "Introduction to AWS Media Services by Use Case"
+url = "https://skillbuilder.aws/learn/ZVDKEU7RVW/introduction-to-aws-media-services-by-use-case/ZWRS9USC9H"
+kind = "course"
+level = "beginner"
+minutes = 45
+access = "free"
+services = ["AWS Elemental MediaPackage", "Amazon CloudFront"]
+skills = ["media-concepts", "live-streaming"]
+outcomes = ["Name the stages of a cloud video workflow", "Match a media service to a streaming need"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/ZVDKEU7RVW/introduction-to-aws-media-services-by-use-case/ZWRS9USC9H"
+method = "search-index"
+supports = "Title, level, duration and free access"

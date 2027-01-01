@@ -133,3 +133,64 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/P9D6ZEQPZD/official-practice-question-set-aws-certified--cloudops-engineer--associate-soac03--english/GSPTRV2VHG"
 method = "search-index"
 supports = "Title, question count and free access"
+
+[[resource]]
+id = "aws-cloudops-engineer-learning-plan-includes-labs"
+title = "AWS CloudOps Engineer Learning Plan (includes labs)"
+url = "https://skillbuilder.aws/search?searchText=aws-cloudops-engineer-learning-plan-includes-labs"
+kind = "learning-plan"
+level = "advanced"
+access = "subscription"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon CloudWatch", "AWS Systems Manager"]
+skills = ["observability", "systems-manager"]
+outcomes = ["Monitor, automate and troubleshoot running workloads"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/september-2025-new-offerings/"
+method = "search-index"
+supports = "Title and level, listed by AWS under paid digital training"
+
+[[resource]]
+id = "aws-observability"
+title = "AWS Observability"
+url = "https://skillbuilder.aws/search?searchText=aws-observability"
+kind = "course"
+level = "intermediate"
+minutes = 300
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon CloudWatch", "AWS X-Ray"]
+skills = ["observability", "monitoring-basics"]
+outcomes = ["Connect metrics, logs and traces when something fails"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-observability"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the CloudOps Ramp-Up Guide (August 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-ecs-observability"
+title = "Amazon ECS Observability"
+url = "https://skillbuilder.aws/search?searchText=amazon-ecs-observability"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon ECS", "AWS X-Ray"]
+skills = ["observability"]
+outcomes = ["Collect logs and traces from containers without overspending"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-observability"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. Access is not shown"

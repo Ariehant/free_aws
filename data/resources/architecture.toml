@@ -164,3 +164,62 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/B13NNGQE66/official-practice-question-set-aws-certified-solutions-architect--professional-sapc03--english/5W9Q21STGG"
 method = "search-index"
 supports = "title, question count and free access"
+
+[[resource]]
+id = "aws-solutions-architect-learning-plan-includes-labs"
+title = "AWS Solutions Architect Learning Plan (Includes Labs)"
+url = "https://skillbuilder.aws/learning-plan/EB6SVX4CTK/aws-solutions-architect-learning-plan-includes-labs/SAJSTUCC44"
+kind = "learning-plan"
+level = "intermediate"
+minutes = 4005
+access = "mixed"
+skills = ["well-architected", "high-availability"]
+outcomes = ["Design systems that balance resilience, performance, security and cost"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learning-plan/EB6SVX4CTK/aws-solutions-architect-learning-plan-includes-labs/SAJSTUCC44"
+method = "search-index"
+supports = "Title, link, level, duration and that some courses in it need a subscription"
+
+[[resource]]
+id = "aws-elastic-disaster-recovery-a-technical-introduction"
+title = "AWS Elastic Disaster Recovery - A Technical Introduction"
+url = "https://skillbuilder.aws/search?searchText=aws-elastic-disaster-recovery-a-technical-introduction"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Elastic Disaster Recovery"]
+skills = ["disaster-recovery"]
+outcomes = ["Keep a standby copy of servers, fail over to it and fail back"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-elastic-disaster-recovery-a-technical-introduction"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. The guide calls it intermediate"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "understanding-resilience-and-designing-for-continuity"
+title = "Understanding Resilience and Designing for Continuity: High Availability & Disaster Recovery Fundamentals"
+url = "https://skillbuilder.aws/search?searchText=understanding-resilience-and-designing-for-continuity"
+kind = "course"
+level = "beginner"
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Resilience Hub", "AWS Elastic Disaster Recovery", "Amazon Application Recovery Controller"]
+skills = ["high-availability", "disaster-recovery"]
+outcomes = ["Check a workload against its recovery targets"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-elastic-disaster-recovery-a-technical-introduction"
+method = "search-index"
+supports = "Title and level, in a Skill Builder search listing. Duration was unclear and access is not shown"

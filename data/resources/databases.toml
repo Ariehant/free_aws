@@ -139,3 +139,40 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/HYKKWEN9ZS/introduction-to-building-with-aws-databases/V7RVH2KY91"
 method = "search-index"
 supports = "Title, duration and services. The access tier was not shown"
+
+[[resource]]
+id = "fundamentals-of-amazon-rds-for-postgresql"
+title = "Fundamentals of Amazon RDS for PostgreSQL"
+url = "https://skillbuilder.aws/learn/AK479CRG5K/fundamentals-of-amazon-rds-for-postgresql/FB4ZR9N2DU"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "free"
+services = ["Amazon RDS"]
+skills = ["relational-rds"]
+outcomes = ["Run a managed PostgreSQL database and plan its backups and failover"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/AK479CRG5K/fundamentals-of-amazon-rds-for-postgresql/FB4ZR9N2DU"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "postgresql-aurora-rds-advanced-knowledge-badge-readiness-path"
+title = "PostgreSQL for Amazon Aurora and Amazon RDS: Advanced Concepts Knowledge Badge Readiness Path"
+url = "https://skillbuilder.aws/learning-plan/VZ3TF49CG6/postgresql-for-amazon-aurora-and-amazon-rds--advanced-concepts-knowledge-badge-readiness-path/5U9VV8BN4M"
+kind = "learning-plan"
+level = "advanced"
+minutes = 1215
+access = "unverified"
+awards = "badge"
+services = ["Amazon Aurora", "Amazon RDS"]
+skills = ["aurora-operations"]
+outcomes = ["Tune queries, indexes and replication", "Plan upgrades without downtime and a database that spans Regions"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learning-plan/VZ3TF49CG6/postgresql-for-amazon-aurora-and-amazon-rds--advanced-concepts-knowledge-badge-readiness-path/5U9VV8BN4M"
+method = "search-index"
+supports = "Title, level and duration. Access is not stated"

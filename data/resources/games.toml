@@ -32,3 +32,82 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/gameliftservers/latest/developerguide/gamelift-intro.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-aws-cloud-game-development"
+title = "Introduction to AWS Cloud Game Development"
+url = "https://skillbuilder.aws/learn/Z6HHPS84T8/introduction-to-aws-cloud-game-development/7PMC7TFUPD"
+kind = "course"
+level = "intermediate"
+minutes = 60
+access = "free"
+skills = ["game-production"]
+outcomes = ["Say when moving game development work to the cloud pays off", "Compare virtual workstations, version control and build pipelines"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/Z6HHPS84T8/introduction-to-aws-cloud-game-development/7PMC7TFUPD"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "using-amazon-gamelift-fleetiq-for-game-servers"
+title = "Using Amazon GameLift FleetIQ for Game Servers"
+url = "https://skillbuilder.aws/search?searchText=using-amazon-gamelift-fleetiq-for-game-servers"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon GameLift Servers"]
+skills = ["game-servers"]
+outcomes = ["Host sessions on low-cost Spot capacity without dropping players"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=using-amazon-gamelift-fleetiq-for-game-servers"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the AWS for Games Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-gamelift-getting-started"
+title = "Amazon GameLift Getting Started"
+url = "https://skillbuilder.aws/search?searchText=amazon-gamelift-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon GameLift Servers"]
+skills = ["game-servers"]
+outcomes = ["Explain how managed game server hosting works"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=using-amazon-gamelift-fleetiq-for-game-servers"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. Access is not shown"
+
+[[resource]]
+id = "game-server-hosting-on-aws"
+title = "Game Server Hosting on AWS"
+url = "https://skillbuilder.aws/search?searchText=game-server-hosting-on-aws"
+kind = "course"
+level = "intermediate"
+minutes = 75
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon GameLift Servers", "Amazon ECS", "Amazon EKS", "Amazon EC2"]
+skills = ["game-servers"]
+outcomes = ["Choose between managed hosting, containers and plain servers"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/422/game-server-hosting-on-aws"
+method = "search-index"
+supports = "Title, level and duration, on the course's old address. Access is not shown"

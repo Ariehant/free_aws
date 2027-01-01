@@ -85,3 +85,51 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/fsx/latest/LustreGuide/what-is.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "amazon-fsx-for-lustre-primer"
+title = "Amazon FSx for Lustre Primer"
+url = "https://skillbuilder.aws/search?searchText=amazon-fsx-for-lustre-primer"
+kind = "course"
+level = "intermediate"
+minutes = 100
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon FSx for Lustre"]
+skills = ["hpc-performance"]
+outcomes = ["Say what a parallel file system does for a large job", "Set one up in front of stored data"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-fsx-for-lustre-primer"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. The guide says 1 hour"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "introduction-to-aws-batch"
+title = "Introduction to AWS Batch"
+url = "https://skillbuilder.aws/search?searchText=introduction-to-aws-batch"
+kind = "course"
+level = "beginner"
+minutes = 15
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Batch"]
+skills = ["aws-batch"]
+outcomes = ["Explain queues, job definitions and compute environments"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=introduction-to-robotics-on-aws"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Life Sciences Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"

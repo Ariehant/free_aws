@@ -1,6 +1,6 @@
 # Coverage report and build plan
 
-Written 31 December 2026. Our own counts come from the files in `data/`. AWS counts come from AWS pages and carry a link. Steps 1 to 4 of section 6 are built; steps 5 and 6 are a proposal.
+Written 31 December 2026, updated 1 January 2027. Our own counts come from the files in `data/`. AWS counts come from AWS pages and carry a link. Steps 1 to 4 of section 6 are built, step 5 is partly done, and step 6 is a proposal.
 
 ## 1. Where the catalog stands
 
@@ -16,7 +16,7 @@ Written 31 December 2026. Our own counts come from the files in `data/`. AWS cou
 | Start and build-something paths | 10 | 10 |
 | **All paths** | **165** | **222** |
 
-Resources: 430 current, of which 128 are on Skill Builder and 290 are AWS documentation. AWS's training FAQ says [600+ free digital courses](https://aws.amazon.com/training/faqs/), and other AWS pages give other numbers. AWS's 39 Ramp-Up Guides name roughly 500 different Skill Builder items, about a quarter of them marked as paid.
+Resources: 481 current, of which 179 are on Skill Builder and 290 are AWS documentation. AWS's training FAQ says [600+ free digital courses](https://aws.amazon.com/training/faqs/), and other AWS pages give other numbers. AWS's 39 Ramp-Up Guides name roughly 500 different Skill Builder items, about a quarter of them marked as paid.
 
 ## 2. Fields that were split
 
@@ -42,7 +42,7 @@ Added: financial services, manufacturing, telecommunications, public sector and 
 
 A new field is added only if at least three skills can each be taught by a checked resource. Otherwise it stays a topic inside another field.
 
-**Several of the new fields rest on AWS documentation, not courses.** Financial services, telecommunications, public sector, healthcare, Microsoft, maps and satellite have no Skill Builder course here. SAP, VMware, life sciences, application modernisation, and advertising and marketing have one each. Manufacturing and governance have two.
+**Some fields still rest mostly on AWS documentation.** Financial services, maps and robotics have no Skill Builder course here: we searched and found none. Microsoft, public sector, satellite, telecommunications, life sciences, and advertising and marketing have one each.
 
 ## 4. Credentials
 
@@ -83,10 +83,30 @@ For any other pair, the builder still makes a path. If no project joins the two 
 2. **Credentials.** Built, except the badges named in section 4.
 3. **Mixed projects.** Built: 32.
 4. **Split the merged fields** and add the missing ones. Built. Existing skill ids stay, so saved progress survives.
-5. **Fill the thin levels.** Cost, games, media and business have no resource marked advanced, so their advanced paths lean on intermediate ones. Another 24 levels across 17 fields have a single resource, among them beginner level in public sector, manufacturing, maps, satellite, healthcare and HPC. 31 skills are taught by one resource only. The fields listed at the end of section 3 need courses.
-6. **Keep it current** from AWS's monthly training announcements.
+5. **Fill the thin levels.** Partly done: 51 Skill Builder items added, 32 of them confirmed free or listed as free by AWS.
 
-Next is step 5.
+   | | Before | Now |
+   |---|--:|--:|
+   | Fields with no Skill Builder course | 10 | 3 |
+   | Field levels with no Skill Builder course, out of 135 | 75 | 54 |
+   | Levels with no resource at all | 4 | 3 |
+   | Levels with a single resource | 24 | 16 |
+   | Skills taught by one resource only | 31 | 28 |
+
+   Still empty at advanced level: games, media and business. Their advanced paths lean on easier material. We searched for courses on the subjects below and found none, so they are taught from documentation:
+
+   - payments, fraud and resilience for banks
+   - 5G and network functions
+   - health-data compliance and medical imaging
+   - SQL Server and Windows on AWS, beyond the directory service
+   - AWS ParallelCluster, IoT TwinMaker, IoT Greengrass and robotics
+   - deploying virtual desktops and streamed applications
+   - live game operations, and media architecture
+
+   28 of the new links open a Skill Builder search for the title, because the course's own address was not confirmed. 14 of the 51 have unconfirmed prices, so free-only paths do not use them.
+6. **Keep it current** from AWS's monthly training announcements, read in a browser or through the search index, not by script. AWS retires courses without updating its guides, so old records need checking too.
+
+Next is the rest of step 5 as AWS publishes courses, then step 6.
 
 ## 7. What "index everything" needs
 

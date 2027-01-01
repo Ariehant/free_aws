@@ -2,7 +2,7 @@
 
 Target: under 150 KB compressed for a page's HTML, CSS and JavaScript. `cargo site size` measures it with gzip and CI fails if a page exceeds it.
 
-Measured on 31 December 2026 with 436 resources, in KB after gzip:
+Measured on 1 January 2027 with 487 resources, in KB after gzip:
 
 | Page | HTML | CSS | JS | Total | With font |
 |---|--:|--:|--:|--:|--:|
@@ -18,7 +18,7 @@ Loaded later, only when needed:
 |---|--:|---|
 | Path engine (WebAssembly) | 131.6 | Building or rebuilding a path, making a calendar, drawing a personal map |
 | Engine loader | 2.8 | With the engine |
-| Skills, projects and goals | 51.2 | Builder, dashboard, explorer, map details |
-| Resources | 69.1 in 45 files, largest 3.2 | One file per subject a path uses; the explorer loads all of them |
+| Skills, projects and goals | 51.7 | Builder, dashboard, explorer, map details |
+| Resources | 78.1 in 45 files, largest 3.2 | One file per subject a path uses; the explorer loads all of them |
 
 These are transfer sizes. Load time on real phones and networks has not been measured.

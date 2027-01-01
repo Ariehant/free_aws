@@ -168,3 +168,21 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/sql-server-ec2/latest/userguide/sql-server-on-ec2-overview.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "aws-directory-service-getting-started"
+title = "AWS Directory Service Getting Started"
+url = "https://skillbuilder.aws/search?searchText=aws-directory-service-getting-started"
+kind = "course"
+level = "beginner"
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Directory Service"]
+skills = ["windows-workloads"]
+outcomes = ["Connect servers and people to one managed directory"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-organizations-getting-started"
+method = "search-index"
+supports = "Title, level and free access, in a Skill Builder search listing. Duration was unclear"

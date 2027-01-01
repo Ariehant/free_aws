@@ -182,3 +182,39 @@ verified_on = "2026-12-31"
 url = "https://docs.aws.amazon.com/ssm-sap/latest/userguide/what-is-ssm-for-sap.html"
 method = "official-page"
 supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "architecting-sap-on-aws"
+title = "Architecting SAP on AWS"
+url = "https://skillbuilder.aws/search?searchText=architecting-sap-on-aws"
+kind = "course"
+level = "intermediate"
+minutes = 210
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["sap-on-aws"]
+outcomes = ["Apply the SAP Lens to a planned landscape", "Choose migration tools for an SAP system"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=designing-and-deploying-sap-workloads-on-aws"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. Access is not shown"
+
+[[resource]]
+id = "designing-and-deploying-sap-workloads-on-aws"
+title = "Designing and Deploying SAP Workloads on AWS"
+url = "https://skillbuilder.aws/search?searchText=designing-and-deploying-sap-workloads-on-aws"
+kind = "course"
+level = "intermediate"
+minutes = 60
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["sap-on-aws"]
+outcomes = ["Choose a deployment pattern and storage layout for SAP HANA"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=designing-and-deploying-sap-workloads-on-aws"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. Access is not shown"

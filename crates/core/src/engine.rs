@@ -319,8 +319,14 @@ impl<'a> Builder<'a> {
                 self.report_gap(skill);
                 continue;
             };
-            let alternatives = candidates.take(3).map(|c| c.resource.id.clone()).collect();
-            let reasons = self.reasons(skill, &best);
+            let rest: Vec<&Resource> = candidates.map(|c| c.resource).collect();
+            let mut alternatives: Vec<String> = rest.iter().take(3).map(|r| r.id.clone()).collect();
+            // When the best fit sits at another level, always offer one at this level.
+            let at_level = rest.iter().position(|r| r.level == skill.level);
+            if let Some(i) = at_level.filter(|i| *i >= 3 && best.resource.level != skill.level) {
+                alternatives[2] = rest[i].id.clone();
+            }
+            let reasons = self.reasons(skill, &best, at_level.is_some());
             self.covered.extend(best.gain.iter().cloned());
             self.steps.push(Step {
                 id: format!("learn:{}", best.resource.id),
@@ -456,7 +462,7 @@ impl<'a> Builder<'a> {
         join(&names)
     }
 
-    fn reasons(&self, skill: &Skill, c: &Candidate) -> Vec<String> {
+    fn reasons(&self, skill: &Skill, c: &Candidate, at_level: bool) -> Vec<String> {
         let r = c.resource;
         let mut out = Vec::new();
         // Why now: what this unlocks, or that it is itself the goal.
@@ -498,11 +504,19 @@ impl<'a> Builder<'a> {
             Access::Subscription => "Needs a paid AWS Skill Builder subscription.".into(),
             Access::Unverified => "We have not confirmed whether this is free.".into(),
         });
+        if let Some(note) = &r.status_note {
+            out.push(note.clone());
+        }
         if r.level != skill.level {
             out.push(format!(
-                "Published at {} level, while this step is {}; it was the closest match.",
+                "Published at {} level, while this step is {}. {}",
                 r.level.label().to_lowercase(),
-                skill.level.label().to_lowercase()
+                skill.level.label().to_lowercase(),
+                if at_level {
+                    "The alternatives include material at this step's level."
+                } else {
+                    "Nothing at this step's level fits your settings."
+                }
             ));
         }
         if r.own_account {
