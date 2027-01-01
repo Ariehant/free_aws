@@ -347,3 +347,27 @@ verified_on = "2027-01-01"
 url = "https://explore.skillbuilder.aws/learn/course/70/architecting-serverless-solutions"
 method = "search-index"
 supports = "Title, level and duration, in a Skill Builder listing. Access is not shown"
+
+[[resource]]
+id = "amazon-api-gateway-for-serverless-applications"
+title = "Amazon API Gateway for Serverless Applications"
+url = "https://skillbuilder.aws/search?searchText=amazon-api-gateway-for-serverless-applications"
+kind = "course"
+level = "beginner"
+minutes = 120
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon API Gateway", "AWS Lambda"]
+skills = ["api-gateway"]
+outcomes = ["Create an API, connect it to functions and limit who can call it"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=deploying-serverless-applications"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Modernization Ramp-Up Guide (June 2025). Not marked as paid there; the course's own page was not checked"

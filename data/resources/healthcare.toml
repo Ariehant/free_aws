@@ -156,3 +156,21 @@ verified_on = "2027-01-01"
 url = "https://skillbuilder.aws/search?searchText=amazon-security-lake-getting-started"
 method = "search-index"
 supports = "Title, level and duration, in a Skill Builder search listing. Access is not shown"
+
+[[resource]]
+id = "healthcare-learning-plan-for-executives"
+title = "Healthcare Learning Plan for Executives"
+url = "https://skillbuilder.aws/search?searchText=healthcare-learning-plan-for-executives"
+kind = "learning-plan"
+level = "beginner"
+minutes = 289
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["health-compliance", "ai-for-leaders"]
+outcomes = ["Explain what AI, data and cloud costs mean for a hospital"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=us-federal-aiml-learning-plan"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing. Access is not shown"

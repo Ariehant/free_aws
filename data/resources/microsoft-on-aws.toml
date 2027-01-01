@@ -211,3 +211,26 @@ supports = "Title, level and duration, in a Skill Builder listing"
 url = "https://aws.amazon.com/training/ramp-up-guides/"
 method = "official-listing"
 supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "aws-tools-to-develop-run-and-modernize-net-workloads"
+title = "AWS Tools to Develop, Run, and Modernize .NET Workloads"
+url = "https://skillbuilder.aws/search?searchText=aws-tools-to-develop-run-and-modernize-net-workloads"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["enterprise-concepts", "windows-workloads"]
+outcomes = ["Choose AWS tools for writing, running and updating .NET applications"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-partner-modernizing-sap-workloads-on-aws-technical"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the DevOps Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"

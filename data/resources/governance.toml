@@ -231,3 +231,89 @@ supports = "Title, level and duration, in a Skill Builder search listing"
 url = "https://aws.amazon.com/training/ramp-up-guides/"
 method = "official-listing"
 supports = "Title, in the CloudOps Ramp-Up Guide (August 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "aws-control-tower-getting-started"
+title = "AWS Control Tower Getting Started"
+url = "https://skillbuilder.aws/search?searchText=aws-control-tower-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Control Tower"]
+skills = ["account-governance", "multi-account"]
+outcomes = ["Set up several accounts with sensible rules from the start"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/courses/14823/getting-started-with-aws-control-tower"
+method = "search-index"
+supports = "Title, level, duration and free access, in a Skill Builder listing"
+
+[[resource]]
+id = "aws-cloudtrail-getting-started"
+title = "AWS CloudTrail Getting Started"
+url = "https://skillbuilder.aws/search?searchText=aws-cloudtrail-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS CloudTrail"]
+skills = ["audit-config", "compliance-evidence"]
+outcomes = ["Find out who did what in an account"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/internal/view/elearning/193/getting-started-with-aws-cloudtrail"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the CloudOps Ramp-Up Guide (August 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "aws-config-getting-started"
+title = "AWS Config Getting Started"
+url = "https://skillbuilder.aws/search?searchText=aws-config-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 90
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Config"]
+skills = ["audit-config"]
+outcomes = ["Record how resources are set up and spot changes that break a rule"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/external/view/elearning/12609/getting-started-with-aws-config"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the CloudOps Ramp-Up Guide (August 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "lab-aws-service-catalog-fundamentals-from-setup-to-launch"
+title = "Lab: AWS Service Catalog Fundamentals from Setup to Launch"
+url = "https://skillbuilder.aws/learn/W8MGFU42UE/lab--aws-service-catalog-fundamentals-from-setup-to-launch/2QUTXFWY16"
+kind = "lab"
+level = "beginner"
+minutes = 60
+access = "subscription"
+narrow = true
+services = ["AWS Service Catalog"]
+skills = ["preventive-controls"]
+outcomes = ["Offer teams a menu of approved products"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/W8MGFU42UE/lab--aws-service-catalog-fundamentals-from-setup-to-launch/2QUTXFWY16"
+method = "search-index"
+supports = "Title, level, duration and the need for a subscription"

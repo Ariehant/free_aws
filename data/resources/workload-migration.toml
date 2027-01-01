@@ -221,3 +221,26 @@ verified_on = "2027-01-01"
 url = "https://skillbuilder.aws/learn/5BKT7UWR9C/introduction-to-aws-application-migration-service/BGQDZQ5Y64"
 method = "search-index"
 supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "introduction-to-database-migration"
+title = "Introduction to Database Migration"
+url = "https://skillbuilder.aws/search?searchText=introduction-to-database-migration"
+kind = "course"
+level = "beginner"
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS DMS"]
+skills = ["server-db-migration"]
+outcomes = ["Plan how to move a live database with little downtime"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=introduction-to-aws-database-migration-service"
+method = "search-index"
+supports = "Title, in a Skill Builder listing. The level is from the guide"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Migration Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"

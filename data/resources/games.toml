@@ -129,3 +129,22 @@ verified_on = "2027-01-01"
 url = "https://skillbuilder.aws/search?searchText=database-learning-plan-aws-relational-database-services"
 method = "search-index"
 supports = "Title, level and duration, in a Skill Builder listing. Access is not shown"
+
+[[resource]]
+id = "cloud-game-development-knowledge-badge-readiness-path"
+title = "Cloud Game Development - Knowledge Badge Readiness Path"
+url = "https://skillbuilder.aws/search?searchText=cloud-game-development-knowledge-badge-readiness-path"
+kind = "learning-plan"
+level = "intermediate"
+minutes = 580
+access = "unverified"
+awards = "badge"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["game-production"]
+outcomes = ["Set up cloud build systems and workstations for a game team"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=introduction-to-aws-cloud-game-development"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing. Access is not shown"

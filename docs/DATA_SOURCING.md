@@ -42,7 +42,7 @@ Rules reviewers enforce:
 - If a duration is unknown, leave `minutes` out. Never estimate it.
 - If access is unclear, use `access = "unverified"`. The engine will not treat it as free.
 - When sources disagree, use the resource's own page and record the disagreement in the evidence.
-- If a resource covers one product or one case within its skills, set `narrow = true`. Paths then prefer something broader and offer this as an alternative.
+- If a resource covers only part of its skills (one product, one case or a short overview), set `narrow = true`. Paths then prefer something broader and offer this as an alternative.
 - Do not mark a subject as fully indexed. The coverage report works that out, and only against a published AWS count.
 
 ## Why this catalog is not a crawl

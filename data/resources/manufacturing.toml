@@ -121,3 +121,21 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learning-plan/QD2B2Z2R1H/manufacturing-learning-plan-data-and-machine-learning/E4K647RZD6"
 method = "search-index"
 supports = "title and duration. Access was not shown"
+
+[[resource]]
+id = "aws-industry-quest-manufacturing-and-automotive"
+title = "AWS Industry Quest: Manufacturing and Automotive"
+url = "https://skillbuilder.aws/learn/HDGF522WYJ/aws-industry-quest-manufacturing-and-automotive/EEBTV6FD6Q"
+kind = "game"
+level = "intermediate"
+minutes = 720
+access = "subscription"
+services = ["AWS IoT TwinMaker"]
+skills = ["industrial-data", "digital-twins", "connected-factory"]
+outcomes = ["Build solutions to factory and vehicle problems inside a game"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/HDGF522WYJ/aws-industry-quest-manufacturing-and-automotive/EEBTV6FD6Q"
+method = "search-index"
+supports = "Title, level, duration and the need for a subscription"

@@ -373,3 +373,28 @@ supports = "Title, and the pass mark of its badge assessment, in a Skill Builder
 url = "https://aws.amazon.com/training/ramp-up-guides/"
 method = "official-listing"
 supports = "Title, link, level and duration, in the Amazon Connect Ramp-Up Guide (December 2025). Not marked as paid there; the plan's own page was not checked"
+
+[[resource]]
+id = "amazon-connect-fundamentals-knowledge-badge-readiness-path"
+title = "Amazon Connect Fundamentals - Knowledge Badge Readiness Path"
+url = "https://skillbuilder.aws/search?searchText=amazon-connect-fundamentals-knowledge-badge-readiness-path"
+kind = "learning-plan"
+level = "beginner"
+minutes = 360
+access = "free"
+awards = "badge"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Connect"]
+skills = ["connect-basics", "connect-flows"]
+outcomes = ["Set up users, contact flows and routing", "Prepare for the Amazon Connect badge assessment"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/external/view/elearning/19868/amazon-connect-routing-fundamentals"
+method = "search-index"
+supports = "Title, in a Skill Builder listing. The level and length are from the guide"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Amazon Connect Ramp-Up Guide (December 2025). Not marked as paid there; the course's own page was not checked"

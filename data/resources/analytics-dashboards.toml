@@ -192,3 +192,60 @@ supports = "Title, link, level and duration, in the Ramp Up Guide Amazon Quick R
 url = "https://aws.amazon.com/training/faqs/"
 method = "search-index"
 supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "introduction-to-amazon-quick"
+title = "Introduction to Amazon Quick"
+url = "https://skillbuilder.aws/learn/D9PHJ3Y1A2/introduction-to-amazon-quick/FF9X4F7BBU"
+kind = "course"
+level = "beginner"
+minutes = 70
+access = "free"
+services = ["Amazon Quick"]
+skills = ["data-visualization", "ai-for-leaders"]
+outcomes = ["Ask questions of company data and automate routine work with Amazon Quick"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/D9PHJ3Y1A2/introduction-to-amazon-quick/FF9X4F7BBU"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "getting-started-with-amazon-quicksight"
+title = "Getting Started with Amazon QuickSight"
+url = "https://skillbuilder.aws/search?searchText=getting-started-with-amazon-quicksight"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Quick Sight"]
+skills = ["chart-basics", "data-visualization"]
+outcomes = ["Connect data and build a first dashboard"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/14908/getting-started-with-amazon-quicksight"
+method = "search-index"
+supports = "Title, level, duration and free access, in a Skill Builder listing. AWS now calls the service Amazon Quick Sight"
+
+[[resource]]
+id = "introduction-to-amazon-athena"
+title = "Introduction to Amazon Athena"
+url = "https://skillbuilder.aws/search?searchText=introduction-to-amazon-athena"
+kind = "course"
+level = "beginner"
+minutes = 10
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Athena"]
+skills = ["athena-sql"]
+outcomes = ["Run a SQL query on files in storage"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/8226/introduction-to-amazon-athena"
+method = "search-index"
+supports = "Title, level, duration and free access, in a Skill Builder listing"

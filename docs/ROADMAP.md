@@ -16,7 +16,7 @@ Written 31 December 2026, updated 1 January 2027. Our own counts come from the f
 | Start and build-something paths | 10 | 10 |
 | **All paths** | **165** | **222** |
 
-Resources: 534 current, of which 232 are on Skill Builder and 290 are AWS documentation. AWS's training FAQ says [600+ free digital courses](https://aws.amazon.com/training/faqs/), and other AWS pages give other numbers. AWS's 39 Ramp-Up Guides name roughly 500 different Skill Builder items, about a quarter of them marked as paid.
+Resources: 598 current, of which 296 are on Skill Builder and 290 are AWS documentation. AWS's training FAQ says [600+ free digital courses](https://aws.amazon.com/training/faqs/), and other AWS pages give other numbers. AWS's 39 Ramp-Up Guides name roughly 500 different Skill Builder items, about a quarter of them marked as paid.
 
 ## 2. Fields that were split
 
@@ -83,7 +83,7 @@ For any other pair, the builder still makes a path. If no project joins the two 
 2. **Credentials.** Built, except the badges named in section 4.
 3. **Mixed projects.** Built: 32.
 4. **Split the merged fields** and add the missing ones. Built. Existing skill ids stay, so saved progress survives.
-5. **Fill the thin levels.** Partly done: 104 Skill Builder items added in two rounds.
+5. **Fill the thin levels.** Partly done: 168 Skill Builder items added in three rounds.
 
    | | Before | Now |
    |---|--:|--:|
@@ -91,7 +91,7 @@ For any other pair, the builder still makes a path. If no project joins the two 
    | Field levels with no Skill Builder course, out of 135 | 75 | 45 |
    | Levels with no resource at all | 4 | 3 |
    | Levels with a single resource | 24 | 14 |
-   | Skills taught by one resource only | 31 | 26 |
+   | Skills taught by one resource only | 31 | 21 |
 
    Still empty at advanced level: games, media and business. Their advanced paths lean on easier material. We searched for courses on the subjects below and found none, so they are taught from documentation:
 
@@ -103,7 +103,7 @@ For any other pair, the builder still makes a path. If no project joins the two 
    - deploying virtual desktops and streamed applications
    - live game operations, and media architecture
 
-   The second round checked all 111 intermediate and advanced titles that AWS's guides name and we lacked: 42 were added and 11 are retired or teach a closed service. [GUIDE_TITLES.md](GUIDE_TITLES.md) lists the rest. 188 fundamental and unlabelled titles are still to check.
+   We have now checked all 299 titles that AWS's guides name and we lacked: 100 were added, 36 were already covered, and 22 are retired or teach a closed service. 137 could not be confirmed. [GUIDE_TITLES.md](GUIDE_TITLES.md) lists them, so a person can look them up in a browser.
 
    Many of the new links open a Skill Builder search for the title, because the course's own address was not confirmed. Free-only paths skip any course whose price is not confirmed.
 6. **Keep it current** from AWS's monthly training announcements, read in a browser or through the search index, not by script. AWS retires courses without updating its guides, so old records need checking too.

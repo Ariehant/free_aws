@@ -176,3 +176,27 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/YHSRJK7HUX/sensitive-data-detection-with-amazon-macie/NQVVQHTAFV"
 method = "search-index"
 supports = "title, level and free access. No duration was shown"
+
+[[resource]]
+id = "amazon-macie-getting-started"
+title = "Amazon Macie - Getting Started"
+url = "https://skillbuilder.aws/search?searchText=amazon-macie-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Macie"]
+skills = ["sensitive-data"]
+outcomes = ["Find personal data stored in Amazon S3"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-transcribe-getting-started"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Security Ramp-Up Guide (July 2024). Not marked as paid there; the course's own page was not checked"

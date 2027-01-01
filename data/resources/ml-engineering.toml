@@ -247,3 +247,91 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/1H631ZWCTP/responsible-artificial-intelligence-practices/BN51NEFJNG"
 method = "search-index"
 supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "security-compliance-and-governance-for-ai-solutions"
+title = "Security, Compliance, and Governance for AI Solutions"
+url = "https://skillbuilder.aws/learn/YFACXFGBSJ/security-compliance-and-governance-for-ai-solutions/YZTVAG8P4Q"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+skills = ["responsible-ai", "genai-evaluation"]
+outcomes = ["Name the security and compliance questions an AI system raises and the AWS services that help"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/YFACXFGBSJ/security-compliance-and-governance-for-ai-solutions/YZTVAG8P4Q"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "aws-foundations-machine-learning-basics"
+title = "AWS Foundations: Machine Learning Basics"
+url = "https://skillbuilder.aws/learn/5F9VWPE59T/aws-foundations-machine-learning-basics/3MPXBM59YU"
+kind = "course"
+level = "beginner"
+minutes = 30
+access = "free"
+skills = ["ml-concepts"]
+outcomes = ["Describe the three kinds of machine learning and the steps of a project"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/5F9VWPE59T/aws-foundations-machine-learning-basics/3MPXBM59YU"
+method = "search-index"
+supports = "Title, level and duration"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Public Health Ramp-Up Guide (February 2025). Not marked as paid there"
+
+[[resource]]
+id = "aws-foundations-how-amazon-sagemaker-can-help"
+title = "AWS Foundations: How Amazon SageMaker Can Help"
+url = "https://skillbuilder.aws/search?searchText=aws-foundations-how-amazon-sagemaker-can-help"
+kind = "course"
+level = "beginner"
+minutes = 30
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon SageMaker AI"]
+skills = ["sagemaker-basics"]
+outcomes = ["Say which parts of a machine learning project SageMaker handles"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=machine-learning-foundations-on-aws"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Public Health Ramp-Up Guide (February 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "developing-machine-learning-solutions"
+title = "Developing Machine Learning Solutions"
+url = "https://skillbuilder.aws/search?searchText=developing-machine-learning-solutions"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon SageMaker AI"]
+skills = ["ml-concepts"]
+outcomes = ["Match each stage of a machine learning project to an AWS service"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/external/view/elearning/19609/developing-machine-learning-solutions"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Academic Research Ramp-Up Guide (January 2026). Not marked as paid there; the course's own page was not checked"

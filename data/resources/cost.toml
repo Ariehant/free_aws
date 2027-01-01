@@ -179,3 +179,21 @@ verified_on = "2027-01-01"
 url = "https://skillbuilder.aws/learn/RE6C7ZPAHN/cloud-financial-management-finops-fundamentals--strategies-part-2/X59U3HSU75"
 method = "search-index"
 supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "aws-cloud-for-finance-professionals"
+title = "AWS Cloud for Finance Professionals"
+url = "https://skillbuilder.aws/learn/XV4PDTCJWV/aws-cloud-for-finance-professionals/B5TBNCCYQU"
+kind = "course"
+level = "beginner"
+minutes = 1020
+access = "free"
+status_note = "The page copy we checked is from early 2025, so confirm the course is still offered."
+skills = ["finops", "cost-visibility", "cloud-business-value"]
+outcomes = ["Build a business case for moving a workload", "Measure, plan and reduce cloud spending"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/XV4PDTCJWV/aws-cloud-for-finance-professionals/B5TBNCCYQU"
+method = "search-index"
+supports = "Title, level, duration and free access"

@@ -333,3 +333,114 @@ supports = "Title, level and duration, in a Skill Builder listing"
 url = "https://aws.amazon.com/training/ramp-up-guides/"
 method = "official-listing"
 supports = "Title, in the Databases Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-neptune-getting-started"
+title = "Amazon Neptune Getting Started"
+url = "https://skillbuilder.aws/search?searchText=amazon-neptune-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Neptune"]
+skills = ["purpose-built-databases"]
+outcomes = ["Say when data about relationships needs a graph database"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=lab-amazon-neptune-query-tuning-gremlin"
+method = "search-index"
+supports = "Title, level, duration and free access, in a Skill Builder listing"
+
+[[resource]]
+id = "amazon-opensearch-service-getting-started"
+title = "Amazon OpenSearch Service Getting Started"
+url = "https://skillbuilder.aws/learn/AGNP6G31UQ/getting-started-with-amazon-opensearch-service/6WYZ571TJU"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+narrow = true
+services = ["Amazon OpenSearch Service"]
+skills = ["purpose-built-databases"]
+outcomes = ["Say what a search service does and how a cluster is laid out"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/AGNP6G31UQ/getting-started-with-amazon-opensearch-service/6WYZ571TJU"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "amazon-rds-service-primer"
+title = "Amazon RDS Service Primer"
+url = "https://skillbuilder.aws/search?searchText=amazon-rds-service-primer"
+kind = "course"
+level = "beginner"
+minutes = 20
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon RDS"]
+skills = ["relational-rds"]
+outcomes = ["Explain what a managed database takes off your hands"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/internal/view/elearning/287/amazon-rds-service-primer"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Databases Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-aurora-service-primer"
+title = "Amazon Aurora Service Primer"
+url = "https://skillbuilder.aws/search?searchText=amazon-aurora-service-primer"
+kind = "course"
+level = "beginner"
+minutes = 20
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Aurora"]
+skills = ["relational-rds"]
+outcomes = ["Explain how Aurora differs from a standard managed database"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-rds-service-primer"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Databases Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-dynamodb-service-primer"
+title = "Amazon DynamoDB Service Primer"
+url = "https://skillbuilder.aws/search?searchText=amazon-dynamodb-service-primer"
+kind = "course"
+level = "beginner"
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon DynamoDB"]
+skills = ["dynamodb-basics"]
+outcomes = ["Explain what a key-value database is good at"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-rds-service-primer"
+method = "search-index"
+supports = "Title, in a Skill Builder listing. The level is from the guide"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Databases Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
