@@ -219,3 +219,126 @@ supports = "Title, level and duration, in a Skill Builder listing"
 url = "https://aws.amazon.com/training/ramp-up-guides/"
 method = "official-listing"
 supports = "Title, in the OpenSearch Ramp-Up Guide (February 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-managed-service-for-prometheus-getting-started"
+title = "Amazon Managed Service for Prometheus Getting Started"
+url = "https://skillbuilder.aws/learn/AVRNA1TYZT/amazon-managed-service-for-prometheus-getting-started/K368JZAFDY"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+narrow = true
+services = ["Amazon Managed Service for Prometheus"]
+skills = ["observability"]
+outcomes = ["Collect metrics from an application with open-source tools"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/AVRNA1TYZT/amazon-managed-service-for-prometheus-getting-started/K368JZAFDY"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "amazon-managed-grafana-getting-started"
+title = "Amazon Managed Grafana - Getting Started"
+url = "https://skillbuilder.aws/learn/8GARGKHNTG/amazon-managed-grafana--getting-started/VFKS95UZ2W"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+narrow = true
+services = ["Amazon Managed Grafana"]
+skills = ["observability"]
+outcomes = ["Create a workspace and show metrics on a dashboard"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/8GARGKHNTG/amazon-managed-grafana--getting-started/VFKS95UZ2W"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "introduction-to-amazon-cloudwatch-logs-insights"
+title = "Introduction to Amazon CloudWatch Logs Insights"
+url = "https://skillbuilder.aws/learn/X7ZG24DFGM/introduction-to-amazon-cloudwatch-logs-insights/NYSAC361H4"
+kind = "course"
+level = "beginner"
+minutes = 15
+access = "free"
+narrow = true
+services = ["Amazon CloudWatch"]
+skills = ["monitoring-basics"]
+outcomes = ["Search logs with a short query"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/X7ZG24DFGM/introduction-to-amazon-cloudwatch-logs-insights/NYSAC361H4"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "introduction-to-amazon-cloudwatch-logs"
+title = "Introduction to Amazon CloudWatch Logs"
+url = "https://skillbuilder.aws/search?searchText=introduction-to-amazon-cloudwatch-logs"
+kind = "course"
+level = "beginner"
+minutes = 30
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon CloudWatch"]
+skills = ["monitoring-basics"]
+outcomes = ["Collect log files in one place and read them"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/external/view/elearning/191/introduction-to-amazon-cloudwatch-logs"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the CloudOps Ramp-Up Guide (August 2025). Not marked as paid there; the course's own page was not checked. The guide gives a shorter length"
+
+[[resource]]
+id = "aws-systems-manager-getting-started"
+title = "AWS Systems Manager Getting Started"
+url = "https://skillbuilder.aws/search?searchText=aws-systems-manager-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Systems Manager"]
+skills = ["systems-manager"]
+outcomes = ["See and control cloud and on-premises servers from one place"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-firewall-manager-getting-started"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the CloudOps Ramp-Up Guide (August 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "exam-prep-plan-soa-c03"
+title = "Exam Prep Plan: AWS Certified CloudOps Engineer - Associate (SOA-C03)"
+url = "https://skillbuilder.aws/category/exam-prep/cloudops-engineer-associate-SOA-C03"
+kind = "learning-plan"
+level = "intermediate"
+minutes = 1180
+access = "mixed"
+skills = ["systems-manager", "monitoring-basics", "audit-config"]
+outcomes = ["Prepare for the CloudOps Engineer - Associate exam in four steps"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/category/exam-prep/cloudops-engineer-associate-SOA-C03"
+method = "search-index"
+supports = "Title and duration. The page says the exam guide and practice questions are free, and points to labs and a practice exam that need a subscription"

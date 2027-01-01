@@ -239,3 +239,105 @@ supports = "Title and level, in a Skill Builder listing. The length is left out 
 url = "https://aws.amazon.com/training/ramp-up-guides/"
 method = "official-listing"
 supports = "Title, in the Modernization Ramp-Up Guide (June 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-emr-getting-started"
+title = "Amazon EMR Getting Started"
+url = "https://skillbuilder.aws/learn/8XT2XRPFE8/amazon-emr-getting-started/C71XRG5CZ5"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+narrow = true
+services = ["Amazon EMR"]
+skills = ["data-platform", "analytics-concepts"]
+outcomes = ["Say when a job needs a big-data framework and run one without managing servers"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/8XT2XRPFE8/amazon-emr-getting-started/C71XRG5CZ5"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "fundamentals-of-analytics-on-aws-part-1"
+title = "Fundamentals of Analytics on AWS - Part 1"
+url = "https://skillbuilder.aws/search?searchText=fundamentals-of-analytics-on-aws-part-1"
+kind = "course"
+level = "beginner"
+minutes = 120
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["analytics-concepts"]
+outcomes = ["Explain what data analytics is for and the steps it involves"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/8XT2XRPFE8/amazon-emr-getting-started/C71XRG5CZ5"
+method = "search-index"
+supports = "Title. This current course page recommends taking it first"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, level and duration, in the Data Analytics Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "fundamentals-of-analytics-on-aws-part-2"
+title = "Fundamentals of Analytics on AWS - Part 2"
+url = "https://skillbuilder.aws/search?searchText=fundamentals-of-analytics-on-aws-part-2"
+kind = "course"
+level = "beginner"
+minutes = 90
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["analytics-concepts"]
+outcomes = ["Compare data lakes, data warehouses and modern data designs on AWS"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/8XT2XRPFE8/amazon-emr-getting-started/C71XRG5CZ5"
+method = "search-index"
+supports = "Title. This current course page recommends taking it first"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, level and duration, in the Data Analytics Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "aws-cloud-quest-data-analytics"
+title = "AWS Cloud Quest: Data Analytics"
+url = "https://skillbuilder.aws/learn/ZZHVPSPF2S/aws-cloud-quest-data-analytics/YZYQPHY2VZ"
+kind = "game"
+level = "intermediate"
+minutes = 1380
+access = "subscription"
+awards = "badge"
+skills = ["data-platform", "streaming-data", "data-lake"]
+outcomes = ["Build data lakes, warehouses and live data feeds inside a game"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/ZZHVPSPF2S/aws-cloud-quest-data-analytics/YZYQPHY2VZ"
+method = "search-index"
+supports = "Title, level, duration, badge and the need for a subscription"
+
+[[resource]]
+id = "data-engineering-on-aws-learning-plans-includes-labs"
+title = "Data Engineering on AWS Learning Plans (includes labs)"
+url = "https://skillbuilder.aws/search?searchText=data-engineering-on-aws-learning-plan-includes-labs"
+kind = "learning-plan"
+level = "intermediate"
+minutes = 1220
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["data-lake", "data-platform"]
+outcomes = ["Build, watch and tune data pipelines", "Prepare for data engineering work on AWS"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/category/role/data-engineer"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing. Access is not shown, and the plan includes labs"

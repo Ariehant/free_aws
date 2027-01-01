@@ -217,3 +217,233 @@ verified_on = "2027-01-01"
 url = "https://skillbuilder.aws/learning-plan/TSP9R1XQ6P/aws-ai-business-strategist-learning-plan/BDE88AHVZN"
 method = "search-index"
 supports = "Title, level and duration. Access to each course in it was not confirmed"
+
+[[resource]]
+id = "generative-ai-learning-plan-for-decision-makers"
+title = "Generative AI Learning Plan for Decision Makers"
+url = "https://skillbuilder.aws/search?searchText=generative-ai-learning-plan-for-decision-makers"
+kind = "learning-plan"
+level = "beginner"
+minutes = 180
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["ai-for-leaders"]
+outcomes = ["Plan a generative AI project and prepare an organisation for it"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=generative-ai-learning-plan-for-developers"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Modernization Ramp-Up Guide (June 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "introduction-to-machine-learning-art-of-the-possible"
+title = "Introduction to Machine Learning: Art of the Possible"
+url = "https://skillbuilder.aws/search?searchText=introduction-to-machine-learning-art-of-the-possible"
+kind = "course"
+level = "beginner"
+minutes = 30
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["ai-for-leaders"]
+outcomes = ["Recognise business problems that machine learning could help with"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/external/view/elearning/17176/introduction-to-generative-ai-art-of-the-possible"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Machine Learning Ramp-Up Guide (February 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "planning-a-machine-learning-project"
+title = "Planning a Machine Learning Project"
+url = "https://skillbuilder.aws/search?searchText=planning-a-machine-learning-project"
+kind = "course"
+level = "beginner"
+minutes = 30
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["ai-for-leaders"]
+outcomes = ["Decide whether machine learning suits a business problem"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=planning-a-generative-ai-project-vietnamese"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Machine Learning Ramp-Up Guide (February 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "cloud-for-cios"
+title = "Cloud for CIOs"
+url = "https://skillbuilder.aws/learn/J22YC6NWCD/cloud-for-cios/FGBMHCR8Z8"
+kind = "course"
+level = "beginner"
+minutes = 9
+access = "free"
+narrow = true
+status_note = "The page was last updated in June 2024."
+skills = ["cloud-business-value"]
+outcomes = ["Explain the case for cloud to an IT leadership team"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/J22YC6NWCD/cloud-for-cios/FGBMHCR8Z8"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "cloud-for-ctos"
+title = "Cloud for CTOs"
+url = "https://skillbuilder.aws/search?searchText=cloud-for-ctos"
+kind = "course"
+level = "beginner"
+minutes = 10
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["cloud-business-value"]
+outcomes = ["Explain how cloud helps a technology leader respond to customers"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=cloud-for-cfos"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Decision Maker Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "cloud-for-cfos"
+title = "Cloud for CFOs"
+url = "https://skillbuilder.aws/search?searchText=cloud-for-cfos"
+kind = "course"
+level = "beginner"
+minutes = 13
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["cloud-business-value"]
+outcomes = ["Explain what moving to cloud changes for a finance team"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=cloud-for-cfos"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Decision Maker Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "cloud-for-cmos"
+title = "Cloud for CMOs"
+url = "https://skillbuilder.aws/search?searchText=cloud-for-cmos"
+kind = "course"
+level = "beginner"
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["cloud-business-value"]
+outcomes = ["Explain how cloud helps a marketing team understand customers"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=cloud-for-cfos"
+method = "search-index"
+supports = "Title, in a Skill Builder listing. The level is from the guide"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Decision Maker Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "cloud-for-cisos"
+title = "Cloud for CISOs"
+url = "https://skillbuilder.aws/search?searchText=cloud-for-cisos"
+kind = "course"
+level = "beginner"
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["cloud-business-value"]
+outcomes = ["Explain what moving to cloud changes for a security team"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=cloud-for-cfos"
+method = "search-index"
+supports = "Title, in a Skill Builder listing. The level is from the guide"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Decision Maker Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "cloud-for-small-business-owners"
+title = "Cloud for Small Business Owners"
+url = "https://skillbuilder.aws/search?searchText=cloud-for-small-business-owners"
+kind = "course"
+level = "beginner"
+minutes = 13
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["cloud-business-value"]
+outcomes = ["Say how a small company can use cloud to get to market faster"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=marketing-to-small-and-medium-sized-businesses"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Decision Maker Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "data-for-executives"
+title = "Data for Executives"
+url = "https://skillbuilder.aws/search?searchText=data-for-executives"
+kind = "course"
+level = "beginner"
+minutes = 10
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["cloud-business-value"]
+outcomes = ["Link a data strategy to business goals"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=data-"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Decision Maker Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked. The guide gives a longer length"

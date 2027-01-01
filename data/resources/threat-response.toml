@@ -389,3 +389,48 @@ supports = "Title and level, in a Skill Builder listing. The length is left out 
 url = "https://aws.amazon.com/training/ramp-up-guides/"
 method = "official-listing"
 supports = "Title, in the Security Ramp-Up Guide (July 2024). Not marked as paid there; the course's own page was not checked. The guide calls it intermediate and uses a slightly longer title"
+
+[[resource]]
+id = "amazon-security-lake-getting-started"
+title = "Amazon Security Lake Getting Started"
+url = "https://skillbuilder.aws/search?searchText=amazon-security-lake-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Security Lake"]
+skills = ["threat-detection"]
+outcomes = ["Gather security records from many sources in one place"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/external/view/elearning/19335/amazon-security-lake-getting-started"
+method = "search-index"
+supports = "Title, level, duration and free access, in a Skill Builder listing"
+
+[[resource]]
+id = "aws-security-hub-cspm-getting-started"
+title = "AWS Security Hub CSPM Getting Started"
+url = "https://skillbuilder.aws/search?searchText=aws-security-hub-cspm-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Security Hub CSPM"]
+skills = ["threat-detection"]
+outcomes = ["See security findings together and decide which to fix first"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=getting-started-with-aws-config"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title under its earlier name, AWS Security Hub, in the Security Ramp-Up Guide (July 2024). Not marked as paid there; the course's own page was not checked"

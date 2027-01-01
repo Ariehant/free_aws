@@ -525,7 +525,7 @@ impl<'a> Builder<'a> {
             ));
         }
         if r.narrow {
-            out.push("Covers one product or case within this skill.".into());
+            out.push("Covers only part of this skill.".into());
         }
         if r.own_account {
             out.push("Uses your own AWS account, so cloud charges are possible.".into());

@@ -189,8 +189,9 @@ pub struct Resource {
     /// account, which can be billed.
     #[serde(default, skip_serializing_if = "is_false")]
     pub own_account: bool,
-    /// True when it covers one product or case within its skills. A broader
-    /// resource is chosen first; this one is offered as an alternative.
+    /// True when it covers only part of its skills: one product, one case or a
+    /// short overview. A broader resource is chosen first; this one is offered
+    /// as an alternative.
     #[serde(default, skip_serializing_if = "is_false")]
     pub narrow: bool,
     #[serde(default = "english")]

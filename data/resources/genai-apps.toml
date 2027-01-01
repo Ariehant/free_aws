@@ -449,3 +449,43 @@ supports = "Title, in a Skill Builder listing. The level and length are from the
 url = "https://aws.amazon.com/training/ramp-up-guides/"
 method = "official-listing"
 supports = "Title, in the OpenSearch Ramp-Up Guide (February 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "generative-ai-learning-plan-for-developers-includes-labs"
+title = "Generative AI Learning Plan for Developers (includes labs)"
+url = "https://skillbuilder.aws/learning-plan/5C9XQBTXBB/generative-ai-learning-plan-for-developers-includes-labs/EGATKJP13J"
+kind = "learning-plan"
+level = "advanced"
+minutes = 1140
+access = "subscription"
+services = ["Amazon Bedrock"]
+skills = ["bedrock-basics", "rag", "prompt-engineering"]
+outcomes = ["Plan and build applications on Amazon Bedrock"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learning-plan/5C9XQBTXBB/generative-ai-learning-plan-for-developers-includes-labs/EGATKJP13J"
+method = "search-index"
+supports = "Title, level and duration"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Marked as paid, in the Modernization Ramp-Up Guide (June 2025)"
+
+[[resource]]
+id = "exam-prep-plan-aif-c01"
+title = "Exam Prep Plan: AWS Certified AI Practitioner (AIF-C01)"
+url = "https://skillbuilder.aws/learning-plan/3NRN71QZR2/exam-prep-plan-aws-certified-ai-practitioner-aifc01--english/FBV4STG94B"
+kind = "learning-plan"
+level = "beginner"
+minutes = 1370
+access = "mixed"
+skills = ["genai-concepts", "bedrock-basics", "responsible-ai"]
+outcomes = ["Prepare for the AI Practitioner exam in four steps"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learning-plan/3NRN71QZR2/exam-prep-plan-aws-certified-ai-practitioner-aifc01--english/FBV4STG94B"
+method = "search-index"
+supports = "Title and duration. The page says some of the content needs a subscription"

@@ -233,3 +233,71 @@ verified_on = "2027-01-01"
 url = "https://skillbuilder.aws/learn/R8UJ3A1A95/forensic-container-checkpointing-on-amazon-elastic-kubernetes-service-amazon-eks/WPSHGHRVBA"
 method = "search-index"
 supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "amazon-elastic-container-registry-amazon-ecr-getting-started"
+title = "Amazon Elastic Container Registry (Amazon ECR) Getting Started"
+url = "https://skillbuilder.aws/search?searchText=amazon-elastic-container-registry-amazon-ecr-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon ECR"]
+skills = ["container-basics"]
+outcomes = ["Store container images safely and share them with other services"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-devops-guru-getting-started"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Modernization Ramp-Up Guide (June 2025). Not marked as paid there; the course's own page was not checked. The guide gives a shorter length"
+
+[[resource]]
+id = "amazon-eks-anywhere-getting-started"
+title = "Amazon EKS Anywhere Getting Started"
+url = "https://skillbuilder.aws/learn/18N9RQ21Q1/getting-started-with-amazon-eks-anywhere/JNFC398PCT"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+narrow = true
+services = ["Amazon EKS Anywhere"]
+skills = ["eks-basics"]
+outcomes = ["Say when to run Kubernetes on your own servers and how AWS supports it"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/18N9RQ21Q1/getting-started-with-amazon-eks-anywhere/JNFC398PCT"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "introduction-to-containers"
+title = "Introduction to Containers"
+url = "https://skillbuilder.aws/search?searchText=introduction-to-containers"
+kind = "course"
+level = "beginner"
+minutes = 15
+access = "free"
+narrow = true
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["container-basics"]
+outcomes = ["Explain what a container is and why teams use them"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/getstarted?p=train&c=tc&z=4"
+method = "search-index"
+supports = "Title and duration, in a Skill Builder listing. The level is from the guide"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Containers Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
