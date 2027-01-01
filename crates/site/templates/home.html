@@ -1,0 +1,46 @@
+{% extends "base.html" %}{% import "macros.html" as m %}
+{% block main %}
+<div class="hero">
+<div>
+<h1>Learn AWS in the right order</h1>
+<p class="lead">Pick a goal. Get the exact courses to take, in sequence, with the reason for each one and a project that proves you learned it.</p>
+<form action="{{ p.base }}/build/" class="needs-js">
+<label for="goal">What do you want to do?</label>
+<select id="goal" name="goal">
+{% for (label, goals) in goals %}<optgroup label="{{ label }}">{% for g in goals %}<option value="{{ g.id }}">{{ g.name }}</option>{% endfor %}</optgroup>{% endfor %}
+</select>
+<button class="primary">Build my path</button>
+</form>
+<p class="no-js"><a class="button primary" href="{{ p.base }}/paths/start-from-zero/">Start from zero</a></p>
+<p class="needs-js">Already work in security, data, robotics or another field? <a href="{{ p.base }}/build/">Start from what you know</a>.</p>
+<p class="fine">Free, with no account and no tracking. Your progress stays in your browser.</p>
+</div>
+<div class="sample">
+<h2>If you have never used AWS</h2>
+<ol class="route">
+{% for (ask, s) in sample %}<li class="step {{ s.kind }}"><p class="ask">{{ ask }}</p>
+<h3>{% if s.href.is_empty() %}{{ s.title }}{% else %}<a href="{{ s.href }}">{{ s.title }}</a>{% endif %}</h3>
+{% if let Some(first) = s.reasons.first() %}<p>{{ first }}</p>{% endif %}
+<p class="meta">{% if !s.time.is_empty() %}<span>{{ s.time }}</span>{% endif %}{% for (slug, label) in s.badges %} <span class="badge {{ slug }}">{{ label }}</span>{% endfor %}</p></li>
+{% endfor %}</ol>
+<p><a href="{{ p.base }}/paths/start-from-zero/">See the whole beginner path</a></p>
+</div>
+</div>
+{% for (label, goals) in main %}
+<section><h2>{{ label }}</h2>
+<ul class="goals">{% for g in goals %}<li><a href="{{ p.base }}/paths/{{ g.id }}/">{{ g.name }}</a><p>{{ g.summary }}</p></li>{% endfor %}</ul></section>
+{% endfor %}
+{% for (label, goals) in more %}
+<section><h2>{{ label }}</h2><p>{% for g in goals %}{% if !loop.first %} · {% endif %}<a href="{{ p.base }}/paths/{{ g.id }}/">{{ g.name }}</a>{% endfor %}</p></section>
+{% endfor %}
+<section><h2>Or go by subject</h2>
+<p>{{ domain_count }} subjects, each with a beginner, intermediate and advanced path. <a href="{{ p.base }}/map/">See how they connect</a>.</p>
+{% for (group, list) in groups %}<h3>{{ group }}</h3><p>{% for d in list %}{% if !loop.first %} · {% endif %}<a href="{{ p.base }}/subjects/{{ d.id }}/">{{ d.name }}</a>{% endfor %}</p>{% endfor %}
+</section>
+<section><h2>What is free, and what is not</h2>
+<dl class="costs">
+<div><dt>Training</dt><dd>Paths use courses confirmed as free unless you choose otherwise. When only a paid course teaches something, we say so and tell you what you would miss.</dd></div>
+<div><dt>Practice</dt><dd>Every project has a way to do it on your own computer or on paper without an AWS bill.</dd></div>
+<div><dt>AWS itself</dt><dd>Creating resources in your own AWS account can cost money, even during a free course. Those steps are marked, so set a budget alert first.</dd></div>
+</dl></section>
+{% endblock %}

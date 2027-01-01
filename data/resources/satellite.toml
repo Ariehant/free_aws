@@ -1,0 +1,129 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-how-aws-ground-station-works"
+title = "How AWS Ground Station works"
+url = "https://docs.aws.amazon.com/ground-station/latest/ug/how-it-works.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Ground Station"]
+skills = ["ground-station"]
+outcomes = ["Follow a contact from schedule to data"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/ground-station/latest/ug/how-it-works.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-sagemaker-geospatial"
+title = "Amazon SageMaker geospatial capabilities"
+url = "https://docs.aws.amazon.com/sagemaker/latest/dg/geospatial.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon SageMaker AI"]
+skills = ["geospatial-ml"]
+verified_on = "2026-12-31"
+status = "deprecated"
+status_note = "Listed by AWS as in maintenance since 30 June 2026. New customers cannot start using it."
+replaced_by = "registry-of-open-data-on-aws"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sagemaker/latest/dg/geospatial.html"
+method = "official-page"
+supports = "Title and link"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/general/latest/gr/maintenance_services.html"
+method = "official-page"
+supports = "Service status, read in the AWS lifecycle tables"
+
+[[resource]]
+id = "docs-use-the-aws-ground-station-digital-twin-feature"
+title = "Use the AWS Ground Station digital twin feature"
+url = "https://docs.aws.amazon.com/ground-station/latest/ug/digital-twin.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Ground Station"]
+skills = ["ground-station"]
+outcomes = ["Test a set-up without a satellite"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/ground-station/latest/ug/digital-twin.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-ground-station"
+title = "What is AWS Ground Station?"
+url = "https://docs.aws.amazon.com/ground-station/latest/ug/what-is.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Ground Station"]
+skills = ["ground-station"]
+outcomes = ["Describe a satellite contact from scheduling to data delivery"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/ground-station/latest/ug/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "revolutionizing-earth-observation-with-geospatial-foundation-models-on-aws"
+title = "Revolutionizing earth observation with geospatial foundation models on AWS"
+url = "https://aws.amazon.com/blogs/machine-learning/revolutionizing-earth-observation-with-geospatial-foundation-models-on-aws/"
+kind = "documentation"
+level = "advanced"
+access = "free"
+own_account = true
+services = ["Amazon SageMaker AI"]
+skills = ["geospatial-ml"]
+outcomes = ["Apply a pretrained model to satellite imagery"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/machine-learning/revolutionizing-earth-observation-with-geospatial-foundation-models-on-aws/"
+method = "search-index"
+supports = "Title, link and public access, from the indexed copy of the page"
+
+[[resource]]
+id = "sentinel-2-on-the-registry-of-open-data-on-aws"
+title = "Sentinel-2 on the Registry of Open Data on AWS"
+url = "https://aws.amazon.com/public-datasets/sentinel-2/"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon S3"]
+skills = ["open-earth-data", "earth-observation-basics"]
+outcomes = ["List and read satellite scenes without an AWS account"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/public-datasets/sentinel-2/"
+method = "search-index"
+supports = "Title, link and public access, from the indexed copy of the page"
+
+[[resource]]
+id = "aws-ground-station-getting-started"
+title = "AWS Ground Station Getting Started"
+url = "https://skillbuilder.aws/learn/VCN4T9TDEQ/aws-ground-station-getting-started/EMV13RPETT"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS Ground Station"]
+skills = ["ground-station"]
+outcomes = ["Explain what a ground station service does and when it beats owning an antenna", "Describe the steps from booking a contact to receiving data"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/VCN4T9TDEQ/aws-ground-station-getting-started/EMV13RPETT"
+method = "search-index"
+supports = "Title, level, duration and free access"

@@ -1,0 +1,95 @@
+schema_version = 1
+
+[domain]
+id = "microsoft-on-aws"
+name = "Microsoft on AWS"
+order = 56
+group = "Enterprise systems"
+family = "enterprise-workloads"
+summary = "Running Windows, SQL Server and .NET on AWS."
+aws_categories = ["Windows on AWS", "Microsoft Workloads"]
+keywords = ["windows", "microsoft", "sql server", "active directory", "dotnet", "powershell", "fsx for windows", "license manager"]
+
+[[skill]]
+id = "enterprise-concepts"
+name = "Enterprise workload concepts"
+area = "Concepts"
+level = "beginner"
+summary = "Licensing, support and dependencies that shape large systems."
+check = "list the licensing and support questions to ask before moving a system"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "windows-workloads"
+name = "Microsoft workloads"
+area = "Microsoft"
+level = "intermediate"
+summary = "Windows Server, Active Directory and SQL Server on AWS."
+check = "join a server to a directory and choose where SQL Server should run"
+requires = ["enterprise-concepts", "ec2-basics", "vpc-basics"]
+
+[[skill]]
+id = "sql-server-on-aws"
+name = "SQL Server on AWS"
+area = "Databases"
+level = "intermediate"
+summary = "Choosing between a managed database and your own server, and what each does to the licence."
+check = "choose where a SQL Server database should run and cost both options"
+requires = ["enterprise-concepts", "relational-rds"]
+
+[[skill]]
+id = "microsoft-architecture"
+name = "Microsoft systems by design"
+area = "Design"
+level = "advanced"
+summary = "Availability, licence cost and an exit from old .NET, planned together."
+check = "design a Microsoft system that survives losing a zone and costs less to license"
+requires = ["windows-workloads", "sql-server-on-aws", "high-availability"]
+
+[[project]]
+id = "licence-map"
+title = "Licence and dependency map"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["enterprise-concepts"]
+brief = "Map the licences, support contracts and dependencies of a fictional finance system."
+criteria = [
+  "Every component has an owner and a licence position",
+  "Hidden dependencies are listed",
+  "Three questions for the vendor are written",
+]
+artifacts = ["Dependency map"]
+free_option = "A paper exercise."
+
+[[project]]
+id = "directory-lab"
+title = "Directory-joined application"
+level = "intermediate"
+hours = 10
+cost = "billable"
+skills = ["windows-workloads"]
+brief = "Run a Windows application that signs users in with a directory."
+criteria = [
+  "Access follows group membership",
+  "Administration needs no public port",
+  "Licence costs are separated",
+]
+artifacts = ["Set-up guide", "Cost breakdown"]
+free_option = "Use evaluation editions in local virtual machines."
+
+[[project]]
+id = "sql-server-two-ways"
+title = "SQL Server, two ways"
+level = "advanced"
+hours = 12
+cost = "local"
+skills = ["microsoft-architecture"]
+brief = "Design the same database as a managed service and on your own servers, then recommend one."
+criteria = [
+  "Licence, running and staff costs are separate",
+  "Failure of a zone is walked through for both",
+  "The recommendation says what would change it",
+]
+artifacts = ["Comparison", "Two diagrams", "Recommendation"]
+free_option = "A design exercise using public prices."

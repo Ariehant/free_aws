@@ -1,0 +1,97 @@
+schema_version = 1
+
+[domain]
+id = "data-compliance"
+name = "Data protection and compliance"
+order = 23
+group = "Protect"
+family = "security"
+summary = "Protecting sensitive data and showing an auditor that you do."
+aws_categories = ["Data Protection", "Compliance"]
+keywords = ["kms", "encryption", "macie", "compliance", "artifact", "privacy", "sensitive data", "secrets manager", "certificate manager", "audit evidence", "gdpr", "pci"]
+notice = "AWS Audit Manager no longer takes new customers. Paths here use AWS Config and AWS Artifact."
+
+[[skill]]
+id = "shared-responsibility"
+name = "Shared responsibility"
+area = "Concepts"
+level = "beginner"
+summary = "What AWS secures and what stays your job."
+check = "say who is responsible for patching, data and access for three services"
+requires = ["cloud-concepts"]
+
+[[skill]]
+id = "data-protection"
+name = "Data protection"
+area = "Data"
+level = "intermediate"
+summary = "Encryption keys, secrets and classifying sensitive data."
+check = "encrypt data with a managed key and rotate a secret"
+requires = ["iam-basics", "s3-basics"]
+
+[[skill]]
+id = "sensitive-data"
+name = "Finding sensitive data"
+area = "Data"
+level = "intermediate"
+summary = "Discovering personal data in storage and deciding who may keep it."
+check = "find personal data in a bucket and act on what you find"
+requires = ["data-protection"]
+
+[[skill]]
+id = "compliance-evidence"
+name = "Evidence for an audit"
+area = "Compliance"
+level = "advanced"
+summary = "Turning rules into automatic checks and keeping proof that they pass."
+check = "show an auditor evidence for a control without a manual hunt"
+requires = ["data-protection", "audit-config"]
+recommends = ["sensitive-data"]
+
+[[project]]
+id = "who-does-what"
+title = "Who protects what?"
+level = "beginner"
+hours = 3
+cost = "local"
+skills = ["shared-responsibility"]
+brief = "For one small application, write down which protections AWS provides and which are yours."
+criteria = [
+  "Covers at least four services",
+  "Every duty of yours has an owner",
+  "One common misunderstanding is corrected",
+]
+artifacts = ["Responsibility table", "One-page summary"]
+free_option = "A paper exercise."
+
+[[project]]
+id = "secrets-and-keys"
+title = "Protect a small application"
+level = "intermediate"
+hours = 10
+cost = "low-cost"
+skills = ["data-protection", "network-protection"]
+brief = "Add encryption, secret rotation and a web firewall to an application you already have."
+criteria = [
+  "No secret appears in code or logs",
+  "Rotation happens without downtime",
+  "A blocked attack is shown in the logs",
+]
+artifacts = ["Before-and-after security review", "Infrastructure as code"]
+free_option = "Use an open-source secrets manager and a local web firewall."
+
+[[project]]
+id = "evidence-pack"
+title = "Evidence pack for one rule set"
+level = "advanced"
+hours = 14
+cost = "low-cost"
+skills = ["compliance-evidence"]
+brief = "Pick a public rule set, automate the checks you can and collect the proof."
+criteria = [
+  "Each rule links to a check or to a named person",
+  "A failing check appears in the evidence, not hidden",
+  "Someone else can rebuild the pack",
+]
+artifacts = ["Control table", "Checks as code", "Evidence folder"]
+free_option = "Run open-source policy checks on templates; no account is needed."

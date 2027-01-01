@@ -1,0 +1,158 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-architecting-for-hipaa-security-and-compliance-on-aws"
+title = "Architecting for HIPAA Security and Compliance on AWS"
+url = "https://docs.aws.amazon.com/whitepapers/latest/architecting-hipaa-security-and-compliance-on-aws/architecting-hipaa-security-and-compliance-on-aws.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["health-compliance"]
+outcomes = ["List the controls US health data needs, and who provides them"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/whitepapers/latest/architecting-hipaa-security-and-compliance-on-aws/architecting-hipaa-security-and-compliance-on-aws.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-aws-healthimaging"
+title = "Getting started with AWS HealthImaging"
+url = "https://docs.aws.amazon.com/healthimaging/latest/devguide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS HealthImaging"]
+skills = ["medical-imaging"]
+outcomes = ["Import a first image set"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/healthimaging/latest/devguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-aws-healthlake"
+title = "Getting started with AWS HealthLake"
+url = "https://docs.aws.amazon.com/healthlake/latest/devguide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS HealthLake"]
+skills = ["health-data-standards"]
+outcomes = ["Create a store and load sample records"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/healthlake/latest/devguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-healthcare-industry-lens"
+title = "Healthcare Industry Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/healthcare-industry-lens/healthcare-industry-lens.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["health-compliance", "health-analytics"]
+outcomes = ["Review a health system for safety and privacy"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/healthcare-industry-lens/healthcare-industry-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-integrating-aws-healthlake-with-amazon-athena"
+title = "Integrating AWS HealthLake with Amazon Athena"
+url = "https://docs.aws.amazon.com/healthlake/latest/devguide/integrating-athena.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+own_account = true
+services = ["AWS HealthLake", "Amazon Athena"]
+skills = ["health-analytics"]
+outcomes = ["Query health records with SQL"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/healthlake/latest/devguide/integrating-athena.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-healthimaging"
+title = "What is AWS HealthImaging?"
+url = "https://docs.aws.amazon.com/healthimaging/latest/devguide/what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS HealthImaging"]
+skills = ["medical-imaging"]
+outcomes = ["Describe how medical images are stored"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/healthimaging/latest/devguide/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-healthlake"
+title = "What is AWS HealthLake?"
+url = "https://docs.aws.amazon.com/healthlake/latest/devguide/what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS HealthLake"]
+skills = ["health-data-standards"]
+outcomes = ["Explain FHIR and why a common format helps"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/healthlake/latest/devguide/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-amazon-connect-health"
+title = "Introduction to Amazon Connect Health"
+url = "https://skillbuilder.aws/learn/J28AJNSFZ2/introduction-to-amazon-connect-health/GQBRWZMARX"
+kind = "course"
+level = "beginner"
+minutes = 45
+access = "free"
+services = ["Amazon Connect Health"]
+skills = ["clinical-workflows"]
+outcomes = ["Describe where AI can help with visit notes, coding and patient contact"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/J28AJNSFZ2/introduction-to-amazon-connect-health/GQBRWZMARX"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "amazon-healthlake-getting-started"
+title = "Amazon HealthLake Getting Started"
+url = "https://skillbuilder.aws/search?searchText=amazon-healthlake-getting-started"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS HealthLake"]
+skills = ["health-data-standards"]
+outcomes = ["Store and query health records in the FHIR format"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-security-lake-getting-started"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. Access is not shown"

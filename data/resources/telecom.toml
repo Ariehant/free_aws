@@ -1,0 +1,186 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-aws-tnb-concepts"
+title = "AWS TNB concepts"
+url = "https://docs.aws.amazon.com/tnb/latest/ug/tnb-concepts.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Telco Network Builder"]
+skills = ["network-functions"]
+outcomes = ["Read a network template"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/tnb/latest/ug/tnb-concepts.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-continuous-integration-and-continuous-delivery-for-5g-networks-on-aws"
+title = "Continuous Integration and Continuous Delivery for 5G Networks on AWS"
+url = "https://docs.aws.amazon.com/whitepapers/latest/cicd_for_5g_networks_on_aws/cicd_for_5g_networks_on_aws.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["telecom-delivery"]
+outcomes = ["Plan testing and release for network software"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/whitepapers/latest/cicd_for_5g_networks_on_aws/cicd_for_5g_networks_on_aws.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-aws-wavelength"
+title = "Get started with AWS Wavelength"
+url = "https://docs.aws.amazon.com/wavelength/latest/developerguide/get-started-wavelength.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Wavelength"]
+skills = ["telecom-edge"]
+outcomes = ["Start a server at the network edge"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wavelength/latest/developerguide/get-started-wavelength.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-telco-lens"
+title = "Telco Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/telco-lens/telco-lens.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["telecom-concepts"]
+outcomes = ["See what makes telecom systems different"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/telco-lens/telco-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-telco-lens-definitions"
+title = "Telco Lens: Definitions"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/telco-lens/definitions.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["telecom-concepts"]
+outcomes = ["Look up the parts of a mobile network"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/telco-lens/definitions.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-telco-lens-scenarios"
+title = "Telco Lens: Scenarios"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/telco-lens/scenarios.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["network-functions"]
+outcomes = ["Study reference designs for a 5G core and voice"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/telco-lens/scenarios.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-local-zones"
+title = "What is AWS Local Zones?"
+url = "https://docs.aws.amazon.com/local-zones/latest/ug/what-is-aws-local-zones.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Local Zones"]
+skills = ["telecom-edge"]
+outcomes = ["Describe computing close to a city"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/local-zones/latest/ug/what-is-aws-local-zones.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-outposts"
+title = "What is AWS Outposts?"
+url = "https://docs.aws.amazon.com/outposts/latest/userguide/what-is-outposts.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Outposts"]
+skills = ["telecom-edge", "data-residency"]
+outcomes = ["Describe AWS hardware in your own building"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/outposts/latest/userguide/what-is-outposts.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-telco-network-builder"
+title = "What is AWS Telco Network Builder?"
+url = "https://docs.aws.amazon.com/tnb/latest/ug/what-is-tnb.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Telco Network Builder"]
+skills = ["network-functions"]
+outcomes = ["Describe deploying a network from templates"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/tnb/latest/ug/what-is-tnb.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-wavelength"
+title = "What is AWS Wavelength?"
+url = "https://docs.aws.amazon.com/wavelength/latest/developerguide/what-is-wavelength.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Wavelength"]
+skills = ["telecom-edge"]
+outcomes = ["Describe computing inside a mobile network"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wavelength/latest/developerguide/what-is-wavelength.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-aws-local-zones"
+title = "Introduction to AWS Local Zones"
+url = "https://skillbuilder.aws/learn/6MN63XU1T3"
+kind = "course"
+level = "beginner"
+minutes = 45
+access = "free"
+services = ["AWS Local Zones"]
+skills = ["telecom-edge"]
+outcomes = ["Say when a Local Zone is a better fit than a Region"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/6MN63XU1T3"
+method = "search-index"
+supports = "Title, level, duration and free access"

@@ -1,0 +1,335 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-rds-for-mariadb-getting-started"
+title = "Amazon RDS for MariaDB Getting Started"
+url = "https://skillbuilder.aws/learn/DAFQM637NV/amazon-rds-for-mariadb-getting-started/N2Z47FGXSE"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon RDS"]
+skills = ["relational-rds"]
+outcomes = ["Create and connect to a managed relational database"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/DAFQM637NV/amazon-rds-for-mariadb-getting-started/N2Z47FGXSE"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-best-practices-with-amazon-aurora"
+title = "Best practices with Amazon Aurora"
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.BestPractices.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Aurora"]
+skills = ["aurora-operations"]
+outcomes = ["Plan failover, connections and monitoring for Aurora"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.BestPractices.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-choosing-an-aws-database-service"
+title = "Choosing an AWS database service"
+url = "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/databases-on-aws-how-to-choose.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["Amazon RDS", "Amazon DynamoDB"]
+skills = ["database-choice", "purpose-built-databases"]
+outcomes = ["Shortlist a database from data shape, scale and query needs"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/databases-on-aws-how-to-choose.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-rds"
+title = "Getting started with Amazon RDS"
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_GettingStarted.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon RDS"]
+skills = ["relational-rds"]
+outcomes = ["Create a database, connect to it and delete it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_GettingStarted.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-dynamodb"
+title = "Getting started with DynamoDB"
+url = "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon DynamoDB"]
+skills = ["dynamodb-basics"]
+outcomes = ["Create a table, then write, read and query items"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-nosql-design-for-dynamodb"
+title = "NoSQL design for DynamoDB"
+url = "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-general-nosql-design.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon DynamoDB"]
+skills = ["dynamodb-modeling"]
+outcomes = ["Design keys and indexes from access patterns"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-general-nosql-design.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-aurora"
+title = "What is Amazon Aurora?"
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Aurora"]
+skills = ["aurora-operations"]
+outcomes = ["Explain how Aurora separates compute from storage"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-building-with-aws-databases"
+title = "Introduction to Building with AWS Databases"
+url = "https://skillbuilder.aws/learn/HYKKWEN9ZS/introduction-to-building-with-aws-databases/V7RVH2KY91"
+kind = "course"
+level = "beginner"
+minutes = 180
+access = "free"
+services = ["Amazon RDS", "Amazon DynamoDB", "Amazon Aurora"]
+skills = ["database-choice", "purpose-built-databases"]
+outcomes = ["Match common data problems to a database type"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/HYKKWEN9ZS/introduction-to-building-with-aws-databases/V7RVH2KY91"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "fundamentals-of-amazon-rds-for-postgresql"
+title = "Fundamentals of Amazon RDS for PostgreSQL"
+url = "https://skillbuilder.aws/learn/AK479CRG5K/fundamentals-of-amazon-rds-for-postgresql/FB4ZR9N2DU"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "free"
+services = ["Amazon RDS"]
+skills = ["relational-rds"]
+outcomes = ["Run a managed PostgreSQL database and plan its backups and failover"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/AK479CRG5K/fundamentals-of-amazon-rds-for-postgresql/FB4ZR9N2DU"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "postgresql-aurora-rds-advanced-knowledge-badge-readiness-path"
+title = "PostgreSQL for Amazon Aurora and Amazon RDS: Advanced Concepts Knowledge Badge Readiness Path"
+url = "https://skillbuilder.aws/learning-plan/VZ3TF49CG6/postgresql-for-amazon-aurora-and-amazon-rds--advanced-concepts-knowledge-badge-readiness-path/5U9VV8BN4M"
+kind = "learning-plan"
+level = "advanced"
+minutes = 1215
+access = "unverified"
+awards = "badge"
+services = ["Amazon Aurora", "Amazon RDS"]
+skills = ["aurora-operations"]
+outcomes = ["Tune queries, indexes and replication", "Plan upgrades without downtime and a database that spans Regions"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learning-plan/VZ3TF49CG6/postgresql-for-amazon-aurora-and-amazon-rds--advanced-concepts-knowledge-badge-readiness-path/5U9VV8BN4M"
+method = "search-index"
+supports = "Title, level and duration. Access is not stated"
+
+[[resource]]
+id = "amazon-aurora-mysql-and-amazon-rds-mysql"
+title = "Amazon Aurora MySQL and Amazon RDS MySQL"
+url = "https://skillbuilder.aws/learn/UNAUKTYU63/amazon-aurora-mysql-and-amazon-rds-mysql/52NG9RBG8J"
+kind = "course"
+level = "intermediate"
+minutes = 480
+access = "free"
+services = ["Amazon Aurora", "Amazon RDS"]
+skills = ["relational-rds", "aurora-operations"]
+outcomes = ["Run, secure, back up and scale a managed MySQL database", "Plan a move from an existing MySQL server"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/UNAUKTYU63/amazon-aurora-mysql-and-amazon-rds-mysql/52NG9RBG8J"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "amazon-dynamodb-for-serverless-architectures"
+title = "Amazon DynamoDB for Serverless Architectures"
+url = "https://skillbuilder.aws/learn/SY1Y83VKTB/amazon-dynamodb-for-serverless-architectures/K9NM3PHH3S"
+kind = "course"
+level = "beginner"
+minutes = 120
+access = "free"
+status_note = "The page copy we checked is from mid-2025, so confirm the course is still offered."
+services = ["Amazon DynamoDB"]
+skills = ["dynamodb-basics"]
+outcomes = ["Create a table and read and write items from an application"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/SY1Y83VKTB/amazon-dynamodb-for-serverless-architectures/K9NM3PHH3S"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "amazon-elasticache-getting-started"
+title = "Amazon ElastiCache Getting Started"
+url = "https://skillbuilder.aws/learn/VMCPPHEYC7/amazon-elasticache-getting-started/3BV31EPDWC"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+status_note = "The page copy we checked is from early 2025, so confirm the course is still offered."
+services = ["Amazon ElastiCache"]
+narrow = true
+skills = ["purpose-built-databases"]
+outcomes = ["Explain what a cache speeds up and what it costs"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/VMCPPHEYC7/amazon-elasticache-getting-started/3BV31EPDWC"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "implement-lexical-search-using-amazon-opensearch-service"
+title = "Implement Lexical Search Using Amazon OpenSearch Service"
+url = "https://skillbuilder.aws/search?searchText=implement-lexical-search-using-amazon-opensearch-service"
+kind = "course"
+level = "intermediate"
+minutes = 120
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon OpenSearch Service"]
+narrow = true
+skills = ["purpose-built-databases"]
+outcomes = ["Write keyword searches that return the most useful results first"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=getting-started-with-amazon-opensearch-service"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the OpenSearch Ramp-Up Guide (February 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "build-with-amazon-neptune"
+title = "Build with Amazon Neptune"
+url = "https://skillbuilder.aws/search?searchText=build-with-amazon-neptune"
+kind = "course"
+level = "intermediate"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Neptune"]
+narrow = true
+skills = ["purpose-built-databases"]
+outcomes = ["Create a graph database, connect to it and watch it run"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=lab-data-modeling-for-amazon-neptune"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Databases Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "data-modeling-for-amazon-neptune"
+title = "Data Modeling for Amazon Neptune"
+url = "https://skillbuilder.aws/search?searchText=data-modeling-for-amazon-neptune"
+kind = "course"
+level = "intermediate"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Neptune"]
+narrow = true
+skills = ["purpose-built-databases"]
+outcomes = ["Turn questions about relationships into a graph model"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=lab-data-modeling-for-amazon-neptune"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Databases Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "data-modeling-for-amazon-elasticache-for-redis"
+title = "Data Modeling for Amazon ElastiCache for Redis"
+url = "https://skillbuilder.aws/search?searchText=data-modeling-for-amazon-elasticache-for-redis"
+kind = "course"
+level = "intermediate"
+minutes = 45
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon ElastiCache"]
+narrow = true
+skills = ["purpose-built-databases"]
+outcomes = ["Choose keys and data types for a cache"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=getting-started-with-amazon-elasticache"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Databases Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"

@@ -1,0 +1,96 @@
+schema_version = 1
+
+[domain]
+id = "telecom"
+name = "Telecommunications"
+order = 65
+group = "Research and industry"
+summary = "Running mobile and voice networks on cloud infrastructure."
+aws_categories = ["Telecommunications", "Telecom"]
+keywords = ["telecom", "telecommunications", "5g", "telco", "wavelength", "network function", "mobile network", "carrier", "ims", "telco network builder"]
+notice = "AWS Private 5G has closed."
+
+[[skill]]
+id = "telecom-concepts"
+name = "Telecom networks in the cloud"
+area = "Concepts"
+level = "beginner"
+summary = "The parts of a mobile network, and which of them can run in the cloud."
+check = "name the main parts of a 5G network and say which can move"
+requires = ["aws-global-infrastructure", "aws-core-services"]
+
+[[skill]]
+id = "telecom-edge"
+name = "Computing close to the caller"
+area = "Edge"
+level = "intermediate"
+summary = "Wavelength, Local Zones and Outposts, and when distance matters."
+check = "choose where to run a service that must answer in ten milliseconds"
+requires = ["telecom-concepts", "vpc-basics", "ec2-basics"]
+
+[[skill]]
+id = "network-functions"
+name = "Network functions on AWS"
+area = "Core"
+level = "advanced"
+summary = "Deploying a 5G core from templates and keeping it available."
+check = "describe a network service as a template and explain each part"
+requires = ["telecom-edge", "eks-basics", "vpc-design"]
+
+[[skill]]
+id = "telecom-delivery"
+name = "Safe changes to live networks"
+area = "Operations"
+level = "advanced"
+summary = "Testing and releasing network software without dropping calls."
+check = "plan a release for a network function with a way back"
+requires = ["telecom-concepts", "ci-cd"]
+recommends = ["network-functions"]
+
+[[project]]
+id = "call-path"
+title = "What happens when you make a call?"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["telecom-concepts"]
+brief = "Draw the path of a call or a message and mark what could run in the cloud."
+criteria = [
+  "Each part has a one-line job",
+  "Delay is estimated for each hop",
+  "One part that should stay on site is argued",
+]
+artifacts = ["Diagram", "Short explanation"]
+free_option = "A paper exercise using public standards summaries."
+
+[[project]]
+id = "distance-and-delay"
+title = "Measure distance and delay"
+level = "intermediate"
+hours = 8
+cost = "low-cost"
+skills = ["telecom-edge"]
+brief = "Measure how delay changes with distance and decide whether an edge location is worth its price."
+criteria = [
+  "Results show the spread, not only the average",
+  "Network and processing time are separate",
+  "The decision has a price attached",
+]
+artifacts = ["Measurements", "Decision note"]
+free_option = "Public test endpoints for AWS Regions can be measured without an account."
+
+[[project]]
+id = "core-release"
+title = "Release plan for a 5G core"
+level = "advanced"
+hours = 16
+cost = "local"
+skills = ["network-functions", "telecom-delivery"]
+brief = "Run an open-source 5G core in containers and release a new version without losing a session."
+criteria = [
+  "Sessions are counted before and after",
+  "A bad version is rolled back automatically",
+  "The template describes the whole network",
+]
+artifacts = ["Templates", "Release pipeline", "Test report"]
+free_option = "Open-source 5G cores and phone simulators run on one computer."

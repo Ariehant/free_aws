@@ -1,0 +1,181 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-billing-and-cost-management"
+title = "AWS Billing and Cost Management"
+url = "https://skillbuilder.aws/learn/J59SS92GUN/aws-billing-and-cost-management/25JXE6WYAY"
+kind = "course"
+level = "beginner"
+minutes = 12
+access = "free"
+services = ["AWS Billing"]
+skills = ["billing-basics", "cost-visibility"]
+outcomes = ["Find where charges come from"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "cloud-financial-management-finops-fundamentals-strategies-part-1"
+title = "Cloud Financial Management: FinOps Fundamentals, Strategies Part 1"
+url = "https://skillbuilder.aws/learn/YZYAV9M2UB/cloud-financial-management-finops-fundamentals--strategies-part-1/JG1XFPZQG1"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS Budgets", "AWS Cost Explorer"]
+skills = ["finops", "cost-visibility"]
+outcomes = ["Explain how teams plan, track and own cloud spend"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/YZYAV9M2UB/cloud-financial-management-finops-fundamentals--strategies-part-1/JG1XFPZQG1"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "cost-optimization-solutions-for-finops-part-2"
+title = "Cost Optimization Solutions for FinOps, Part 2"
+url = "https://skillbuilder.aws/learn/W81TN3CFDG/cost-optimization-solutions-for-finops-part-2/DMAFBDHA1B"
+kind = "course"
+level = "intermediate"
+minutes = 60
+access = "free"
+services = ["AWS Compute Optimizer"]
+skills = ["cost-optimization", "finops"]
+outcomes = ["Choose between right-sizing, commitments and serverless"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/W81TN3CFDG/cost-optimization-solutions-for-finops-part-2/DMAFBDHA1B"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-analyzing-your-costs-and-usage-with-aws-cost-explorer"
+title = "Analyzing your costs and usage with AWS Cost Explorer"
+url = "https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Cost Explorer"]
+skills = ["cost-visibility"]
+outcomes = ["Break a bill down by service, account and tag"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-cost-optimization-pillar"
+title = "Cost optimization pillar"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["cost-optimization"]
+outcomes = ["Look for waste using the cost pillar's questions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-creating-a-budget"
+title = "Creating a budget (AWS Cost Management)"
+url = "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-create.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+own_account = true
+services = ["AWS Budgets"]
+skills = ["billing-basics"]
+outcomes = ["Create a budget alert before running anything billable"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-create.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-explore-aws-services-with-aws-free-tier"
+title = "Explore AWS services with AWS Free Tier"
+url = "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["AWS Free Tier"]
+skills = ["billing-basics"]
+outcomes = ["Tell which services are covered by the Free Tier and when charges start"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-organizing-and-tracking-costs-using-aws-cost-allocation-tags"
+title = "Organizing and tracking costs using AWS cost allocation tags"
+url = "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-alloc-tags.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Billing"]
+skills = ["cost-visibility"]
+outcomes = ["Attribute cost to a project with tags"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-alloc-tags.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "deep-dive-amazon-elastic-block-store-amazon-ebs-cost-optimization"
+title = "Deep Dive: Amazon Elastic Block Store (Amazon EBS) Cost Optimization"
+url = "https://skillbuilder.aws/learn/MT9WAKPXC7/deep-dive-amazon-elastic-block-store-amazon-ebs-cost-optimization/Q59UH61XUW"
+kind = "course"
+level = "advanced"
+minutes = 30
+access = "free"
+services = ["Amazon EBS"]
+skills = ["cost-optimization", "storage-architecture"]
+outcomes = ["Find oversized, unattached and outdated volumes and estimate the saving"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/MT9WAKPXC7/deep-dive-amazon-elastic-block-store-amazon-ebs-cost-optimization/Q59UH61XUW"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "cloud-financial-management-finops-fundamentals-strategies-part-2"
+title = "Cloud Financial Management: FinOps Fundamentals & Strategies (Part 2)"
+url = "https://skillbuilder.aws/learn/RE6C7ZPAHN/cloud-financial-management-finops-fundamentals--strategies-part-2/X59U3HSU75"
+kind = "course"
+level = "intermediate"
+minutes = 60
+access = "free"
+services = ["AWS Compute Optimizer", "AWS Cost Explorer"]
+skills = ["cost-optimization", "finops"]
+outcomes = ["Choose between Savings Plans, Reserved Instances and Spot", "Allocate cost with tags and track a unit cost"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/RE6C7ZPAHN/cloud-financial-management-finops-fundamentals--strategies-part-2/X59U3HSU75"
+method = "search-index"
+supports = "Title, level, duration and free access"

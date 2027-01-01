@@ -1,0 +1,135 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-elastic-fabric-adapter-for-ai-ml-and-hpc-workloads-on-amazon-ec2"
+title = "Elastic Fabric Adapter for AI/ML and HPC workloads on Amazon EC2"
+url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/efa.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Elastic Fabric Adapter"]
+skills = ["hpc-performance"]
+outcomes = ["Know when a faster network interface matters"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/efa.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-aws-batch-on-fargate"
+title = "Getting started with AWS Batch on Fargate"
+url = "https://docs.aws.amazon.com/batch/latest/userguide/getting-started-fargate.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Batch"]
+skills = ["aws-batch"]
+outcomes = ["Submit a container job and read its result"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/batch/latest/userguide/getting-started-fargate.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-high-performance-computing-lens"
+title = "High Performance Computing Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/high-performance-computing-lens/high-performance-computing-lens.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["hpc-concepts", "hpc-performance"]
+outcomes = ["Tell loosely and tightly coupled jobs apart"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/high-performance-computing-lens/high-performance-computing-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-running-your-first-job-on-aws-parallelcluster"
+title = "Running your first job on AWS ParallelCluster"
+url = "https://docs.aws.amazon.com/parallelcluster/latest/ug/tutorials-running-your-first-job-on-version-3.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS ParallelCluster"]
+skills = ["parallelcluster"]
+outcomes = ["Create a cluster, run a job and delete the cluster"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/parallelcluster/latest/ug/tutorials-running-your-first-job-on-version-3.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-fsx-for-lustre"
+title = "What is Amazon FSx for Lustre?"
+url = "https://docs.aws.amazon.com/fsx/latest/LustreGuide/what-is.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon FSx for Lustre"]
+skills = ["hpc-performance"]
+outcomes = ["Match a parallel file system to a job's data pattern"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/fsx/latest/LustreGuide/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "amazon-fsx-for-lustre-primer"
+title = "Amazon FSx for Lustre Primer"
+url = "https://skillbuilder.aws/search?searchText=amazon-fsx-for-lustre-primer"
+kind = "course"
+level = "intermediate"
+minutes = 100
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon FSx for Lustre"]
+skills = ["hpc-performance"]
+outcomes = ["Say what a parallel file system does for a large job", "Set one up in front of stored data"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-fsx-for-lustre-primer"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. The guide says 1 hour"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "introduction-to-aws-batch"
+title = "Introduction to AWS Batch"
+url = "https://skillbuilder.aws/search?searchText=introduction-to-aws-batch"
+kind = "course"
+level = "beginner"
+minutes = 15
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Batch"]
+skills = ["aws-batch"]
+outcomes = ["Explain queues, job definitions and compute environments"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=introduction-to-robotics-on-aws"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Life Sciences Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"

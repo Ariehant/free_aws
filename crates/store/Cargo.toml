@@ -1,0 +1,16 @@
+[package]
+name = "store"
+description = "Reads and writes the TOML catalog on disk"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+pathway-core.workspace = true
+serde.workspace = true
+toml = "=1.2.3"

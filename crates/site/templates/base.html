@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-base="{{ p.base }}" data-assets="{{ p.assets }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{{ p.csp }}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>{% if p.nav == "home" %}Stepwise: learn AWS in the right order{% else %}{{ p.title }} | Stepwise{% endif %}</title>
+<meta name="description" content="{{ p.description }}">
+<link rel="icon" href="{{ p.assets }}/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="{{ p.assets }}/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ p.assets }}/style.css">
+<script src="{{ p.assets }}/theme.js"></script>
+<script type="module" src="{{ p.assets }}/{{ p.script }}"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="{{ p.base }}/"><img src="{{ p.assets }}/favicon.svg" alt="" width="27" height="27">Stepwise</a>
+<nav aria-label="Main"><ul>
+{%- for (slug, label) in p.menu() %}
+<li><a href="{{ p.base }}/{{ slug }}/"{% if p.nav == *slug %} aria-current="page"{% endif %}>{{ label }}</a></li>
+{%- endfor %}
+</ul></nav>
+<button type="button" class="quiet needs-js" id="theme">Light / dark</button>
+</div></header>
+<main id="main" class="wrap">
+{% block main %}{% endblock %}
+</main>
+<footer><div class="wrap">
+<p>Stepwise is an independent, open-source guide. It is not affiliated with or endorsed by Amazon Web Services, and finishing a path here is not an AWS certification. Courses open on AWS's own sites. AWS is a trademark of Amazon.com, Inc. or its affiliates.</p>
+<nav aria-label="Footer"><a href="{{ p.base }}/about/">How this works</a><a href="{{ p.base }}/coverage/">Catalog coverage</a><a href="{{ p.repo }}">Source code</a></nav>
+</div></footer>
+</body>
+</html>

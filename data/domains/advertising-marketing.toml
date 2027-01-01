@@ -1,0 +1,104 @@
+schema_version = 1
+
+[domain]
+id = "advertising-marketing"
+name = "Advertising and marketing"
+order = 67
+group = "Research and industry"
+summary = "Reaching people, measuring it and respecting their privacy."
+aws_categories = ["Advertising & Marketing", "Advertising and Marketing", "Marketing"]
+keywords = ["advertising", "marketing", "ad tech", "clean rooms", "entity resolution", "personalize", "simple email service", "ses", "real-time bidding", "campaign", "audience", "recommendations", "rtb"]
+notice = "Amazon Pinpoint has closed. Paths here use Amazon SES and AWS End User Messaging."
+
+[[skill]]
+id = "marketing-messages"
+name = "Reaching customers"
+area = "Messaging"
+level = "beginner"
+summary = "Email and messaging that people asked for and that arrives."
+check = "send a message people agreed to receive and keep it out of the spam folder"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "customer-matching"
+name = "Matching customer records"
+area = "Data"
+level = "intermediate"
+summary = "Joining records about the same person without wrong matches."
+check = "match two customer lists and measure how many matches are wrong"
+requires = ["marketing-messages", "analytics-concepts", "s3-basics"]
+
+[[skill]]
+id = "recommendations"
+name = "Recommendations"
+area = "Personalisation"
+level = "intermediate"
+summary = "Suggesting products or content from behaviour with Amazon Personalize."
+check = "build recommendations and test them against showing the most popular items"
+requires = ["ai-services", "s3-basics", "iam-basics"]
+
+[[skill]]
+id = "privacy-collaboration"
+name = "Measuring together, privately"
+area = "Privacy"
+level = "advanced"
+summary = "Comparing audiences with a partner in AWS Clean Rooms without handing over data."
+check = "answer a question with a partner without either side seeing raw records"
+requires = ["customer-matching", "athena-sql", "iam-policies"]
+
+[[skill]]
+id = "ad-bidding"
+name = "Real-time bidding"
+area = "Advertising"
+level = "advanced"
+summary = "Answering an advertising auction in milliseconds at a cost that makes sense."
+check = "explain an advertising auction and design a bidder that answers in time"
+requires = ["marketing-messages", "load-balancing", "dynamodb-basics"]
+
+[[project]]
+id = "welcome-message"
+title = "A welcome message worth opening"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["marketing-messages"]
+brief = "Write and test a three-message welcome series for people who signed up."
+criteria = [
+  "Leaving takes one step",
+  "It reads well with images off",
+  "One measure of success is chosen before sending",
+]
+artifacts = ["Message texts", "Consent record", "Test plan"]
+free_option = "Use a local mail catcher; nothing is sent to real people."
+
+[[project]]
+id = "same-person"
+title = "Is this the same person?"
+level = "intermediate"
+hours = 10
+cost = "local"
+skills = ["customer-matching"]
+brief = "Match two made-up customer lists and count both kinds of mistake."
+criteria = [
+  "Wrong matches and missed matches are counted separately",
+  "Hard cases go to a person",
+  "The rules can be explained to a customer",
+]
+artifacts = ["Matching code", "Error table", "Explanation"]
+free_option = "Use made-up data and open-source matching tools."
+
+[[project]]
+id = "private-overlap"
+title = "Audience overlap without sharing data"
+level = "advanced"
+hours = 14
+cost = "low-cost"
+skills = ["privacy-collaboration"]
+brief = "Work out how many customers two companies share without either seeing the list."
+criteria = [
+  "Small groups are never shown",
+  "A question that would single someone out is refused",
+  "The result is compared with the true answer on made-up data",
+]
+artifacts = ["Collaboration rules", "Queries", "Privacy test"]
+free_option = "Use made-up lists and an open-source private matching library."

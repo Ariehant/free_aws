@@ -1,0 +1,106 @@
+schema_version = 1
+
+[domain]
+id = "data-engineering"
+name = "Data engineering"
+order = 30
+group = "Data and AI"
+family = "data-analytics"
+summary = "Collecting, cleaning and storing data so others can trust it."
+aws_categories = ["Analytics", "Data Analytics", "Data"]
+keywords = ["data engineer", "data engineering", "data lake", "glue", "kinesis", "emr", "lake formation", "streaming", "msk", "redshift", "data warehouse"]
+
+[[skill]]
+id = "analytics-concepts"
+name = "Analytics concepts"
+area = "Concepts"
+level = "beginner"
+summary = "Batch, streaming, lakes and warehouses, and the questions each one answers."
+check = "sketch a pipeline from raw data to a decision"
+without_aws = true
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "data-lake"
+name = "Building a data lake"
+area = "Lakes"
+level = "intermediate"
+summary = "Organising data in S3 and cataloguing it with AWS Glue."
+check = "turn raw files into partitioned, documented tables"
+requires = ["analytics-concepts", "s3-basics", "iam-basics"]
+
+[[skill]]
+id = "redshift"
+name = "Data warehousing with Amazon Redshift"
+area = "Warehousing"
+level = "intermediate"
+summary = "Modelling, loading and tuning a warehouse."
+check = "design tables for a set of reports and explain a slow query"
+requires = ["analytics-concepts"]
+
+[[skill]]
+id = "streaming-data"
+name = "Streaming data"
+area = "Streaming"
+level = "intermediate"
+summary = "Kinesis, managed Kafka and Flink."
+check = "process events as they arrive and handle late ones"
+requires = ["analytics-concepts"]
+
+[[skill]]
+id = "data-platform"
+name = "Governed data platforms"
+area = "Platform"
+level = "advanced"
+summary = "Orchestration, quality, lineage and sharing across teams."
+check = "publish a data set that another team can trust"
+requires = ["data-lake", "athena-sql"]
+recommends = ["redshift", "step-functions"]
+
+[[project]]
+id = "clean-messy-data"
+title = "Clean a messy data set"
+level = "beginner"
+hours = 5
+cost = "local"
+skills = ["analytics-concepts"]
+brief = "Take a public data set with real faults and turn it into a table someone else could rely on."
+criteria = [
+  "Every fault found is listed with a count",
+  "Running the clean-up twice gives the same result",
+  "Rows you removed are kept and explained",
+]
+artifacts = ["Cleaning script", "Before-and-after quality table"]
+free_option = "Public data and free tools on your computer are enough."
+
+[[project]]
+id = "mini-lake"
+title = "Small data lake with SQL"
+level = "intermediate"
+hours = 12
+cost = "low-cost"
+skills = ["data-lake", "athena-sql"]
+brief = "Turn messy CSV files into partitioned tables and query them."
+criteria = [
+  "Data scanned per query is reported before and after",
+  "A bad file is quarantined, not loaded",
+  "The schema is documented",
+]
+artifacts = ["Transformation code", "Query cost comparison"]
+free_option = "Use DuckDB and Parquet files on your computer."
+
+[[project]]
+id = "trusted-data-product"
+title = "Trusted data product"
+level = "advanced"
+hours = 24
+cost = "billable"
+skills = ["data-platform"]
+brief = "Publish a daily data set with quality checks, lineage and access rules for a second team."
+criteria = [
+  "A failed check stops publication",
+  "Lineage shows every source",
+  "Access is granted by role",
+]
+artifacts = ["Pipeline code", "Data contract", "Quality report"]
+free_option = "Run an open-source orchestrator and quality tool locally."

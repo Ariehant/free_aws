@@ -1,0 +1,86 @@
+schema_version = 1
+
+[domain]
+id = "quantum"
+name = "Quantum computing"
+order = 42
+group = "Devices and physical systems"
+summary = "Learning quantum circuits and running them on simulators and hardware."
+aws_categories = ["Quantum Technologies", "Quantum Computing", "Quantum"]
+keywords = ["quantum", "braket", "qubit"]
+
+[[skill]]
+id = "quantum-concepts"
+name = "Quantum computing concepts"
+area = "Concepts"
+level = "beginner"
+summary = "Qubits, superposition, entanglement and what quantum computers may be good for."
+check = "explain why measuring a Bell pair gives matching results"
+without_aws = true
+requires = ["cloud-concepts"]
+
+[[skill]]
+id = "braket-basics"
+name = "Amazon Braket"
+area = "Platform"
+level = "intermediate"
+summary = "Building circuits and running them on simulators and devices."
+check = "run a circuit on a simulator and estimate its cost on hardware"
+requires = ["quantum-concepts", "iam-basics"]
+
+[[skill]]
+id = "quantum-hybrid"
+name = "Hybrid quantum algorithms"
+area = "Algorithms"
+level = "advanced"
+summary = "Combining classical optimisation with quantum circuits."
+check = "run a variational algorithm and compare it with a classical answer"
+requires = ["braket-basics"]
+
+[[project]]
+id = "bell-state"
+title = "Bell state on your laptop"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["quantum-concepts"]
+brief = "Build a two-qubit entangled circuit and explain its results."
+criteria = [
+  "Results match theory within sampling error",
+  "Adding noise is shown and explained",
+  "A reader without physics can follow it",
+]
+artifacts = ["Notebook"]
+free_option = "The Amazon Braket SDK includes a free local simulator."
+
+[[project]]
+id = "noise-comparison"
+title = "Simulator versus noise"
+level = "intermediate"
+hours = 10
+cost = "local"
+skills = ["braket-basics"]
+brief = "Run one circuit on an ideal and a noisy simulator and quantify the difference."
+criteria = [
+  "At least three noise levels are compared",
+  "Error bars are shown",
+  "Hardware cost for the same run is estimated",
+]
+artifacts = ["Notebook", "Cost note"]
+free_option = "The local simulator supports noise models; hardware is optional and billed."
+
+[[project]]
+id = "hybrid-optimizer"
+title = "Hybrid optimiser for a small problem"
+level = "advanced"
+hours = 20
+cost = "local"
+skills = ["quantum-hybrid"]
+brief = "Solve a small graph problem with a variational algorithm and compare it honestly with a classical solver."
+criteria = [
+  "A classical baseline is included",
+  "Results cover several random starts",
+  "Limits are stated plainly",
+]
+artifacts = ["Notebook", "Short report"]
+free_option = "Runs on the local simulator for small graphs."

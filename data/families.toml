@@ -1,0 +1,40 @@
+schema_version = 1
+
+# Broad fields that people know by one name. Each part is a domain with
+# `family` set. Choosing the family anywhere means choosing every part.
+
+[[family]]
+id = "data-analytics"
+name = "Data and analytics"
+
+[[family]]
+id = "machine-learning"
+name = "AI and machine learning"
+
+[[family]]
+id = "generative-ai"
+name = "Generative AI and agents"
+
+[[family]]
+id = "operations"
+name = "Operations and governance"
+
+[[family]]
+id = "migration"
+name = "Migration and modernisation"
+
+[[family]]
+id = "security"
+name = "Security"
+
+[[family]]
+id = "space-geospatial"
+name = "Maps and satellite"
+
+[[family]]
+id = "enterprise-workloads"
+name = "Enterprise systems"
+
+[[family]]
+id = "health-life-sciences"
+name = "Health and life sciences"

@@ -1,0 +1,104 @@
+schema_version = 1
+
+[domain]
+id = "storage"
+name = "Storage and backup"
+order = 11
+group = "Build and run"
+summary = "Keeping data durable, findable, recoverable and affordable."
+aws_categories = ["Storage"]
+keywords = ["s3", "ebs", "efs", "fsx", "backup", "storage", "glacier", "datasync", "snow"]
+
+[[skill]]
+id = "s3-basics"
+name = "Object storage with Amazon S3"
+area = "Objects"
+level = "beginner"
+summary = "Buckets, objects, storage classes and why files in S3 are not a file system."
+check = "store, share and delete a file without making a bucket public"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "s3-lifecycle-security"
+name = "Securing and managing S3"
+area = "Objects"
+level = "intermediate"
+summary = "Bucket policies, versioning, encryption and moving old data to cheaper classes."
+check = "write a bucket policy and a lifecycle rule and explain each line"
+requires = ["s3-basics", "iam-basics"]
+
+[[skill]]
+id = "block-file-storage"
+name = "Block and file storage"
+area = "Disks and files"
+level = "intermediate"
+summary = "EBS, EFS and FSx, and how they differ from object storage."
+check = "choose between block, file and object storage for three workloads"
+requires = ["ec2-basics", "s3-basics"]
+
+[[skill]]
+id = "backup-recovery"
+name = "Backup and restore"
+area = "Protection"
+level = "intermediate"
+summary = "Scheduling backups, keeping copies apart and testing that they restore."
+check = "restore data from a backup and prove it is complete"
+requires = ["s3-basics"]
+recommends = ["block-file-storage"]
+
+[[skill]]
+id = "storage-architecture"
+name = "Storage architecture at scale"
+area = "Design"
+level = "advanced"
+summary = "Replication, large transfers, throughput and cost across very large data sets."
+check = "plan the move of a large data set and estimate time and cost"
+requires = ["s3-lifecycle-security", "block-file-storage"]
+
+[[project]]
+id = "photo-archive"
+title = "Private photo archive"
+level = "beginner"
+hours = 3
+cost = "low-cost"
+skills = ["s3-basics"]
+brief = "Store a folder of pictures in a private bucket and share one with an expiring link."
+criteria = [
+  "The bucket blocks public access",
+  "The shared link stops working after it expires",
+  "A second copy of the script run changes nothing",
+]
+artifacts = ["Upload script", "README with cost estimate"]
+free_option = "Use an S3-compatible open-source server on your computer."
+
+[[project]]
+id = "backup-with-proof"
+title = "Backups with a tested restore"
+level = "intermediate"
+hours = 8
+cost = "low-cost"
+skills = ["backup-recovery", "s3-lifecycle-security"]
+brief = "Back up a small application on a schedule, delete the original and restore it."
+criteria = [
+  "Restored data matches checksums taken before",
+  "Old copies move to a cheaper class or expire",
+  "A failed backup raises an alert",
+]
+artifacts = ["Backup configuration as code", "Restore report"]
+free_option = "Use a local object store and an open-source backup tool."
+
+[[project]]
+id = "petabyte-plan"
+title = "Large data migration plan"
+level = "advanced"
+hours = 10
+cost = "local"
+skills = ["storage-architecture"]
+brief = "Plan the move of 500 TB from an office to AWS, comparing network and offline options."
+criteria = [
+  "Compares at least three transfer methods on time and cost",
+  "Covers integrity checks and rollback",
+  "States assumptions that can be challenged",
+]
+artifacts = ["Migration plan", "Cost and time model as a spreadsheet"]
+free_option = "A planning exercise using public pricing; nothing to deploy."

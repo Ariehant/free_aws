@@ -1,0 +1,285 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-securing-agent-identities-demonstrated"
+title = "AWS Securing Agent Identities Demonstrated"
+url = "https://skillbuilder.aws/learn/Z8M87YZWXB/aws-securing-agent-identities-demonstrated/9ZRC3U51YT"
+kind = "assessment"
+level = "intermediate"
+minutes = 135
+access = "free"
+awards = "microcredential"
+services = ["Amazon Bedrock AgentCore", "Amazon Cognito", "AWS CloudTrail"]
+skills = ["iam-policies", "genai-agents", "agent-operations"]
+outcomes = ["Lock down the identities AI agents use, in a timed lab"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/Z8M87YZWXB/aws-securing-agent-identities-demonstrated/9ZRC3U51YT"
+method = "search-index"
+supports = "title, level, free access and time limit"
+
+[[resource]]
+id = "aws-security-champion-badge-assessment"
+title = "AWS Security Champion Badge Assessment"
+url = "https://skillbuilder.aws/learn/2FSGQQ4FH7/aws-security-champion-badge-assessment/G8PN86ZGNS"
+kind = "assessment"
+level = "intermediate"
+minutes = 90
+access = "free"
+awards = "badge"
+skills = ["iam-policies", "data-protection", "network-protection"]
+outcomes = ["Show security knowledge with a score of 80% or more"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/2FSGQQ4FH7/aws-security-champion-badge-assessment/G8PN86ZGNS"
+method = "search-index"
+supports = "title, level, duration and free access; the indexed copy was over a year old"
+
+[[resource]]
+id = "docs-establish-permissions-guardrails-using-data-perimeters"
+title = "Establish permissions guardrails using data perimeters"
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_data-perimeters.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS IAM"]
+skills = ["access-architecture"]
+outcomes = ["Keep data inside a boundary you define"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_data-perimeters.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-iam-identity-center"
+title = "Getting started with IAM Identity Center"
+url = "https://docs.aws.amazon.com/singlesignon/latest/userguide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS IAM Identity Center"]
+skills = ["workforce-access"]
+outcomes = ["Set up a first user and permission set"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/singlesignon/latest/userguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-iam-tutorial-create-and-attach-your-first-customer-managed-policy"
+title = "IAM tutorial: Create and attach your first customer managed policy"
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_managed-policies.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS IAM"]
+skills = ["iam-policies"]
+outcomes = ["Write, attach and test a customer-managed policy"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_managed-policies.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-iam-tutorial-define-permissions-based-on-tags"
+title = "IAM tutorial: Define permissions based on tags"
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_attribute-based-access-control.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+own_account = true
+services = ["AWS IAM"]
+skills = ["access-architecture"]
+outcomes = ["Grant access by tag instead of by person"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_attribute-based-access-control.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-iam-tutorial-delegate-access-across-aws-accounts-using-iam-roles"
+title = "IAM tutorial: Delegate access across AWS accounts using IAM roles"
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_cross-account-with-roles.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS IAM"]
+skills = ["iam-policies", "workforce-access"]
+outcomes = ["Let one account use another through a role"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_cross-account-with-roles.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-policies-and-permissions-in-aws-identity-and-access-management"
+title = "Policies and permissions in AWS Identity and Access Management"
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS IAM"]
+skills = ["iam-policies"]
+outcomes = ["Read a policy and predict whether a request is allowed"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-security-best-practices-in-iam"
+title = "Security best practices in IAM"
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS IAM"]
+skills = ["iam-policies"]
+outcomes = ["Check a set-up against AWS advice"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-using-aws-identity-and-access-management-access-analyzer"
+title = "Using AWS Identity and Access Management Access Analyzer"
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS IAM"]
+skills = ["access-architecture"]
+outcomes = ["Find access that is wider than intended"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-verified-permissions"
+title = "What is Amazon Verified Permissions?"
+url = "https://docs.aws.amazon.com/verifiedpermissions/latest/userguide/what-is-avp.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Verified Permissions"]
+skills = ["access-architecture"]
+outcomes = ["Move access rules out of application code"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/verifiedpermissions/latest/userguide/what-is-avp.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-iam"
+title = "What is IAM?"
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["AWS IAM"]
+skills = ["iam-basics"]
+outcomes = ["Explain how a request is authenticated and authorised"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-iam-identity-center"
+title = "What is IAM Identity Center?"
+url = "https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS IAM Identity Center"]
+skills = ["workforce-access"]
+outcomes = ["Explain one sign-in across accounts"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-aws-identity-and-access-management-iam"
+title = "Introduction to AWS Identity and Access Management (IAM)"
+url = "https://skillbuilder.aws/learn/M1QWQ1MURQ/introduction-to-aws-identity-and-access-management-iam/W4W2NQF2AR"
+kind = "course"
+level = "beginner"
+minutes = 10
+access = "free"
+services = ["AWS IAM"]
+skills = ["iam-basics"]
+outcomes = ["Tell users, groups, roles and policies apart"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/M1QWQ1MURQ/introduction-to-aws-identity-and-access-management-iam/W4W2NQF2AR"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "deep-dive-with-security-aws-identity-and-access-management-iam"
+title = "Deep Dive with Security: AWS Identity and Access Management (IAM)"
+url = "https://skillbuilder.aws/learn/525X5QYY33/deep-dive-with-security-aws-identity-and-access-management-iam/EJR97RFJZ3"
+kind = "course"
+level = "advanced"
+minutes = 480
+access = "free"
+status_note = "The page copy we checked is from early 2025, so confirm the course is still offered."
+services = ["AWS IAM"]
+skills = ["iam-policies", "access-architecture"]
+outcomes = ["Write policies that grant only what is needed", "Work out why a request was denied"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/525X5QYY33/deep-dive-with-security-aws-identity-and-access-management-iam/EJR97RFJZ3"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "aws-security-engineer-implementing-aws-identity-and-access-management"
+title = "AWS Security Engineer - Implementing AWS Identity and Access Management"
+url = "https://skillbuilder.aws/search?searchText=aws-security-engineer-implementing-aws-identity-and-access-management"
+kind = "course"
+level = "intermediate"
+minutes = 75
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS IAM"]
+skills = ["iam-policies", "access-architecture"]
+outcomes = ["Design sign-in and permissions, and trace why access fails"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=authentication-and-authorization-with-aws-identity-and-access-management"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing. Access is not shown"

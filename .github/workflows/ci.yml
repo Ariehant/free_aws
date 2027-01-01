@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  rust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      # rustup reads rust-toolchain.toml.
+      - run: rustup show
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - run: cargo test --workspace --locked
+      - run: cargo catalog validate
+      - run: cargo catalog coverage --check
+
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: rustup show
+      - run: cargo site build --base /free_aws
+      - run: cargo site size
+      - name: Build again and compare
+        run: |
+          cargo site build --base /free_aws --out dist2
+          diff -r dist dist2
+      - name: Test in a browser
+        run: |
+          npm install --prefix tests/browser --ignore-scripts --no-audit --no-fund
+          npx --prefix tests/browser playwright install --with-deps chromium
+          cargo site serve --base /free_aws &
+          timeout 30 sh -c 'until curl -sf http://localhost:8080/free_aws/ >/dev/null; do sleep 1; done'
+          node tests/browser/run.mjs http://localhost:8080/free_aws
+
+  supply-chain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: cargo install --locked cargo-audit@0.23.0 cargo-deny@0.22.3
+      # RUSTSEC-2026-0374: basic-toml is unmaintained and has no replacement
+      # release. Askama reads its own config with it at build time only.
+      - run: cargo audit --deny warnings --ignore RUSTSEC-2026-0374
+      - run: cargo deny check

@@ -1,0 +1,98 @@
+schema_version = 1
+
+[domain]
+id = "analytics-dashboards"
+name = "Analytics and dashboards"
+order = 31
+group = "Data and AI"
+family = "data-analytics"
+summary = "Answering questions with SQL and showing the answer clearly."
+aws_categories = ["Business Intelligence", "Business Analytics"]
+keywords = ["quicksight", "quick sight", "amazon quick", "athena", "dashboard", "dashboards", "business intelligence", "data visualization", "analytics", "opensearch", "sql"]
+notice = "Amazon QuickSight is now part of AWS Quick, where it is called Quick Sight. Older courses use the old name."
+
+[[skill]]
+id = "chart-basics"
+name = "Reading and choosing charts"
+area = "Concepts"
+level = "beginner"
+summary = "Picking the chart that answers a question, and spotting one that misleads."
+check = "choose a chart for a question and explain what it leaves out"
+without_aws = true
+requires = ["analytics-concepts"]
+
+[[skill]]
+id = "athena-sql"
+name = "Querying with Amazon Athena"
+area = "Lakes"
+level = "intermediate"
+summary = "Running SQL directly on files and keeping queries cheap."
+check = "cut the data a query scans by nine tenths"
+requires = ["data-lake"]
+
+[[skill]]
+id = "data-visualization"
+name = "Dashboards and reporting"
+area = "Reporting"
+level = "intermediate"
+summary = "Presenting data so that people act on it."
+check = "build a dashboard that answers one clear question"
+requires = ["analytics-concepts"]
+
+[[skill]]
+id = "governed-dashboards"
+name = "Dashboards for many audiences"
+area = "Sharing"
+level = "advanced"
+summary = "Showing each viewer only their own rows, and putting dashboards inside other applications."
+check = "share one dashboard safely with people who may see different data"
+requires = ["data-visualization", "iam-policies"]
+recommends = ["athena-sql"]
+
+[[project]]
+id = "open-data-story"
+title = "Tell a story with open data"
+level = "beginner"
+hours = 5
+cost = "local"
+skills = ["analytics-concepts", "chart-basics"]
+brief = "Pick a public data set, ask one question and answer it with a chart."
+criteria = [
+  "States the question before the answer",
+  "The chart can be regenerated from raw data",
+  "Notes one limit of the data",
+]
+artifacts = ["Notebook", "One chart with a paragraph"]
+free_option = "The Registry of Open Data on AWS is public; analyse it on your computer."
+
+[[project]]
+id = "decision-dashboard"
+title = "A dashboard that settles one decision"
+level = "intermediate"
+hours = 10
+cost = "low-cost"
+skills = ["data-visualization", "athena-sql"]
+brief = "Build a dashboard for one named decision, watch someone use it, then remove what they ignored."
+criteria = [
+  "The decision and who makes it are written down first",
+  "Every number can be traced to a query",
+  "At least one chart is removed after the test",
+]
+artifacts = ["Dashboard", "Notes from the test", "Query file"]
+free_option = "Use DuckDB with an open-source dashboard tool on your computer."
+
+[[project]]
+id = "one-dashboard-many-viewers"
+title = "One dashboard, many viewers"
+level = "advanced"
+hours = 14
+cost = "billable"
+skills = ["governed-dashboards"]
+brief = "Give three regional managers the same dashboard without letting any of them see the others."
+criteria = [
+  "Each viewer is tested with their own sign-in",
+  "A new region is added without copying the dashboard",
+  "An attempt to see another region fails and is recorded",
+]
+artifacts = ["Access rules", "Test results", "Set-up guide"]
+free_option = "Apply row-level security in a local PostgreSQL database and point an open-source dashboard at it."

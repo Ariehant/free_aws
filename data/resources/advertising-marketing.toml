@@ -1,0 +1,216 @@
+schema_version = 1
+
+[[resource]]
+id = "ai-powered-video-advertising-operations-knowledge-badge-readiness-path"
+title = "AI-Powered Video Advertising & Operations: Knowledge Badge Readiness Path"
+url = "https://skillbuilder.aws/learning-plan/2VPXMBGVU2/ai-powered-video-advertising--operations/UYGG4D9RK2"
+kind = "learning-plan"
+level = "advanced"
+minutes = 570
+access = "free"
+awards = "badge"
+services = ["AWS Clean Rooms", "AWS Entity Resolution"]
+skills = ["ad-bidding"]
+outcomes = ["Explain the advertising chain and the services behind it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learning-plan/2VPXMBGVU2/ai-powered-video-advertising--operations/UYGG4D9RK2"
+method = "search-index"
+supports = "title, level, duration and that it leads to a Credly badge"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/media/announcing-ai-powered-video-advertising-operations-knowledge-badge-on-aws-skill-builder/"
+method = "search-index"
+supports = "free access, the assessment and its 80% pass mark"
+
+[[resource]]
+id = "docs-aws-clean-rooms-differential-privacy"
+title = "AWS Clean Rooms Differential Privacy"
+url = "https://docs.aws.amazon.com/clean-rooms/latest/userguide/differential-privacy.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Clean Rooms"]
+skills = ["privacy-collaboration"]
+outcomes = ["Stop results from revealing one person"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/clean-rooms/latest/userguide/differential-privacy.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-creating-a-collaboration-in-aws-clean-rooms"
+title = "Creating a collaboration in AWS Clean Rooms"
+url = "https://docs.aws.amazon.com/clean-rooms/latest/userguide/create-collaboration.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+own_account = true
+services = ["AWS Clean Rooms"]
+skills = ["privacy-collaboration"]
+outcomes = ["Set up a collaboration and its rules"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/clean-rooms/latest/userguide/create-collaboration.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-personalize"
+title = "Getting started with Amazon Personalize"
+url = "https://docs.aws.amazon.com/personalize/latest/dg/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Personalize"]
+skills = ["recommendations"]
+outcomes = ["Build a first recommender"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/personalize/latest/dg/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-simple-email-service"
+title = "Getting started with Amazon Simple Email Service"
+url = "https://docs.aws.amazon.com/ses/latest/dg/getting-started.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+own_account = true
+services = ["Amazon SES"]
+skills = ["marketing-messages"]
+outcomes = ["Set up a sender and send a test"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/ses/latest/dg/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-match-input-data-using-a-matching-workflow"
+title = "Match input data using a matching workflow"
+url = "https://docs.aws.amazon.com/entityresolution/latest/userguide/create-matching-workflow.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Entity Resolution"]
+skills = ["customer-matching"]
+outcomes = ["Set up a matching job"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/entityresolution/latest/userguide/create-matching-workflow.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-personalize"
+title = "What is Amazon Personalize?"
+url = "https://docs.aws.amazon.com/personalize/latest/dg/what-is-personalize.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Personalize"]
+skills = ["recommendations"]
+outcomes = ["Describe the kinds of recommendation on offer"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/personalize/latest/dg/what-is-personalize.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-ses"
+title = "What is Amazon SES?"
+url = "https://docs.aws.amazon.com/ses/latest/dg/Welcome.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["Amazon SES"]
+skills = ["marketing-messages"]
+outcomes = ["Describe sending email through AWS"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/ses/latest/dg/Welcome.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-clean-rooms"
+title = "What is AWS Clean Rooms?"
+url = "https://docs.aws.amazon.com/clean-rooms/latest/userguide/what-is.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Clean Rooms"]
+skills = ["privacy-collaboration"]
+outcomes = ["Describe a shared analysis without shared data"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/clean-rooms/latest/userguide/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-end-user-messaging-social"
+title = "What is AWS End User Messaging Social?"
+url = "https://docs.aws.amazon.com/social-messaging/latest/userguide/what-is-service.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["AWS End User Messaging"]
+skills = ["marketing-messages"]
+outcomes = ["Describe sending WhatsApp messages through AWS"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/social-messaging/latest/userguide/what-is-service.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-entity-resolution"
+title = "What is AWS Entity Resolution?"
+url = "https://docs.aws.amazon.com/entityresolution/latest/userguide/what-is-service.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Entity Resolution"]
+skills = ["customer-matching"]
+outcomes = ["Describe rule-based and learned matching"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/entityresolution/latest/userguide/what-is-service.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-rtb-fabric"
+title = "What is AWS RTB Fabric?"
+url = "https://docs.aws.amazon.com/rtb-fabric/latest/userguide/what-is-rtb-fabric.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS RTB Fabric"]
+skills = ["ad-bidding"]
+outcomes = ["Describe how bidding systems connect on AWS"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/rtb-fabric/latest/userguide/what-is-rtb-fabric.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"

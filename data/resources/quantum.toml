@@ -1,0 +1,110 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-braket-getting-started"
+title = "Amazon Braket Getting Started"
+url = "https://skillbuilder.aws/learn/K5AR9HGWT9/amazon-braket-getting-started/47Q9PHBU7V"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Braket"]
+skills = ["braket-basics", "quantum-concepts"]
+outcomes = ["Run a circuit with the Braket Python SDK"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/K5AR9HGWT9/amazon-braket-getting-started/47Q9PHBU7V"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-braket"
+title = "Getting started with Amazon Braket"
+url = "https://docs.aws.amazon.com/braket/latest/developerguide/braket-get-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Braket"]
+skills = ["braket-basics"]
+outcomes = ["Set up access and run a first task"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/braket/latest/developerguide/braket-get-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-braket"
+title = "What is Amazon Braket?"
+url = "https://docs.aws.amazon.com/braket/latest/developerguide/what-is-braket.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["Amazon Braket"]
+skills = ["quantum-concepts"]
+outcomes = ["Explain what a quantum computer is useful for today"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/braket/latest/developerguide/what-is-braket.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-working-with-amazon-braket-hybrid-jobs"
+title = "Working with Amazon Braket Hybrid Jobs"
+url = "https://docs.aws.amazon.com/braket/latest/developerguide/braket-jobs.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+own_account = true
+services = ["Amazon Braket"]
+skills = ["quantum-hybrid"]
+outcomes = ["Run a loop that mixes classical and quantum steps"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/braket/latest/developerguide/braket-jobs.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "amazon-braket-quantum-application-development"
+title = "Amazon Braket Quantum Application Development"
+url = "https://skillbuilder.aws/learn/Q1BNHJ7SAJ/amazon-braket-quantum-application-development/T78HDSZYDD"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "free"
+services = ["Amazon Braket"]
+skills = ["quantum-hybrid", "braket-basics"]
+outcomes = ["Run tasks on quantum processors and track what they cost", "Use hybrid jobs to combine classical and quantum steps"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/Q1BNHJ7SAJ/amazon-braket-quantum-application-development/T78HDSZYDD"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "amazon-braket-knowledge-badge-assessment"
+title = "Amazon Braket Knowledge Badge Assessment"
+url = "https://skillbuilder.aws/search?searchText=amazon-braket-badge-knowledge-badge-readiness-path"
+kind = "assessment"
+level = "intermediate"
+minutes = 90
+access = "unverified"
+awards = "badge"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Braket"]
+skills = ["braket-basics", "quantum-hybrid"]
+outcomes = ["Show quantum computing knowledge with a score of 80% or more"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-braket-badge-knowledge-badge-readiness-path"
+method = "search-index"
+supports = "Title, level, duration and pass mark, in a Skill Builder listing. Access is not shown"

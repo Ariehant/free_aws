@@ -1,0 +1,297 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-route-53-basics"
+title = "Amazon Route 53: Basics"
+url = "https://skillbuilder.aws/learn/XQA7PTD4D6/amazon-route-53--basics/Y4ERFCYTP1"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "unverified"
+languages = ["en", "fr"]
+services = ["Amazon Route 53"]
+skills = ["dns-cdn"]
+outcomes = ["Describe hosted zones, records and routing policies"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/XQA7PTD4D6/amazon-route-53--basics/Y4ERFCYTP1"
+method = "search-index"
+supports = "Title, duration and languages. The access tier was not shown"
+
+[[resource]]
+id = "aws-application-networking-demonstrated"
+title = "AWS Application Networking Demonstrated"
+url = "https://skillbuilder.aws/learn/EM5GTXEQB6/aws-application-networking-demonstrated/GS9ZN623HY"
+kind = "assessment"
+level = "intermediate"
+minutes = 100
+access = "free"
+awards = "microcredential"
+skills = ["load-balancing", "network-troubleshooting"]
+outcomes = ["Prove application networking skills in a timed lab"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/EM5GTXEQB6/aws-application-networking-demonstrated/GS9ZN623HY"
+method = "search-index"
+supports = "title and duration; the level is this project's judgement"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/"
+method = "search-index"
+supports = "free access"
+
+[[resource]]
+id = "builder-labs-vpc-and-networking-foundations"
+title = "Builder Labs: VPC and Networking Foundations"
+url = "https://skillbuilder.aws/learning-plan/6VPYDDNK73/builder-labs--vpc-and-networking-foundations/6TGD7GSN32"
+kind = "learning-plan"
+level = "intermediate"
+minutes = 705
+access = "unverified"
+services = ["Amazon VPC"]
+skills = ["vpc-basics", "vpc-design"]
+outcomes = ["Build a segmented network and a three-tier application in labs"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learning-plan/6VPYDDNK73/builder-labs--vpc-and-networking-foundations/6TGD7GSN32"
+method = "search-index"
+supports = "Title, level and duration. The access tier was not shown"
+
+[[resource]]
+id = "docs-amazon-vpc-connectivity-options"
+title = "Amazon VPC Connectivity Options"
+url = "https://docs.aws.amazon.com/whitepapers/latest/aws-vpc-connectivity-options/introduction.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Direct Connect", "AWS Site-to-Site VPN"]
+skills = ["hybrid-connectivity"]
+outcomes = ["Choose a way to join an office or data centre to AWS"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/whitepapers/latest/aws-vpc-connectivity-options/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-building-a-scalable-and-secure-multi-vpc-aws-network-infrastructure"
+title = "Building a Scalable and Secure Multi-VPC AWS Network Infrastructure"
+url = "https://docs.aws.amazon.com/whitepapers/latest/building-scalable-secure-multi-vpc-network-infrastructure/welcome.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Transit Gateway"]
+skills = ["vpc-design"]
+outcomes = ["Compare peering, transit gateways and shared networks"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/whitepapers/latest/building-scalable-secure-multi-vpc-network-infrastructure/welcome.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-create-an-application-load-balancer"
+title = "Create an Application Load Balancer (Elastic Load Balancing)"
+url = "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-application-load-balancer.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Elastic Load Balancing"]
+skills = ["load-balancing"]
+outcomes = ["Put a load balancer in front of two targets"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-application-load-balancer.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-example-vpc-with-servers-in-private-subnets-and-nat"
+title = "Example: VPC with servers in private subnets and NAT"
+url = "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-example-private-subnets-nat.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon VPC"]
+skills = ["vpc-design", "vpc-basics"]
+outcomes = ["Lay out public and private subnets across two zones"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-example-private-subnets-nat.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-a-cloudfront-standard-distribution"
+title = "Get started with a CloudFront standard distribution"
+url = "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/GettingStarted.SimpleDistribution.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon CloudFront"]
+skills = ["dns-cdn"]
+outcomes = ["Serve private S3 content through a CDN"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/GettingStarted.SimpleDistribution.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-how-amazon-vpc-works"
+title = "How Amazon VPC works"
+url = "https://docs.aws.amazon.com/vpc/latest/userguide/how-it-works.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["Amazon VPC"]
+skills = ["vpc-basics"]
+outcomes = ["Explain subnets, route tables and internet access"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/vpc/latest/userguide/how-it-works.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-direct-connect"
+title = "What is Direct Connect? (AWS Direct Connect)"
+url = "https://docs.aws.amazon.com/directconnect/latest/UserGuide/Welcome.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Direct Connect"]
+skills = ["hybrid-connectivity"]
+outcomes = ["Explain when a dedicated connection beats a VPN"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/directconnect/latest/UserGuide/Welcome.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-reachability-analyzer"
+title = "What is Reachability Analyzer? (Amazon Virtual Private Cloud)"
+url = "https://docs.aws.amazon.com/vpc/latest/reachability/what-is-reachability-analyzer.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon VPC"]
+skills = ["network-troubleshooting"]
+outcomes = ["Find which hop blocks a connection"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/vpc/latest/reachability/what-is-reachability-analyzer.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "elastic-load-balancing-elb-getting-started"
+title = "Elastic Load Balancing (ELB) Getting Started"
+url = "https://skillbuilder.aws/learn/2Q7X7W6V7G/elastic-load-balancing-elb-getting-started/XHYHBUHUTA"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Elastic Load Balancing"]
+skills = ["load-balancing"]
+outcomes = ["Explain how a load balancer spreads traffic and handles failed targets"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/2Q7X7W6V7G/elastic-load-balancing-elb-getting-started/XHYHBUHUTA"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "introduction-to-amazon-virtual-private-cloud-vpc"
+title = "Introduction to Amazon Virtual Private Cloud (VPC)"
+url = "https://skillbuilder.aws/learn/PH6Z6EVH8Z/introduction-to-amazon-virtual-private-cloud-vpc/PA8H7FUE15"
+kind = "lab"
+level = "beginner"
+minutes = 45
+access = "free"
+services = ["Amazon VPC"]
+skills = ["vpc-basics"]
+outcomes = ["Create a network and trace its subnets, routes and gateways"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/PH6Z6EVH8Z/introduction-to-amazon-virtual-private-cloud-vpc/PA8H7FUE15"
+method = "search-index"
+supports = "Title, duration and free access. The listing was last updated in June 2024"
+
+[[resource]]
+id = "networking-core-knowledge-badge-assessment"
+title = "Networking Core Knowledge Badge Assessment"
+url = "https://skillbuilder.aws/learn/YWS1RMVJ99/networking-core-knowledge-badge-assessment/X2AZTSKCTQ"
+kind = "assessment"
+level = "intermediate"
+minutes = 90
+access = "free"
+awards = "badge"
+services = ["Amazon VPC", "AWS Cloud WAN", "Amazon Route 53"]
+skills = ["vpc-design", "dns-cdn"]
+outcomes = ["Show networking knowledge with a score of 80% or more"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/YWS1RMVJ99/networking-core-knowledge-badge-assessment/X2AZTSKCTQ"
+method = "search-index"
+supports = "title, level, duration and free access"
+
+[[resource]]
+id = "aws-networking-basics"
+title = "AWS Networking Basics"
+url = "https://skillbuilder.aws/learn/S1VYRYHD8V/aws-networking-basics/SKP7248UVF"
+kind = "course"
+level = "beginner"
+minutes = 120
+access = "free"
+services = ["Amazon VPC"]
+skills = ["vpc-basics"]
+outcomes = ["Describe the main AWS networking services and when each is used"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/S1VYRYHD8V/aws-networking-basics/SKP7248UVF"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "aws-network-connectivity-options"
+title = "AWS Network Connectivity Options"
+url = "https://skillbuilder.aws/search?searchText=aws-network-connectivity-options"
+kind = "course"
+level = "intermediate"
+minutes = 150
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Direct Connect", "AWS Transit Gateway", "AWS Site-to-Site VPN"]
+skills = ["hybrid-connectivity", "vpc-design"]
+outcomes = ["Choose between VPN, Direct Connect, peering and a transit hub"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-network-connectivity-options"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. The guide says 1.5 hours"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Architect Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"

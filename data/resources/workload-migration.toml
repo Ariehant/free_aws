@@ -1,0 +1,223 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-database-migration-service-aws-dms-getting-started"
+title = "AWS Database Migration Service (AWS DMS) Getting Started"
+url = "https://skillbuilder.aws/learn/ND246G8Y3W/aws-database-migration-service-aws-dms-getting-started/QK5CCBP464"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS DMS", "Amazon RDS"]
+skills = ["server-db-migration"]
+outcomes = ["Plan and run a small database migration"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/ND246G8Y3W/aws-database-migration-service-aws-dms-getting-started/QK5CCBP464"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-about-the-migration-strategies"
+title = "About the migration strategies"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["migration-strategies"]
+outcomes = ["Choose a strategy for each application and say why"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-application-portfolio-assessment-guide-for-aws-cloud-migration"
+title = "Application portfolio assessment guide for AWS Cloud migration"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/application-portfolio-assessment-guide/introduction.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["migration-assessment"]
+outcomes = ["Collect the data a migration plan needs"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/application-portfolio-assessment-guide/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-aws-database-migration-service"
+title = "Getting started with AWS Database Migration Service"
+url = "https://docs.aws.amazon.com/dms/latest/userguide/CHAP_GettingStarted.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS DMS"]
+skills = ["server-db-migration"]
+outcomes = ["Migrate a sample database"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/dms/latest/userguide/CHAP_GettingStarted.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-guide-for-aws-large-migrations"
+title = "Guide for AWS large migrations"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/introduction.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["large-migrations"]
+outcomes = ["Follow the stages of a large migration"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-portfolio-playbook-for-aws-large-migrations"
+title = "Portfolio playbook for AWS large migrations"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-portfolio-playbook/introduction.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["large-migrations", "migration-assessment"]
+outcomes = ["Turn an inventory into waves"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-portfolio-playbook/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-strategy-and-best-practices-for-aws-large-migrations"
+title = "Strategy and best practices for AWS large migrations"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-large-scale-migrations/introduction.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["large-migrations"]
+outcomes = ["Set up people and process for a large move"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-large-scale-migrations/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-transform-mgn"
+title = "What Is AWS Transform MGN?"
+url = "https://docs.aws.amazon.com/mgn/latest/ug/what-is-mgn.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Transform MGN"]
+skills = ["server-db-migration"]
+outcomes = ["Explain how servers are replicated, tested and cut over"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/mgn/latest/ug/what-is-mgn.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "aws-datasync-primer"
+title = "AWS DataSync Primer"
+url = "https://skillbuilder.aws/search?searchText=aws-datasync-primer"
+kind = "course"
+level = "intermediate"
+minutes = 65
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS DataSync"]
+narrow = true
+skills = ["server-db-migration", "block-file-storage"]
+outcomes = ["Copy files between your own storage and AWS on a schedule"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/external/view/elearning/22778/aws-datasync-getting-started"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "using-aws-solutions-aws-cloud-migration-factory"
+title = "Using AWS Solutions: AWS Cloud Migration Factory"
+url = "https://skillbuilder.aws/search?searchText=using-aws-solutions-aws-cloud-migration-factory"
+kind = "course"
+level = "beginner"
+minutes = 90
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Transform MGN"]
+narrow = true
+skills = ["large-migrations", "server-db-migration"]
+outcomes = ["Explain how to move many servers with one repeatable process"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=using-aws-solutions-aws-cloud-migration-factory"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Migration Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked. The guide calls it intermediate"
+
+[[resource]]
+id = "cloud-migration-factory-on-aws"
+title = "Cloud Migration Factory on AWS"
+url = "https://skillbuilder.aws/search?searchText=cloud-migration-factory-on-aws"
+kind = "course"
+level = "advanced"
+minutes = 75
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Transform MGN"]
+narrow = true
+skills = ["large-migrations"]
+outcomes = ["Plan, deploy and run a migration of many servers"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=using-aws-solutions-aws-cloud-migration-factory"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing. Access is not shown"
+
+[[resource]]
+id = "introduction-to-aws-application-migration-service"
+title = "Introduction to AWS Application Migration Service"
+url = "https://skillbuilder.aws/learn/5BKT7UWR9C/introduction-to-aws-application-migration-service/BGQDZQ5Y64"
+kind = "course"
+level = "beginner"
+minutes = 120
+access = "free"
+status_note = "AWS now calls this service AWS Transform MGN. The page copy we checked is from early 2025, so confirm the course is still offered."
+services = ["AWS Transform MGN"]
+skills = ["server-db-migration"]
+outcomes = ["Explain how servers are copied to AWS and kept in step until the switch"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/5BKT7UWR9C/introduction-to-aws-application-migration-service/BGQDZQ5Y64"
+method = "search-index"
+supports = "Title, level, duration and free access"

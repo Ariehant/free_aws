@@ -1,0 +1,97 @@
+schema_version = 1
+
+[domain]
+id = "ready-made-ai"
+name = "Ready-made AI services"
+order = 33
+group = "Data and AI"
+family = "machine-learning"
+summary = "Adding vision, speech, language and document reading without training a model."
+aws_categories = ["AI Services"]
+keywords = ["rekognition", "comprehend", "textract", "transcribe", "polly", "translate", "lex", "bedrock data automation", "document processing", "computer vision", "speech", "personalize"]
+notice = "Amazon Kendra, Amazon Forecast, Amazon Fraud Detector and Amazon Augmented AI no longer take new customers."
+
+[[skill]]
+id = "ai-services"
+name = "Ready-made AI services"
+area = "Services"
+level = "beginner"
+summary = "Vision, speech, text and document services that need no training."
+check = "add a ready-made AI service and handle low-confidence answers"
+requires = ["ml-concepts", "aws-core-services"]
+
+[[skill]]
+id = "document-vision-ai"
+name = "Reading documents and images"
+area = "Vision"
+level = "intermediate"
+summary = "Pulling text, tables and objects out of scans, photos and forms."
+check = "extract fields from a scanned form and say how often they are wrong"
+requires = ["ai-services", "iam-basics", "s3-basics"]
+
+[[skill]]
+id = "speech-language-ai"
+name = "Speech, translation and text analysis"
+area = "Language"
+level = "intermediate"
+summary = "Turning speech into text and back, translating it and finding what it is about."
+check = "transcribe a recording, translate it and measure the errors"
+requires = ["ai-services", "iam-basics", "s3-basics"]
+
+[[skill]]
+id = "ai-pipelines"
+name = "Dependable AI pipelines"
+area = "Operations"
+level = "advanced"
+summary = "Chaining AI services with confidence limits, retries and a person for the hard cases."
+check = "run a document pipeline that sends uncertain results to a person"
+requires = ["document-vision-ai", "step-functions"]
+recommends = ["speech-language-ai"]
+
+[[project]]
+id = "which-service"
+title = "Which AI service, if any?"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["ai-services"]
+brief = "Take ten everyday tasks and decide whether a ready-made AI service, a simple rule or a person should do each."
+criteria = [
+  "Every choice names the cost of a wrong answer",
+  "At least two tasks are kept away from AI",
+  "Claims about a service link to its documentation",
+]
+artifacts = ["Decision table", "One-page summary"]
+free_option = "A paper exercise using public documentation."
+
+[[project]]
+id = "captioned-recording"
+title = "Captions in two languages"
+level = "intermediate"
+hours = 9
+cost = "low-cost"
+skills = ["speech-language-ai"]
+brief = "Turn a recording you may use into captions in two languages and measure how good they are."
+criteria = [
+  "Errors are counted against a version you typed yourself",
+  "Names and technical words are handled",
+  "Cost per minute is reported",
+]
+artifacts = ["Caption files", "Error report", "Script"]
+free_option = "Use open-source speech and translation models on your computer."
+
+[[project]]
+id = "invoice-pipeline"
+title = "Invoice reader with a human check"
+level = "advanced"
+hours = 18
+cost = "low-cost"
+skills = ["ai-pipelines", "document-vision-ai"]
+brief = "Read a folder of made-up invoices, accept the certain ones and queue the rest for a person."
+criteria = [
+  "The confidence limit is chosen from measured errors",
+  "No invoice is lost when a step fails",
+  "A person can correct a result and the correction is kept",
+]
+artifacts = ["Workflow definition", "Error analysis", "Review screen or sheet"]
+free_option = "Use an open-source text recognition tool and a local workflow engine with made-up invoices."

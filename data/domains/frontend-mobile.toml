@@ -1,0 +1,96 @@
+schema_version = 1
+
+[domain]
+id = "frontend-mobile"
+name = "Web and mobile applications"
+order = 50
+group = "Applications"
+summary = "Shipping web and mobile front ends with sign-in, data and hosting."
+aws_categories = ["Front-End Web & Mobile", "Front-End Web and Mobile"]
+keywords = ["amplify", "appsync", "cognito", "frontend", "front end", "mobile", "web app", "device farm"]
+
+[[skill]]
+id = "static-hosting"
+name = "Hosting a website"
+area = "Hosting"
+level = "beginner"
+summary = "Publishing a site on S3 and CloudFront or AWS Amplify Hosting."
+check = "publish a site over HTTPS and update it with one command"
+requires = ["aws-core-services"]
+recommends = ["s3-basics"]
+
+[[skill]]
+id = "user-auth"
+name = "User sign-in with Amazon Cognito"
+area = "Identity"
+level = "intermediate"
+summary = "Registration, sign-in and protecting an API."
+check = "protect a page and an API so that only signed-in users reach them"
+requires = ["static-hosting", "iam-basics"]
+
+[[skill]]
+id = "amplify-fullstack"
+name = "Full-stack apps with AWS Amplify"
+area = "Applications"
+level = "intermediate"
+summary = "Adding data, files and functions to a front end."
+check = "build an app where each user sees only their own data"
+requires = ["static-hosting", "lambda-basics"]
+recommends = ["user-auth"]
+
+[[skill]]
+id = "realtime-apis"
+name = "Real-time and GraphQL APIs"
+area = "Applications"
+level = "advanced"
+summary = "Live updates and offline use with AWS AppSync."
+check = "sync edits from two devices and resolve a conflict"
+requires = ["amplify-fullstack", "dynamodb-basics", "user-auth"]
+
+[[project]]
+id = "portfolio-site"
+title = "Publish your portfolio"
+level = "beginner"
+hours = 4
+cost = "low-cost"
+skills = ["static-hosting"]
+brief = "Build and publish a small, accessible site that will hold your other projects."
+criteria = [
+  "Passes an automated accessibility check",
+  "Served over HTTPS",
+  "A change goes live with one command",
+]
+artifacts = ["Live site", "Repository"]
+free_option = "GitHub Pages hosts it free of charge while you learn the AWS version."
+
+[[project]]
+id = "notes-app"
+title = "Private notes application"
+level = "intermediate"
+hours = 14
+cost = "low-cost"
+skills = ["amplify-fullstack", "user-auth"]
+brief = "Build a notes application with sign-in where users cannot read each other."
+criteria = [
+  "One user cannot fetch the notes of another",
+  "Works on a phone",
+  "Sign-out clears local data",
+]
+artifacts = ["Application code", "Access-control tests"]
+free_option = "Run the front end with a mock back end locally."
+
+[[project]]
+id = "shared-board"
+title = "Real-time shared board"
+level = "advanced"
+hours = 22
+cost = "low-cost"
+skills = ["realtime-apis"]
+brief = "Build a board several people edit at once, including after being offline."
+criteria = [
+  "Two clients converge after a conflict",
+  "Updates arrive within two seconds",
+  "Access is enforced on the server",
+]
+artifacts = ["Demo recording", "Conflict-handling notes"]
+free_option = "Prototype synchronisation locally with WebSockets."

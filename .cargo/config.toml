@@ -1,0 +1,3 @@
+[alias]
+site = "run --quiet --release -p site --"
+catalog = "run --quiet --release -p catalog --"

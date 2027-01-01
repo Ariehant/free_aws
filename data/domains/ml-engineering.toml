@@ -1,0 +1,115 @@
+schema_version = 1
+
+[domain]
+id = "ml-engineering"
+name = "ML engineering and MLOps"
+order = 32
+group = "Data and AI"
+family = "machine-learning"
+summary = "Training, deploying and looking after your own models."
+aws_categories = ["Machine Learning", "Artificial Intelligence", "AI/ML"]
+keywords = ["machine learning", "sagemaker", "mlops", "deep learning", "model training", "ml engineer", "model deployment"]
+
+[[skill]]
+id = "ml-concepts"
+name = "Machine learning concepts"
+area = "Concepts"
+level = "beginner"
+summary = "What models learn, how they are judged and when not to use one."
+check = "frame a problem as prediction and choose a sensible measure"
+without_aws = true
+requires = ["cloud-concepts"]
+
+[[skill]]
+id = "responsible-ai"
+name = "Responsible AI"
+area = "Practice"
+level = "intermediate"
+summary = "Bias, explainability, privacy and human oversight."
+check = "find a bias in a model and say who it affects"
+without_aws = true
+requires = ["ml-concepts"]
+
+[[skill]]
+id = "sagemaker-basics"
+name = "Amazon SageMaker AI basics"
+area = "Platform"
+level = "intermediate"
+summary = "Notebooks, data preparation and training jobs."
+check = "train a model on managed infrastructure and compare it with a baseline"
+requires = ["ml-concepts", "s3-basics", "iam-basics"]
+
+[[skill]]
+id = "model-training"
+name = "Training and tuning models"
+area = "Platform"
+level = "intermediate"
+summary = "Feature engineering, experiments and tuning."
+check = "run a tracked experiment and justify the chosen model"
+requires = ["sagemaker-basics"]
+
+[[skill]]
+id = "model-deployment"
+name = "Deploying models"
+area = "Production"
+level = "advanced"
+summary = "Real-time, batch and edge inference, and watching for drift."
+check = "choose an inference option and detect drift"
+requires = ["model-training"]
+
+[[skill]]
+id = "mlops"
+name = "MLOps"
+area = "Production"
+level = "advanced"
+summary = "Repeatable pipelines from data to deployed model."
+check = "retrain and release a model without manual steps"
+requires = ["model-deployment", "ci-cd"]
+
+[[project]]
+id = "baseline-model"
+title = "Beat a simple baseline"
+level = "beginner"
+hours = 6
+cost = "local"
+skills = ["ml-concepts"]
+brief = "Predict something from a public data set and show whether a model beats a one-line rule."
+criteria = [
+  "A baseline is measured first",
+  "Test data is never used for training",
+  "States when the model should not be used",
+]
+artifacts = ["Notebook", "Short model card"]
+free_option = "scikit-learn on your computer is enough."
+
+[[project]]
+id = "tracked-training"
+title = "Tracked training and tuning"
+level = "intermediate"
+hours = 14
+cost = "billable"
+skills = ["sagemaker-basics", "model-training"]
+brief = "Train, tune and compare models with every run recorded."
+criteria = [
+  "Any run can be reproduced from its record",
+  "Costs per run are reported",
+  "A bias check is included",
+]
+artifacts = ["Experiment log", "Training code"]
+free_option = "Track experiments locally with MLflow."
+
+[[project]]
+id = "mlops-pipeline"
+title = "Model pipeline that retrains itself"
+level = "advanced"
+hours = 26
+cost = "billable"
+skills = ["mlops"]
+brief = "Build a pipeline that notices drift, retrains, evaluates and releases only if better."
+criteria = [
+  "A worse model is never released",
+  "Drift is simulated and detected",
+  "Every release links to its data",
+]
+artifacts = ["Pipeline code", "Drift demonstration"]
+free_option = "Combine MLflow with GitHub Actions and a local model server."

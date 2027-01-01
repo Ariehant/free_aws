@@ -1,0 +1,274 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-kendra-getting-started"
+title = "Amazon Kendra Getting Started"
+url = "https://skillbuilder.aws/learn/K33HPDXZG1/amazon-kendra-getting-started/3FX91GJYHT"
+kind = "course"
+level = "beginner"
+minutes = 90
+access = "free"
+services = ["Amazon Kendra"]
+skills = ["ai-services"]
+outcomes = ["Describe managed enterprise search"]
+verified_on = "2026-12-31"
+status = "deprecated"
+status_note = "AWS listed Amazon Kendra as in maintenance on 30 June 2026. New customers cannot start using it."
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/general/latest/gr/maintenance_services.html"
+method = "official-page"
+supports = "Service status"
+
+[[resource]]
+id = "amazon-textract-getting-started"
+title = "Amazon Textract Getting Started"
+url = "https://skillbuilder.aws/learn/W2KFDZAWAK/amazon-textract-getting-started/ZVR1M8TBZW"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Textract"]
+skills = ["ai-services", "document-vision-ai"]
+outcomes = ["Read text and tables from scanned documents"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "amazon-transcribe-getting-started"
+title = "Amazon Transcribe Getting Started"
+url = "https://skillbuilder.aws/learn/22AZF7ATPA/amazon-transcribe-getting-started/4SGMUYJC99"
+kind = "course"
+level = "beginner"
+minutes = 90
+access = "free"
+services = ["Amazon Transcribe"]
+skills = ["ai-services", "speech-language-ai"]
+outcomes = ["Turn speech into text"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "docs-amazon-bedrock-data-automation"
+title = "Amazon Bedrock Data Automation"
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/bda.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Bedrock"]
+skills = ["ai-pipelines"]
+outcomes = ["Turn mixed files into structured results"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/bda.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-polly"
+title = "Getting started with Amazon Polly"
+url = "https://docs.aws.amazon.com/polly/latest/dg/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Polly"]
+skills = ["speech-language-ai"]
+outcomes = ["Turn text into speech"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/polly/latest/dg/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-rekognition"
+title = "Getting started with Amazon Rekognition"
+url = "https://docs.aws.amazon.com/rekognition/latest/dg/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Rekognition"]
+skills = ["document-vision-ai"]
+outcomes = ["Analyse a first image"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/rekognition/latest/dg/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-textract-core"
+title = "Getting started with Amazon Textract Core"
+url = "https://docs.aws.amazon.com/textract/latest/dg/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Textract"]
+skills = ["document-vision-ai"]
+outcomes = ["Make a first request for text and tables"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/textract/latest/dg/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-amazon-translate"
+title = "Getting started with Amazon Translate"
+url = "https://docs.aws.amazon.com/translate/latest/dg/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Translate"]
+skills = ["speech-language-ai"]
+outcomes = ["Translate a first text"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/translate/latest/dg/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-how-bedrock-data-automation-works"
+title = "How Bedrock Data Automation works"
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/bda-how-it-works.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Bedrock"]
+skills = ["ai-pipelines"]
+outcomes = ["Use confidence scores to decide what a person must check"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock/latest/userguide/bda-how-it-works.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-comprehend"
+title = "What is Amazon Comprehend?"
+url = "https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Comprehend"]
+skills = ["speech-language-ai"]
+outcomes = ["Describe what text analysis can find"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-rekognition"
+title = "What is Amazon Rekognition?"
+url = "https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Rekognition"]
+skills = ["document-vision-ai"]
+outcomes = ["Describe what can be found in images and video"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-textract"
+title = "What is Amazon Textract?"
+url = "https://docs.aws.amazon.com/textract/latest/dg/what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Textract"]
+skills = ["document-vision-ai"]
+outcomes = ["Describe what can be read from a document"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/textract/latest/dg/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-transcribe"
+title = "What is Amazon Transcribe?"
+url = "https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Transcribe"]
+skills = ["speech-language-ai"]
+outcomes = ["Describe the ways to turn speech into text"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "getting-started-with-amazon-comprehend"
+title = "Getting Started with Amazon Comprehend"
+url = "https://skillbuilder.aws/learn/UJP5BWF9QA/getting-started-with-amazon-comprehend/5RH7N6SY7G"
+kind = "course"
+level = "beginner"
+minutes = 90
+access = "free"
+services = ["Amazon Comprehend"]
+skills = ["ai-services", "speech-language-ai"]
+outcomes = ["Extract sentiment and entities from text"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Generative AI Ramp-Up Guide (May 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"

@@ -1,0 +1,121 @@
+schema_version = 1
+
+[domain]
+id = "healthcare"
+name = "Healthcare"
+order = 61
+group = "Research and industry"
+family = "health-life-sciences"
+summary = "Handling patient records and medical images responsibly."
+aws_categories = ["Healthcare", "Healthcare and Life Sciences"]
+keywords = ["healthcare", "health", "healthlake", "hipaa", "medical", "clinical", "fhir", "dicom", "patient", "healthimaging"]
+
+[[skill]]
+id = "health-compliance"
+name = "Health data responsibility"
+area = "Concepts"
+level = "beginner"
+summary = "Privacy duties, eligible services and what a cloud provider does not do for you."
+check = "list what you must do yourself before storing patient data"
+requires = ["shared-responsibility"]
+
+[[skill]]
+id = "health-data-standards"
+name = "Health data platforms"
+area = "Data"
+level = "intermediate"
+summary = "FHIR records and medical images on AWS."
+check = "store and query records in a standard format"
+without_aws = true
+requires = ["health-compliance", "analytics-concepts"]
+
+[[skill]]
+id = "medical-imaging"
+name = "Medical images"
+area = "Data"
+level = "intermediate"
+summary = "Storing scans in the DICOM format and finding them again quickly."
+check = "import a test scan and retrieve one image from it"
+requires = ["health-compliance", "s3-basics"]
+
+[[skill]]
+id = "clinical-workflows"
+name = "AI for clinical work"
+area = "Care"
+level = "intermediate"
+summary = "AI help with visit notes, medical coding and patient contact, with staff checking the result."
+check = "decide which clinical task AI may draft and who must approve it"
+requires = ["health-compliance", "ai-services"]
+
+[[skill]]
+id = "health-analytics"
+name = "Health analytics"
+area = "Data"
+level = "advanced"
+summary = "Combining de-identified sources for research and operations."
+check = "build an analysis that protects privacy and state its limits"
+requires = ["health-data-standards", "data-lake", "data-protection"]
+
+[[project]]
+id = "privacy-checklist"
+title = "Privacy checklist for a clinic app"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["health-compliance"]
+brief = "Write the checklist a small clinic should finish before storing patient data."
+criteria = [
+  "Separates the duties of the provider and the clinic",
+  "Covers access, retention and breach response",
+  "Cites public guidance",
+]
+artifacts = ["Checklist", "Data-flow diagram"]
+free_option = "A paper exercise; never use real patient data."
+
+[[project]]
+id = "synthetic-records"
+title = "Query synthetic health records"
+level = "intermediate"
+hours = 12
+cost = "low-cost"
+skills = ["health-data-standards"]
+brief = "Generate synthetic patients, store them in a standard format and answer three questions."
+criteria = [
+  "Only synthetic data is used",
+  "Records validate against the standard",
+  "Queries are documented",
+]
+artifacts = ["Loading code", "Query results"]
+free_option = "Synthea and an open-source FHIR server run locally."
+
+[[project]]
+id = "visit-note-review"
+title = "Reviewing AI-drafted visit notes"
+level = "intermediate"
+hours = 8
+cost = "local"
+skills = ["clinical-workflows"]
+brief = "Write invented visits, have a model draft the notes, and measure what a reviewer must correct."
+criteria = [
+  "Every visit is invented, with no real patient data",
+  "Missing and made-up facts are counted separately",
+  "The approval step names who signs off and what they check",
+]
+artifacts = ["Scored notes", "Approval checklist"]
+free_option = "Any small local language model is enough."
+
+[[project]]
+id = "cohort-study"
+title = "Privacy-aware cohort analysis"
+level = "advanced"
+hours = 20
+cost = "low-cost"
+skills = ["health-analytics"]
+brief = "Build a de-identified cohort and test whether anyone could be re-identified."
+criteria = [
+  "Small groups are suppressed",
+  "Re-identification risk is measured",
+  "Access is logged",
+]
+artifacts = ["Pipeline code", "Risk report"]
+free_option = "Use synthetic data with local tools."

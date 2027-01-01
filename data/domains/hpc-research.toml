@@ -1,0 +1,95 @@
+schema_version = 1
+
+[domain]
+id = "hpc-research"
+name = "High performance and research computing"
+order = 60
+group = "Research and industry"
+summary = "Running simulations and large analyses on clusters and batch systems."
+aws_categories = ["High Performance Computing", "HPC", "Academic Research"]
+keywords = ["hpc", "high performance computing", "parallelcluster", "aws batch", "research", "scientific", "simulation"]
+
+[[skill]]
+id = "hpc-concepts"
+name = "HPC concepts"
+area = "Concepts"
+level = "beginner"
+summary = "Tightly and loosely coupled work, scaling limits and queues."
+check = "predict whether a job will run faster on more machines"
+without_aws = true
+requires = ["ec2-basics"]
+
+[[skill]]
+id = "aws-batch"
+name = "Batch computing with AWS Batch"
+area = "Batch"
+level = "intermediate"
+summary = "Running thousands of independent container jobs."
+check = "run an array job on Spot capacity and survive interruptions"
+requires = ["hpc-concepts", "container-basics", "iam-basics"]
+
+[[skill]]
+id = "parallelcluster"
+name = "Clusters with AWS ParallelCluster"
+area = "Clusters"
+level = "intermediate"
+summary = "Building a scheduler-based cluster on demand."
+check = "create a cluster, run a parallel job and delete the cluster"
+requires = ["hpc-concepts", "vpc-basics"]
+
+[[skill]]
+id = "hpc-performance"
+name = "HPC storage and networking"
+area = "Performance"
+level = "advanced"
+summary = "Parallel file systems, Elastic Fabric Adapter and scaling tests."
+check = "run a scaling study and find what limits it"
+requires = ["parallelcluster", "block-file-storage"]
+
+[[project]]
+id = "scaling-study"
+title = "Scaling study on your laptop"
+level = "beginner"
+hours = 5
+cost = "local"
+skills = ["hpc-concepts"]
+brief = "Run a parallel program with 1 to N processes and compare it with the ideal."
+criteria = [
+  "Speed-up is plotted against the ideal",
+  "The limit is explained",
+  "Runs are repeated and averaged",
+]
+artifacts = ["Code", "Scaling chart"]
+free_option = "Use the cores in your computer."
+
+[[project]]
+id = "parameter-sweep"
+title = "Parameter sweep on batch"
+level = "intermediate"
+hours = 12
+cost = "low-cost"
+skills = ["aws-batch"]
+brief = "Run a research parameter sweep as an array of container jobs."
+criteria = [
+  "Interrupted jobs resume or retry",
+  "Results are traceable to inputs",
+  "Cost per run is reported",
+]
+artifacts = ["Container and job definition", "Results summary"]
+free_option = "Run the sweep with GNU parallel and containers."
+
+[[project]]
+id = "reproducible-science"
+title = "Reproducible cluster experiment"
+level = "advanced"
+hours = 22
+cost = "billable"
+skills = ["hpc-performance", "parallelcluster"]
+brief = "Reproduce a published computational result on a cluster built from code."
+criteria = [
+  "Another person can repeat it from the repository",
+  "A scaling study is included",
+  "Differences from the paper are discussed",
+]
+artifacts = ["Cluster configuration", "Replication report"]
+free_option = "Reproduce a reduced version on one machine."

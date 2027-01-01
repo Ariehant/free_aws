@@ -1,0 +1,220 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-for-sap-fundamentals"
+title = "AWS for SAP Fundamentals"
+url = "https://skillbuilder.aws/learn/EWES368AU8/aws-for-sap-fundamentals/2NEKS1VP7V"
+kind = "course"
+level = "beginner"
+minutes = 45
+access = "free"
+services = ["SAP on AWS"]
+skills = ["sap-cloud-concepts", "sap-on-aws"]
+outcomes = ["Describe SAP adoption, licensing and support on AWS"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/EWES368AU8/aws-for-sap-fundamentals/2NEKS1VP7V"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-architecture-guidelines-and-decisions"
+title = "Architecture guidelines and decisions"
+url = "https://docs.aws.amazon.com/sap/latest/general/arch-guide-architecture-guidelines-and-decisions.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["enterprise-resilience"]
+outcomes = ["Choose an availability pattern for SAP"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sap/latest/general/arch-guide-architecture-guidelines-and-decisions.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-general-sap-guides"
+title = "General SAP guides"
+url = "https://docs.aws.amazon.com/sap/latest/general/welcome.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["SAP on AWS"]
+skills = ["sap-on-aws"]
+outcomes = ["Find the planning guides for an SAP deployment"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sap/latest/general/welcome.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-aws-systems-manager-for-sap"
+title = "Get started with AWS Systems Manager for SAP"
+url = "https://docs.aws.amazon.com/ssm-sap/latest/userguide/get-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Systems Manager"]
+skills = ["sap-operations"]
+outcomes = ["Register a HANA database for automation"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/ssm-sap/latest/userguide/get-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-resilience-lifecycle-framework"
+title = "Resilience lifecycle framework"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/resilience-lifecycle-framework/introduction.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["enterprise-resilience"]
+outcomes = ["Set, test and revisit resilience goals"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/resilience-lifecycle-framework/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-sap-hana-high-availability-and-disaster-recovery"
+title = "SAP HANA high availability and disaster recovery"
+url = "https://docs.aws.amazon.com/sap/latest/sap-hana/hana-ops-ha-dr.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["enterprise-resilience"]
+outcomes = ["Compare HANA recovery options"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sap/latest/sap-hana/hana-ops-ha-dr.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-sap-hana-on-aws-operations-guide"
+title = "SAP HANA on AWS Operations Guide"
+url = "https://docs.aws.amazon.com/sap/latest/sap-hana/sap-hana-on-aws-operations.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["sap-operations"]
+outcomes = ["Run and maintain SAP HANA"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sap/latest/sap-hana/sap-hana-on-aws-operations.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-sap-lens"
+title = "SAP Lens (AWS Well-Architected Framework)"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/sap-lens/sap-lens.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["SAP on AWS"]
+skills = ["sap-on-aws", "enterprise-resilience"]
+outcomes = ["Review an SAP design for resilience and cost"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/sap-lens/sap-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-sap-on-aws-overview"
+title = "SAP on AWS Overview"
+url = "https://docs.aws.amazon.com/sap/latest/general/overview-sap-on-aws.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["sap-cloud-concepts"]
+outcomes = ["Describe the ways to run SAP on AWS"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sap/latest/general/overview-sap-on-aws.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-sap-on-aws-planning"
+title = "SAP on AWS Planning"
+url = "https://docs.aws.amazon.com/sap/latest/general/overview-sap-planning.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["sap-on-aws"]
+outcomes = ["Plan accounts, sizing and support for SAP"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sap/latest/general/overview-sap-planning.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-systems-manager-for-sap"
+title = "What is AWS Systems Manager for SAP?"
+url = "https://docs.aws.amazon.com/ssm-sap/latest/userguide/what-is-ssm-for-sap.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Systems Manager"]
+skills = ["sap-operations"]
+outcomes = ["Describe how SAP tasks can be automated"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/ssm-sap/latest/userguide/what-is-ssm-for-sap.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "architecting-sap-on-aws"
+title = "Architecting SAP on AWS"
+url = "https://skillbuilder.aws/search?searchText=architecting-sap-on-aws"
+kind = "course"
+level = "intermediate"
+minutes = 210
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["sap-on-aws"]
+outcomes = ["Apply the SAP Lens to a planned landscape", "Choose migration tools for an SAP system"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=designing-and-deploying-sap-workloads-on-aws"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. Access is not shown"
+
+[[resource]]
+id = "designing-and-deploying-sap-workloads-on-aws"
+title = "Designing and Deploying SAP Workloads on AWS"
+url = "https://skillbuilder.aws/search?searchText=designing-and-deploying-sap-workloads-on-aws"
+kind = "course"
+level = "intermediate"
+minutes = 60
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["sap-on-aws"]
+outcomes = ["Choose a deployment pattern and storage layout for SAP HANA"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=designing-and-deploying-sap-workloads-on-aws"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. Access is not shown"

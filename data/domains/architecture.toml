@@ -1,0 +1,113 @@
+schema_version = 1
+
+[domain]
+id = "architecture"
+name = "Solutions architecture"
+order = 2
+group = "Start here"
+summary = "Turning requirements into systems that stay available, secure and affordable."
+aws_categories = ["Architecture", "Solutions Architecture"]
+keywords = ["architecting", "well architected", "solutions architect", "resilience", "resiliency", "disaster recovery", "high availability", "architecture"]
+
+[[skill]]
+id = "architecture-basics"
+name = "Reading and drawing architectures"
+area = "Design"
+level = "beginner"
+summary = "Common building blocks, diagrams and patterns such as the three-tier web application."
+check = "draw a three-tier application and explain how a request flows through it"
+requires = ["aws-core-services", "aws-global-infrastructure"]
+
+[[skill]]
+id = "well-architected"
+name = "AWS Well-Architected Framework"
+area = "Design"
+level = "intermediate"
+summary = "Six pillars for judging whether a design is sound: operations, security, reliability, performance, cost and sustainability."
+check = "review a design against the six pillars and rank its risks"
+requires = ["architecture-basics"]
+
+[[skill]]
+id = "high-availability"
+name = "High availability"
+area = "Reliability"
+level = "intermediate"
+summary = "Removing single points of failure with several Availability Zones, health checks and scaling."
+check = "find every single point of failure in a diagram and remove it"
+requires = ["architecture-basics", "load-balancing"]
+
+[[skill]]
+id = "disaster-recovery"
+name = "Disaster recovery"
+area = "Reliability"
+level = "advanced"
+summary = "Recovery objectives and the trade-off between backup, pilot light, warm standby and active-active."
+check = "choose a recovery strategy from a stated RTO and RPO"
+requires = ["high-availability", "backup-recovery"]
+
+[[skill]]
+id = "sustainable-architecture"
+name = "Sustainable architecture"
+area = "Design"
+level = "intermediate"
+summary = "Reducing the energy and resources a workload uses."
+check = "name three changes that would lower the footprint of a workload"
+requires = ["well-architected"]
+
+[[skill]]
+id = "complex-design"
+name = "Designing complex systems"
+area = "Design"
+level = "advanced"
+summary = "Weighing conflicting requirements across accounts, teams and Regions."
+check = "present a multi-account design and defend its trade-offs"
+requires = ["well-architected", "high-availability"]
+recommends = ["multi-account", "event-driven"]
+
+[[project]]
+id = "three-tier-diagram"
+title = "Diagram a three-tier web application"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["architecture-basics"]
+brief = "Design a small online shop on paper: users, web layer, data layer and where each piece runs."
+criteria = [
+  "Shows Regions, Availability Zones and network boundaries",
+  "Every arrow is labelled with what flows along it",
+  "Lists three things that could fail",
+]
+artifacts = ["Diagram as an image and an editable file", "Short README"]
+free_option = "AWS publishes its architecture icons for free, and diagrams.net runs in a browser."
+
+[[project]]
+id = "resilient-web-app"
+title = "Web application that survives a zone failure"
+level = "intermediate"
+hours = 12
+cost = "billable"
+skills = ["high-availability", "well-architected"]
+brief = "Deploy a small web application across two Availability Zones, then prove it keeps working when one part disappears."
+criteria = [
+  "The application answers while one instance is terminated",
+  "A before-and-after review covers all six pillars",
+  "Everything is deleted at the end, with proof",
+]
+artifacts = ["Architecture diagram", "Failure test log", "Pillar review"]
+free_option = "Run two copies behind a local load balancer in containers and stop one."
+
+[[project]]
+id = "recovery-drill"
+title = "Disaster recovery plan and drill"
+level = "advanced"
+hours = 14
+cost = "billable"
+skills = ["disaster-recovery", "complex-design"]
+brief = "Write a recovery plan for a stateful application, restore it in a second location and measure how long it took."
+criteria = [
+  "States RTO and RPO and shows measured values",
+  "Restore steps can be followed by someone else",
+  "Lists what the drill revealed and what changed",
+]
+artifacts = ["Recovery runbook", "Timed drill report"]
+free_option = "Rehearse with a local database: back up, destroy, restore and time it."

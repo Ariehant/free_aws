@@ -1,0 +1,95 @@
+schema_version = 1
+
+[domain]
+id = "cloud-business"
+name = "Cloud for business and leadership"
+order = 70
+group = "Lead and decide"
+summary = "Making decisions about cloud without writing code."
+aws_categories = ["Business", "Cloud Adoption", "Leadership", "Business Essentials"]
+keywords = ["business value", "cloud adoption framework", "decision maker", "leader", "leaders", "executive", "cloud economics", "sales accreditation", "business professional"]
+
+[[skill]]
+id = "cloud-business-value"
+name = "Business value of cloud"
+area = "Value"
+level = "beginner"
+summary = "Agility, risk and cost in terms a board would accept."
+check = "make a case for or against moving one system"
+requires = ["cloud-concepts"]
+
+[[skill]]
+id = "cloud-adoption"
+name = "Cloud Adoption Framework"
+area = "Change"
+level = "intermediate"
+summary = "Preparing people, governance and platforms for change."
+check = "score readiness and name the first gap to close"
+requires = ["cloud-business-value"]
+
+[[skill]]
+id = "ai-for-leaders"
+name = "AI strategy for leaders"
+area = "Change"
+level = "intermediate"
+summary = "Choosing worthwhile uses of AI and managing their risk."
+check = "rank five AI ideas by value, feasibility and risk"
+requires = ["cloud-business-value", "genai-concepts"]
+
+[[skill]]
+id = "cloud-transformation"
+name = "Leading a transformation"
+area = "Change"
+level = "advanced"
+summary = "Operating models, skills and measuring progress."
+check = "set up a small team, a goal and a measure for the first ninety days"
+requires = ["cloud-adoption"]
+recommends = ["finops"]
+
+[[project]]
+id = "business-case"
+title = "One-page business case"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["cloud-business-value"]
+brief = "Write the case for moving one system, including what would make you say no."
+criteria = [
+  "Costs cover staff time as well as infrastructure",
+  "Names the biggest risk",
+  "Gives a clear decision to make",
+]
+artifacts = ["One-page memo"]
+free_option = "A writing exercise with public figures."
+
+[[project]]
+id = "readiness-review"
+title = "Readiness review"
+level = "intermediate"
+hours = 8
+cost = "local"
+skills = ["cloud-adoption"]
+brief = "Review the readiness of an organisation you know and propose three actions."
+criteria = [
+  "Covers people as well as technology",
+  "Each action has an owner",
+  "Evidence is separated from opinion",
+]
+artifacts = ["Readiness scorecard", "Action plan"]
+free_option = "A document exercise; remove confidential details."
+
+[[project]]
+id = "ninety-day-plan"
+title = "Ninety-day transformation plan"
+level = "advanced"
+hours = 12
+cost = "local"
+skills = ["cloud-transformation"]
+brief = "Plan the first ninety days of a cloud programme with measurable results."
+criteria = [
+  "Success and stopping criteria are defined",
+  "Training needs are planned",
+  "Weekly review questions are listed",
+]
+artifacts = ["Plan", "Metrics sheet"]
+free_option = "A planning exercise."

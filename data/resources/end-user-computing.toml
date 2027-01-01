@@ -1,0 +1,89 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-workspaces-getting-started"
+title = "Amazon WorkSpaces: Getting Started"
+url = "https://skillbuilder.aws/learn/1N5AK7HB4P/amazon-workspaces--getting-started/ETYR8QEKKY"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon WorkSpaces"]
+skills = ["euc-concepts", "workspaces-deploy"]
+outcomes = ["Explain how cloud desktops are delivered and managed"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/1N5AK7HB4P/amazon-workspaces--getting-started/ETYR8QEKKY"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-get-started-with-amazon-workspaces-applications"
+title = "Get Started with Amazon WorkSpaces Applications"
+url = "https://docs.aws.amazon.com/appstream2/latest/developerguide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon WorkSpaces Applications"]
+skills = ["app-streaming"]
+outcomes = ["Stream a sample application to a browser"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/appstream2/latest/developerguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-monitor-workspaces-personal"
+title = "Monitor WorkSpaces Personal (Amazon WorkSpaces)"
+url = "https://docs.aws.amazon.com/workspaces/latest/adminguide/amazon-workspaces-monitoring.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon WorkSpaces", "Amazon CloudWatch"]
+skills = ["euc-operations"]
+outcomes = ["Track desktop health and connection failures"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/workspaces/latest/adminguide/amazon-workspaces-monitoring.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-workspaces"
+title = "What is Amazon WorkSpaces?"
+url = "https://docs.aws.amazon.com/workspaces/latest/adminguide/amazon-workspaces.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["Amazon WorkSpaces"]
+skills = ["euc-concepts", "workspaces-deploy"]
+outcomes = ["Compare personal and pooled desktops"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/workspaces/latest/adminguide/amazon-workspaces.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "introduction-to-aws-end-user-computing-services"
+title = "Introduction to AWS End User Computing Services"
+url = "https://skillbuilder.aws/learn/KR1BRQ9KRE/introduction-to-aws-end-user-computing-services/YKT5AN61G6"
+kind = "course"
+level = "beginner"
+minutes = 30
+access = "free"
+services = ["Amazon WorkSpaces"]
+skills = ["euc-concepts"]
+outcomes = ["Compare full desktops with streamed applications"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/KR1BRQ9KRE/introduction-to-aws-end-user-computing-services/YKT5AN61G6"
+method = "search-index"
+supports = "Title, level, duration and free access"

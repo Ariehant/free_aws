@@ -1,0 +1,105 @@
+schema_version = 1
+
+[domain]
+id = "serverless"
+name = "Serverless and integration"
+order = 14
+group = "Build and run"
+summary = "Running code and connecting systems without managing servers."
+aws_categories = ["Serverless", "Application Integration"]
+keywords = ["lambda", "serverless", "api gateway", "step functions", "eventbridge", "sqs", "sns", "event driven", "application integration"]
+
+[[skill]]
+id = "lambda-basics"
+name = "Functions with AWS Lambda"
+area = "Functions"
+level = "beginner"
+summary = "Running code in response to an event and paying only while it runs."
+check = "write a function, trigger it and read its logs"
+requires = ["aws-core-services"]
+recommends = ["iam-basics"]
+
+[[skill]]
+id = "api-gateway"
+name = "Web APIs with API Gateway"
+area = "APIs"
+level = "intermediate"
+summary = "Publishing HTTP APIs backed by functions."
+check = "publish an API with validation, throttling and authorisation"
+requires = ["lambda-basics", "iam-basics"]
+
+[[skill]]
+id = "event-driven"
+name = "Events, queues and topics"
+area = "Integration"
+level = "intermediate"
+summary = "Decoupling systems with SQS, SNS and EventBridge."
+check = "explain what happens to a message when its consumer fails"
+requires = ["lambda-basics"]
+
+[[skill]]
+id = "step-functions"
+name = "Workflows with Step Functions"
+area = "Integration"
+level = "intermediate"
+summary = "Coordinating several steps with retries and error handling."
+check = "turn a multi-step process into a state machine with retries"
+requires = ["lambda-basics"]
+
+[[skill]]
+id = "serverless-production"
+name = "Production serverless applications"
+area = "Design"
+level = "advanced"
+summary = "Idempotency, observability, limits and safe deployment."
+check = "run a serverless application that handles duplicates and partial failure"
+requires = ["api-gateway", "event-driven", "dynamodb-basics"]
+recommends = ["step-functions", "observability"]
+
+[[project]]
+id = "thumbnail-function"
+title = "Image thumbnail function"
+level = "beginner"
+hours = 4
+cost = "low-cost"
+skills = ["lambda-basics"]
+brief = "Create a function that makes a thumbnail whenever a picture is uploaded."
+criteria = [
+  "A thumbnail appears without manual steps",
+  "A non-image file is rejected cleanly",
+  "The function can reach only the buckets it needs",
+]
+artifacts = ["Function code with tests", "Event diagram"]
+free_option = "Run the function locally with the open-source AWS SAM CLI."
+
+[[project]]
+id = "order-pipeline"
+title = "Order pipeline with queues"
+level = "intermediate"
+hours = 12
+cost = "low-cost"
+skills = ["api-gateway", "event-driven"]
+brief = "Accept orders over an API, queue them and process them so that a crash loses nothing."
+criteria = [
+  "Killing the worker loses no orders",
+  "Poison messages end up in a dead-letter queue",
+  "The API rejects malformed input",
+]
+artifacts = ["Infrastructure as code", "Failure test recording"]
+free_option = "A local emulator plus the SAM CLI covers the whole flow."
+
+[[project]]
+id = "serverless-saas"
+title = "Serverless product with real operations"
+level = "advanced"
+hours = 25
+cost = "billable"
+skills = ["serverless-production"]
+brief = "Ship a small multi-user service with authentication, tracing, alarms and automated deployment."
+criteria = [
+  "Replayed events cause no double effects",
+  "An alarm fires in a staged failure",
+  "A deployment can be rolled back in minutes",
+]
+artifacts = ["Live demo or recording", "Operations runbook", "Cost report"]
+free_option = "Develop locally with emulators; deploy briefly for the demonstration, then delete."

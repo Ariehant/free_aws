@@ -1,0 +1,97 @@
+schema_version = 1
+
+[domain]
+id = "maps-geospatial"
+name = "Maps and geospatial"
+order = 43
+group = "Devices and physical systems"
+family = "space-geospatial"
+summary = "Adding maps, routes and location questions to applications."
+aws_categories = ["Geospatial"]
+keywords = ["geospatial", "location service", "maps", "routing", "geofence", "gis", "spatial", "tracking"]
+
+[[skill]]
+id = "geospatial-concepts"
+name = "Geospatial data concepts"
+area = "Concepts"
+level = "beginner"
+summary = "Coordinates, rasters, vectors and satellite bands."
+check = "explain the difference between raster and vector data and reproject a point"
+without_aws = true
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "location-services"
+name = "Maps, routing and tracking"
+area = "Applications"
+level = "intermediate"
+summary = "Adding maps, search and geofences with Amazon Location Service."
+check = "raise an event when a tracked asset leaves an area"
+requires = ["geospatial-concepts", "iam-basics"]
+
+[[skill]]
+id = "asset-tracking"
+name = "Tracking and geofences"
+area = "Applications"
+level = "intermediate"
+summary = "Following things that move and reacting when they cross a line."
+check = "raise an alert when a vehicle leaves an area, without false alarms"
+requires = ["location-services", "lambda-basics"]
+
+[[skill]]
+id = "spatial-analysis"
+name = "Spatial analysis with SQL"
+area = "Analysis"
+level = "advanced"
+summary = "Joining data by place, distance and area at scale."
+check = "answer which customers live within an hour of a shop, and check the answer"
+requires = ["geospatial-concepts", "athena-sql"]
+recommends = ["redshift"]
+
+[[project]]
+id = "map-your-area"
+title = "Map something useful near you"
+level = "beginner"
+hours = 5
+cost = "local"
+skills = ["geospatial-concepts"]
+brief = "Map ten things your neighbours need and explain the choices you made."
+criteria = [
+  "The source and date of every point are given",
+  "The map projection is named",
+  "It is usable without colour",
+]
+artifacts = ["Map", "Data file", "Short note"]
+free_option = "OpenStreetMap data and open-source tools are free."
+
+[[project]]
+id = "delivery-fence"
+title = "Late delivery alert"
+level = "intermediate"
+hours = 10
+cost = "low-cost"
+skills = ["asset-tracking"]
+brief = "Simulate a van, draw an area around the destination and tell the customer when it is close."
+criteria = [
+  "Alerts come once, not every few seconds",
+  "Missing positions are handled",
+  "Position data is deleted after a stated time",
+]
+artifacts = ["Simulator", "Application code", "Privacy note"]
+free_option = "Use an open-source map server and a simulated vehicle."
+
+[[project]]
+id = "best-place-for-a-clinic"
+title = "Where should the next clinic go?"
+level = "advanced"
+hours = 14
+cost = "low-cost"
+skills = ["spatial-analysis"]
+brief = "Use public population and transport data to rank three places for a new clinic."
+criteria = [
+  "Distance is travel distance or its error is stated",
+  "The ranking changes are shown when one assumption changes",
+  "People the data misses are named",
+]
+artifacts = ["Queries", "Ranked map", "Assumptions list"]
+free_option = "Use PostGIS or DuckDB with open data on your computer."

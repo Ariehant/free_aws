@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Prebuilt paths</h1>
+<p class="lead">Ready to follow, using only training confirmed as free, at {{ hours }} hours a week. <span class="needs-js">For one that fits what you already know, <a href="{{ p.base }}/build/">build your own</a>.</span></p>
+{% for (label, goals) in goals %}<section><h2>{{ label }}</h2><ul class="goals">{% for g in goals %}<li><a href="{{ p.base }}/paths/{{ g.id }}/">{{ g.name }}</a><p>{{ g.summary }}</p></li>{% endfor %}</ul></section>{% endfor %}
+<section><h2>By subject</h2>
+{% for (group, list) in groups %}<h3>{{ group }}</h3><ul class="plain">{% for d in list %}<li><b>{{ d.name }}</b>: <a href="{{ p.base }}/paths/{{ d.id }}-beginner/">beginner</a>, <a href="{{ p.base }}/paths/{{ d.id }}-intermediate/">intermediate</a>, <a href="{{ p.base }}/paths/{{ d.id }}-advanced/">advanced</a></li>{% endfor %}</ul>{% endfor %}
+</section>
+{% endblock %}

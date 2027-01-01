@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="text">
+<h1>How this works</h1>
+<h2>How a path is made</h2>
+<p>Skills are connected by what must be learned first. When you choose a goal, we collect everything it depends on, leave out what you already know, put the rest in order and choose a resource for each part. The same answers always give the same path. No AI model is involved.</p>
+<p>Resources are ranked by how many needed skills they cover, whether they are free, how well the level fits and how long they take. The subjects, skill order and projects are our own editorial judgement, not AWS's.</p>
+<h2>Where the information comes from</h2>
+<p>AWS's terms do not allow its training site to be crawled, so this is a hand-picked selection, not the full catalog. Facts come from AWS documentation, AWS's published training guides, and a search engine's copy of course pages. Each record lists its source and the date we checked it, and says when the course page itself was not read. If we could not confirm something, we say so instead of guessing. We never copy course content, quizzes or anything behind a sign-in. The full rules are in the <a href="{{ p.repo }}/blob/main/docs/DATA_SOURCING.md">data-sourcing policy</a>.</p>
+<h2>What “free” means here</h2>
+<p>“Free” means you can take the training without paying. You may still need a free AWS Skill Builder or AWS Builder ID sign-in. Prices and access change, so check the page before you rely on it.</p>
+<h2>Your privacy</h2>
+<p>There is no account, no analytics and no third-party script. Your answers, progress and notes stay in this browser's storage. Clearing your browser data deletes them, so <a href="{{ p.base }}/my/">export a copy</a> if they matter to you.</p>
+<h2>Something wrong?</h2>
+<p>Links break and courses are retired. <a href="{{ p.repo }}/issues">Report it</a>, or fix the record yourself: it is a small text file.</p>
+</div>
+{% endblock %}

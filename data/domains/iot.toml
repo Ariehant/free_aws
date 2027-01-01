@@ -1,0 +1,105 @@
+schema_version = 1
+
+[domain]
+id = "iot"
+name = "Internet of Things"
+order = 40
+group = "Devices and physical systems"
+summary = "Connecting, managing and learning from devices."
+aws_categories = ["Internet of Things", "IoT"]
+keywords = ["iot", "internet of things", "greengrass", "sitewise", "twinmaker", "freertos", "mqtt", "edge"]
+notice = "AWS IoT Analytics, AWS IoT Events and Greengrass V1 have been retired. Use Greengrass V2."
+
+[[skill]]
+id = "iot-concepts"
+name = "IoT concepts"
+area = "Concepts"
+level = "beginner"
+summary = "Devices, messages, gateways and why connections drop."
+check = "describe the path of a sensor reading to a dashboard"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "iot-core"
+name = "Connecting devices with AWS IoT Core"
+area = "Connectivity"
+level = "intermediate"
+summary = "MQTT, certificates, rules and device shadows."
+check = "connect a device securely and keep its state while it is offline"
+requires = ["iot-concepts", "iam-basics"]
+
+[[skill]]
+id = "greengrass-edge"
+name = "Edge computing with AWS IoT Greengrass"
+area = "Edge"
+level = "intermediate"
+summary = "Running and updating software on devices."
+check = "deploy a component to a device and roll it back"
+requires = ["iot-core"]
+
+[[skill]]
+id = "iot-data"
+name = "IoT data and digital twins"
+area = "Data"
+level = "intermediate"
+summary = "Routing, storing and modelling device data."
+check = "route device data to storage and spot a faulty sensor"
+requires = ["iot-core"]
+recommends = ["analytics-concepts"]
+
+[[skill]]
+id = "iot-fleet-security"
+name = "Securing and managing device fleets"
+area = "Fleet"
+level = "advanced"
+summary = "Provisioning, remote updates and anomaly detection."
+check = "update a fleet in stages and isolate a compromised device"
+requires = ["iot-core", "greengrass-edge"]
+
+[[project]]
+id = "virtual-sensor"
+title = "Virtual temperature sensor"
+level = "beginner"
+hours = 4
+cost = "local"
+skills = ["iot-concepts"]
+brief = "Simulate a sensor that publishes readings and a small dashboard that shows them."
+criteria = [
+  "Readings survive a dropped connection",
+  "Bad values are rejected",
+  "Message format is documented",
+]
+artifacts = ["Simulator and dashboard code"]
+free_option = "Use an open-source MQTT broker on your computer."
+
+[[project]]
+id = "edge-gateway"
+title = "Edge gateway with offline mode"
+level = "intermediate"
+hours = 14
+cost = "low-cost"
+skills = ["iot-core", "greengrass-edge"]
+brief = "Turn a small computer into a gateway that filters data locally and catches up after an outage."
+criteria = [
+  "No reading is lost during a ten-minute outage",
+  "Each device has its own certificate",
+  "A software update is rolled back",
+]
+artifacts = ["Gateway component code", "Outage test log"]
+free_option = "Run the gateway in a Linux virtual machine against a local broker."
+
+[[project]]
+id = "fleet-update"
+title = "Staged fleet update"
+level = "advanced"
+hours = 18
+cost = "low-cost"
+skills = ["iot-fleet-security"]
+brief = "Manage fifty simulated devices and roll out an update that stops itself when devices fail."
+criteria = [
+  "A bad update stops after the first group",
+  "A misbehaving device is quarantined",
+  "Fleet state is visible at a glance",
+]
+artifacts = ["Fleet simulator", "Rollout report"]
+free_option = "Simulate devices in containers with a local broker."

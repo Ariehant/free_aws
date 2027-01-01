@@ -1,0 +1,37 @@
+{% macro step(s, p, tick) %}
+<li class="step {{ s.kind }}">
+<div class="body">
+<p class="meta"><span class="kind">{{ s.kind_label }}</span>
+{%- if !s.time.is_empty() %} <span>{{ s.time }}</span>{% endif %}
+{%- if !s.weeks.is_empty() %} <span>{{ s.weeks }}</span>{% endif %}
+{%- for (slug, label) in s.badges %} <span class="badge {{ slug }}">{{ label }}</span>{% endfor %}</p>
+<h3>{% if s.href.is_empty() %}{{ s.title }}{% else %}<a href="{{ s.href }}">{{ s.title }}</a>{% endif %}</h3>
+{% if let Some(first) = s.reasons.first() %}<p class="why">{{ first }}</p>{% endif %}
+{% if !s.checks.is_empty() %}<ul class="can">{% for c in s.checks %}<li>I can {{ c }}.</li>{% endfor %}</ul>{% endif %}
+{% if s.reasons.len() > 1 %}<ul class="more">{% for r in s.reasons.iter().skip(1) %}<li>{{ r }}</li>{% endfor %}</ul>{% endif %}
+{% if !s.brief.is_empty() %}<p>{{ s.brief }}</p>{% endif %}
+{% if !s.alternatives.is_empty() %}<details><summary>{% if s.kind == "gap" %}What we left out{% else %}Alternatives{% endif %}</summary><ul>
+{% for a in s.alternatives %}<li><a href="{{ a.url }}">{{ a.title }}</a> <span class="badge {{ a.access }}">{{ a.access_label }}</span></li>{% endfor %}
+</ul></details>{% endif %}
+{% if tick && s.kind != "gap" %}<div class="controls needs-js"><label class="tick"><input type="checkbox" data-step="{{ s.json }}"> Done</label></div>{% endif %}
+</div>
+</li>
+{% endmacro %}
+
+{% macro resource(r, p) %}
+<li class="card{% if r.retired %} retired{% endif %}" id="{{ r.id }}">
+<p class="meta"><span>{{ r.kind }}</span> <span>{{ r.level }}</span> <span>{{ r.time }}</span>
+<span class="badge {{ r.access }}">{{ r.access_label }}</span>
+{%- if r.own_account %} <span class="badge billable">Uses your AWS account</span>{% endif %}
+{%- if !r.earns.is_empty() %} <span class="badge award">{{ r.earns }}</span>{% endif %}
+{%- if r.retired %} <span class="badge unverified">{{ r.status }}</span>{% endif %}</p>
+<h3>{% if r.retired %}{{ r.title }}{% else %}<a href="{{ r.url }}">{{ r.title }}</a>{% endif %}</h3>
+{% if !r.status_note.is_empty() %}<p>{{ r.status_note }}</p>{% endif %}
+{% if !r.outcomes.is_empty() %}<ul>{% for o in r.outcomes %}<li>{{ o }}</li>{% endfor %}</ul>{% endif %}
+<p>Teaches {% for (id, name) in r.skills %}{% if !loop.first %}, {% endif %}<a href="{{ p.base }}/skills/{{ id }}/">{{ name }}</a>{% endfor %}</p>
+{% if !r.prerequisites.is_empty() %}<p>Know first: {% for (id, name) in r.prerequisites %}{% if !loop.first %}, {% endif %}<a href="{{ p.base }}/skills/{{ id }}/">{{ name }}</a>{% endfor %}</p>{% endif %}
+<details class="fine"><summary>How we checked this</summary>
+<p>{% if r.verified_on.is_empty() %}Not checked yet.{% else %}Checked {{ r.verified_on }}.{% endif %} Published by {{ r.provider }}. Languages confirmed: {{ r.languages }}.{% if !r.services.is_empty() %} Services: {{ r.services }}.{% endif %}</p>
+<ul>{% for e in r.evidence %}<li>{{ e.supports }}: <a href="{{ e.url }}">{{ e.method }}</a></li>{% endfor %}</ul></details>
+</li>
+{% endmacro %}

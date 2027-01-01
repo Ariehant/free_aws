@@ -1,0 +1,117 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-aws-payment-cryptography-concepts"
+title = "AWS Payment Cryptography concepts"
+url = "https://docs.aws.amazon.com/payment-cryptography/latest/userguide/concepts.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Payment Cryptography"]
+skills = ["payment-systems"]
+outcomes = ["Name the keys and checks in a card payment"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/payment-cryptography/latest/userguide/concepts.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-financial-services-industry-lens"
+title = "Financial Services Industry Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/financial-services-industry-lens/financial-services-industry-lens.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["finance-responsibilities"]
+outcomes = ["See what AWS advises for financial systems"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/financial-services-industry-lens/financial-services-industry-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-financial-services-industry-lens-design-principles"
+title = "Financial Services Industry Lens: Design principles"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/financial-services-industry-lens/design-principles.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["finance-responsibilities"]
+outcomes = ["List the principles behind a financial design"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/financial-services-industry-lens/design-principles.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-financial-services-industry-lens-reliability"
+title = "Financial Services Industry Lens: Reliability"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/financial-services-industry-lens/reliability.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["financial-resilience"]
+outcomes = ["Plan for failures a financial system must survive"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/financial-services-industry-lens/reliability.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-financial-services-industry-lens-scenarios"
+title = "Financial Services Industry Lens: Scenarios"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/financial-services-industry-lens/scenarios.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+skills = ["financial-data", "payment-systems"]
+outcomes = ["Study reference designs for payments, market data and data sharing"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/financial-services-industry-lens/scenarios.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-aws-payment-cryptography"
+title = "Getting started with AWS Payment Cryptography"
+url = "https://docs.aws.amazon.com/payment-cryptography/latest/userguide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS Payment Cryptography"]
+skills = ["payment-systems"]
+outcomes = ["Create keys and check a test card value"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/payment-cryptography/latest/userguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-payment-cryptography"
+title = "What is AWS Payment Cryptography?"
+url = "https://docs.aws.amazon.com/payment-cryptography/latest/userguide/what-is.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Payment Cryptography"]
+skills = ["payment-systems"]
+outcomes = ["Explain which keys protect a card payment"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/payment-cryptography/latest/userguide/what-is.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"

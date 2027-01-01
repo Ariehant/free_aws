@@ -1,0 +1,87 @@
+schema_version = 1
+
+[domain]
+id = "cloud-operations"
+name = "Cloud operations and monitoring"
+order = 17
+group = "Build and run"
+family = "operations"
+summary = "Seeing what your systems are doing and keeping them healthy."
+aws_categories = ["Management & Governance", "Management and Governance", "Cloud Operations"]
+keywords = ["cloudwatch", "systems manager", "observability", "cloud operations", "cloudops", "sysops", "monitoring", "x-ray", "patching"]
+notice = "Systems Manager Incident Manager and Change Manager no longer take new customers, and Amazon DevOps Guru closes in 2027."
+
+[[skill]]
+id = "monitoring-basics"
+name = "Monitoring with CloudWatch"
+area = "Observability"
+level = "beginner"
+summary = "Metrics, logs, dashboards and alarms."
+check = "create an alarm that would wake you only when it matters"
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "systems-manager"
+name = "Managing servers with Systems Manager"
+area = "Operations"
+level = "intermediate"
+summary = "Patching, remote access and automation without SSH."
+check = "patch and run a command on servers without opening a port"
+requires = ["ec2-basics", "iam-basics"]
+
+[[skill]]
+id = "observability"
+name = "Observability and tracing"
+area = "Observability"
+level = "advanced"
+summary = "Connecting metrics, logs and traces to explain unfamiliar failures."
+check = "follow one slow request across three services"
+requires = ["monitoring-basics", "lambda-basics"]
+
+[[project]]
+id = "useful-dashboard"
+title = "One useful dashboard"
+level = "beginner"
+hours = 4
+cost = "low-cost"
+skills = ["monitoring-basics"]
+brief = "Monitor a small service with one dashboard and two alarms, and justify every chart."
+criteria = [
+  "Each chart answers a stated question",
+  "An alarm is tested end to end",
+  "Nothing on the dashboard is decorative",
+]
+artifacts = ["Dashboard definition", "Alarm test note"]
+free_option = "Use Prometheus and Grafana in containers."
+
+[[project]]
+id = "patch-without-login"
+title = "Patch servers without signing in"
+level = "intermediate"
+hours = 8
+cost = "low-cost"
+skills = ["systems-manager"]
+brief = "Find what is out of date on two servers and fix it without opening a remote session."
+criteria = [
+  "No server has an open administration port",
+  "The result is checked after patching, not assumed",
+  "A failed patch is noticed",
+]
+artifacts = ["Patch plan", "Compliance report before and after"]
+free_option = "Use an open-source configuration tool against two local virtual machines."
+
+[[project]]
+id = "find-the-slow-step"
+title = "Find the slow step"
+level = "advanced"
+hours = 14
+cost = "low-cost"
+skills = ["observability"]
+brief = "Add tracing to an application with a hidden delay and find it from the traces alone."
+criteria = [
+  "Someone else hides the delay",
+  "The cause is shown with a trace, not a guess",
+  "An alarm would catch it next time",
+]
+artifacts = ["Trace screenshots with notes", "Alarm definition", "Short report"]
+free_option = "Use OpenTelemetry with an open-source trace viewer in containers."

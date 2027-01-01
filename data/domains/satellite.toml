@@ -1,0 +1,97 @@
+schema_version = 1
+
+[domain]
+id = "satellite"
+name = "Satellite and Earth observation"
+order = 44
+group = "Devices and physical systems"
+family = "space-geospatial"
+summary = "Receiving, reading and analysing images of the Earth."
+aws_categories = ["Satellite"]
+keywords = ["satellite", "ground station", "earth observation", "space", "imagery", "sentinel", "landsat", "remote sensing"]
+notice = "SageMaker geospatial capabilities stopped taking new customers in 2026. Paths here use open data and general SageMaker AI features."
+
+[[skill]]
+id = "earth-observation-basics"
+name = "Reading satellite images"
+area = "Concepts"
+level = "beginner"
+summary = "Bands, resolution, revisit time and clouds, and what an image cannot show."
+check = "pick a public image source for a question and say what it cannot answer"
+without_aws = true
+requires = ["geospatial-concepts"]
+
+[[skill]]
+id = "open-earth-data"
+name = "Open Earth data on AWS"
+area = "Data"
+level = "intermediate"
+summary = "Finding and reading public imagery without downloading everything."
+check = "read only the part of an image you need"
+requires = ["earth-observation-basics", "s3-basics"]
+
+[[skill]]
+id = "ground-station"
+name = "Satellite communication with AWS Ground Station"
+area = "Satellite"
+level = "advanced"
+summary = "Scheduling contacts and processing downlinked data."
+check = "describe a contact from schedule to processed data"
+requires = ["geospatial-concepts", "ec2-basics", "vpc-basics"]
+
+[[skill]]
+id = "geospatial-ml"
+name = "Machine learning on imagery"
+area = "Analysis"
+level = "advanced"
+summary = "Detecting change and classifying land from imagery."
+check = "detect change between two dates and measure the error"
+requires = ["open-earth-data", "sagemaker-basics"]
+
+[[project]]
+id = "satellite-snapshot"
+title = "Before-and-after satellite view"
+level = "beginner"
+hours = 5
+cost = "local"
+skills = ["geospatial-concepts", "earth-observation-basics"]
+brief = "Compare two public satellite images of a place you know and describe what changed."
+criteria = [
+  "Dates, source and resolution are stated",
+  "Images are aligned",
+  "Clouds are handled or acknowledged",
+]
+artifacts = ["Image pair", "Short explanation"]
+free_option = "Sentinel-2 and Landsat imagery is public."
+
+[[project]]
+id = "vegetation-monitor"
+title = "Vegetation monitor"
+level = "intermediate"
+hours = 10
+cost = "low-cost"
+skills = ["open-earth-data"]
+brief = "Compute a vegetation index over a season for one area."
+criteria = [
+  "Reads only the needed part of each image",
+  "Cloudy pixels are masked",
+  "The chart covers at least six dates",
+]
+artifacts = ["Processing code", "Time-series chart"]
+free_option = "Read public imagery over HTTPS from your computer."
+
+[[project]]
+id = "change-detector"
+title = "Land-change detector"
+level = "advanced"
+hours = 22
+cost = "billable"
+skills = ["geospatial-ml"]
+brief = "Train a model that flags land change and report how often it is wrong."
+criteria = [
+  "Training and test areas are different places",
+  "False alarms are measured",
+  "A map shows confidence",
+]
+artifacts = ["Model and evaluation", "Interactive map"]
+free_option = "Train a small model locally on open labelled data."

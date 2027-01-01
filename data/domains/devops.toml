@@ -1,0 +1,105 @@
+schema_version = 1
+
+[domain]
+id = "devops"
+name = "DevOps and developer tools"
+order = 16
+group = "Build and run"
+summary = "Delivering changes safely and often, with infrastructure defined as code."
+aws_categories = ["Developer Tools", "DevOps"]
+keywords = ["devops", "cloudformation", "cdk", "codepipeline", "codebuild", "codedeploy", "ci cd", "infrastructure as code", "terraform", "developer tools"]
+
+[[skill]]
+id = "devops-concepts"
+name = "DevOps principles"
+area = "Concepts"
+level = "beginner"
+summary = "Small changes, fast feedback and shared responsibility for running software."
+check = "describe how a change travels from idea to production in your team"
+without_aws = true
+requires = ["cloud-concepts"]
+
+[[skill]]
+id = "infrastructure-as-code"
+name = "Infrastructure as code"
+area = "Infrastructure"
+level = "intermediate"
+summary = "Describing environments in templates with CloudFormation."
+check = "create, change and delete an environment from a template"
+requires = ["aws-core-services", "iam-basics"]
+recommends = ["vpc-basics"]
+
+[[skill]]
+id = "aws-cdk"
+name = "Infrastructure with the AWS CDK"
+area = "Infrastructure"
+level = "intermediate"
+summary = "Defining infrastructure in a programming language."
+check = "write a tested, reusable construct"
+requires = ["infrastructure-as-code", "aws-cli-sdk"]
+
+[[skill]]
+id = "ci-cd"
+name = "Continuous integration and delivery"
+area = "Delivery"
+level = "intermediate"
+summary = "Building, testing and deploying every change automatically."
+check = "build a pipeline that stops a bad change"
+requires = ["devops-concepts", "iam-basics"]
+
+[[skill]]
+id = "progressive-delivery"
+name = "Progressive delivery"
+area = "Delivery"
+level = "advanced"
+summary = "Blue/green and canary releases with automatic rollback."
+check = "release to a slice of traffic and roll back on an alarm"
+requires = ["ci-cd", "infrastructure-as-code", "monitoring-basics"]
+
+[[project]]
+id = "delivery-map"
+title = "Map and improve a delivery process"
+level = "beginner"
+hours = 3
+cost = "local"
+skills = ["devops-concepts"]
+brief = "Draw how a change reaches users in a project you know and find the slowest step."
+criteria = [
+  "Every hand-off and wait is shown",
+  "One measurable improvement is proposed",
+  "Explains how to tell whether it worked",
+]
+artifacts = ["Process map", "Improvement note"]
+free_option = "Pen, paper and any public repository."
+
+[[project]]
+id = "pipeline-from-scratch"
+title = "Pipeline with infrastructure as code"
+level = "intermediate"
+hours = 12
+cost = "low-cost"
+skills = ["ci-cd", "infrastructure-as-code"]
+brief = "Set up a repository where each merge tests the code and updates an environment defined in a template."
+criteria = [
+  "A failing test blocks deployment",
+  "No long-lived AWS keys are stored",
+  "The environment can be recreated from nothing",
+]
+artifacts = ["Public pipeline definition", "README with badges"]
+free_option = "Validate templates with cfn-lint and run tests in GitHub Actions without deploying."
+
+[[project]]
+id = "canary-release"
+title = "Canary release with automatic rollback"
+level = "advanced"
+hours = 16
+cost = "billable"
+skills = ["progressive-delivery"]
+brief = "Release a deliberately broken version to a slice of traffic and let the system undo it."
+criteria = [
+  "Fewer than one in ten requests reach the bad version",
+  "Rollback happens without a person",
+  "The trigger metric is justified",
+]
+artifacts = ["Recording or timeline of the rollback", "Post-incident note"]
+free_option = "Simulate traffic splitting with a local proxy and a metrics script."

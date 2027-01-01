@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Project library</h1>
+<p class="lead">Something to build at every level of every subject, and projects that join two fields. Each has clear finish conditions and a way to do it without an AWS bill.</p>
+<form id="project-filter" class="filters needs-js">
+<div><label for="pd">Subject</label><select id="pd" name="domain"><option value="">Any</option>{% for (group, list) in choices %}<optgroup label="{{ group }}">{% for (id, name) in list %}<option value="{{ id }}">{{ name }}</option>{% endfor %}</optgroup>{% endfor %}</select></div>
+<div><label for="pl">Level</label><select id="pl" name="level"><option value="">Any</option><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option></select></div>
+<div><label for="pc">Cost</label><select id="pc" name="cost"><option value="">Any</option><option value="local">No AWS account needed</option><option value="low-cost">Small charges possible</option><option value="billable">Billable</option></select></div>
+<label class="tick"><input type="checkbox" name="mixed" value="1"> Only projects that join two fields</label>
+<p id="project-count" aria-live="polite"></p>
+</form>
+{% for (d, list) in groups %}<section data-group><h2>{{ d.name }}</h2><ul class="cards">
+{% for (x, mix, fields) in list %}<li class="card" data-project{% if !mix.is_empty() %} data-mixed{% endif %} data-domain="{{ fields }}" data-level="{{ x.level.slug() }}" data-cost="{{ x.cost.slug() }}"><p class="meta"><span>{{ x.level.label() }}</span> <span>about {{ x.hours }} h</span> <span class="badge {{ x.cost.slug() }}">{{ x.cost.label() }}</span></p><h3><a href="{{ p.base }}/projects/{{ x.id }}/">{{ x.title }}</a></h3>{% if !mix.is_empty() %}<p class="fine">Joins {{ mix }}</p>{% endif %}<p>{{ x.brief }}</p></li>{% endfor %}
+</ul></section>{% endfor %}
+{% endblock %}

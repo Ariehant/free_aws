@@ -1,0 +1,241 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-kinesis-data-streams-getting-started"
+title = "Amazon Kinesis Data Streams: Getting Started"
+url = "https://skillbuilder.aws/learn/KHG5GEQU5X/amazon-kinesis-data-streams--getting-started/DQDTPWKNDC"
+kind = "course"
+level = "beginner"
+minutes = 50
+access = "free"
+services = ["Amazon Kinesis Data Streams"]
+skills = ["streaming-data"]
+outcomes = ["Create a stream and send records to it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/KHG5GEQU5X/amazon-kinesis-data-streams--getting-started/DQDTPWKNDC"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "amazon-redshift-getting-started"
+title = "Amazon Redshift Getting Started"
+url = "https://skillbuilder.aws/learn/U6RG471X6Z/amazon-redshift-getting-started/DXQWFPZ1TU"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Redshift"]
+skills = ["redshift"]
+outcomes = ["Load data into a warehouse and query it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/U6RG471X6Z/amazon-redshift-getting-started/DXQWFPZ1TU"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025)"
+
+[[resource]]
+id = "aws-data-lakehouse-demonstrated"
+title = "AWS Data Lakehouse Demonstrated"
+url = "https://skillbuilder.aws/learn/CXQUD7AC5F/aws-data-lakehouse-demonstrated/2FNRMHXE62"
+kind = "assessment"
+level = "intermediate"
+minutes = 110
+access = "free"
+awards = "microcredential"
+services = ["AWS Glue", "AWS Lake Formation"]
+skills = ["data-lake", "data-platform"]
+outcomes = ["Repair a broken data platform in a timed lab"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/CXQUD7AC5F/aws-data-lakehouse-demonstrated/2FNRMHXE62"
+method = "search-index"
+supports = "title, level, free access and time limit"
+
+[[resource]]
+id = "aws-data-streaming-demonstrated"
+title = "AWS Data Streaming Demonstrated"
+url = "https://skillbuilder.aws/learn/D5KCRHGVJ3/aws-data-streaming-demonstrated/8J9N6ZT5R4"
+kind = "assessment"
+level = "intermediate"
+minutes = 140
+access = "free"
+awards = "microcredential"
+services = ["Amazon Kinesis Data Streams", "Amazon MSK"]
+skills = ["streaming-data"]
+outcomes = ["Prove streaming skills in a timed lab"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/D5KCRHGVJ3/aws-data-streaming-demonstrated/8J9N6ZT5R4"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "aws-glue-getting-started"
+title = "AWS Glue Getting Started"
+url = "https://skillbuilder.aws/learn/FJ1W4H4Y4J/aws-glue-getting-started/XTFXU583XT"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["AWS Glue"]
+skills = ["data-lake"]
+outcomes = ["Catalogue and prepare data without managing servers"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/FJ1W4H4Y4J/aws-glue-getting-started/XTFXU583XT"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-data-analytics-lens"
+title = "Data Analytics Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/analytics-lens/analytics-lens.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["analytics-concepts", "data-platform"]
+outcomes = ["Describe the stages from raw data to a decision"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/analytics-lens/analytics-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-amazon-redshift-serverless-data-warehouses"
+title = "Get started with Amazon Redshift Serverless data warehouses"
+url = "https://docs.aws.amazon.com/redshift/latest/gsg/new-user-serverless.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Redshift"]
+skills = ["redshift"]
+outcomes = ["Create a serverless warehouse and load sample data"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/redshift/latest/gsg/new-user-serverless.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-kinesis-data-streams"
+title = "What is Amazon Kinesis Data Streams?"
+url = "https://docs.aws.amazon.com/streams/latest/dev/introduction.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Kinesis Data Streams"]
+skills = ["streaming-data"]
+outcomes = ["Explain shards, producers and consumers"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/streams/latest/dev/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-sagemaker-unified-studio"
+title = "What is Amazon SageMaker Unified Studio?"
+url = "https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/what-is-sagemaker-unified-studio.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon SageMaker Unified Studio"]
+skills = ["data-platform"]
+outcomes = ["See how data discovery, governance and analysis fit together"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/sagemaker-unified-studio/latest/userguide/what-is-sagemaker-unified-studio.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-lake-formation"
+title = "What is AWS Lake Formation?"
+url = "https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Lake Formation"]
+skills = ["data-lake", "data-platform"]
+outcomes = ["Explain central permissions for shared data"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "practice-set-dea-c01"
+title = "Official Practice Question Set: AWS Certified Data Engineer - Associate (DEA-C01)"
+url = "https://skillbuilder.aws/learn/2JS5H1Z9KP/official-practice-question-set-aws-certified-data-engineer--associate-deac01--english/VX268Y5VBA"
+kind = "assessment"
+level = "intermediate"
+minutes = 40
+access = "free"
+skills = ["data-lake"]
+outcomes = ["Check readiness for DEA-C01 with 20 AWS-written questions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/2JS5H1Z9KP/official-practice-question-set-aws-certified-data-engineer--associate-deac01--english/VX268Y5VBA"
+method = "search-index"
+supports = "title, question count, duration and free access"
+
+[[resource]]
+id = "data-engineering-on-aws-a-batch-data-pipeline-solution-includes-labs"
+title = "Data Engineering on AWS - A Batch Data Pipeline Solution (Includes Labs)"
+url = "https://skillbuilder.aws/learn/RBE8RWR8GN/data-engineering-on-aws--a-batch-data-pipeline-solution-includes-labs/BTCRFARUT3"
+kind = "course"
+level = "intermediate"
+minutes = 265
+access = "subscription"
+services = ["AWS Glue", "Amazon EMR"]
+skills = ["data-lake", "data-platform"]
+outcomes = ["Build, schedule and secure a batch pipeline"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/RBE8RWR8GN/data-engineering-on-aws--a-batch-data-pipeline-solution-includes-labs/BTCRFARUT3"
+method = "search-index"
+supports = "Title, level, duration and that a subscription is needed"
+
+[[resource]]
+id = "best-practices-for-data-warehousing-with-amazon-redshift"
+title = "Best Practices for Data Warehousing with Amazon Redshift"
+url = "https://skillbuilder.aws/search?searchText=best-practices-for-data-warehousing-with-amazon-redshift"
+kind = "course"
+level = "advanced"
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Redshift"]
+skills = ["redshift", "data-platform"]
+outcomes = ["Design tables, loads and queries for a large warehouse"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/100/best-practices-for-data-warehousing-with-amazon-redshift"
+method = "search-index"
+supports = "Title and level, in a Skill Builder listing. The length is left out because the listing and the guide disagree"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Modernization Ramp-Up Guide (June 2025). Not marked as paid there; the course's own page was not checked"

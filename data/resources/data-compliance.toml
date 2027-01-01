@@ -1,0 +1,178 @@
+schema_version = 1
+
+[[resource]]
+id = "aws-security-fundamentals"
+title = "AWS Security Fundamentals"
+url = "https://skillbuilder.aws/learn/S2N5PM41ZK/aws-security-fundamentals/E71QQGTCRZ"
+kind = "course"
+level = "beginner"
+minutes = 120
+access = "free"
+services = ["AWS IAM", "AWS KMS"]
+skills = ["shared-responsibility", "iam-basics", "data-protection", "network-protection"]
+outcomes = ["Describe access control, encryption and logging on AWS"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/S2N5PM41ZK/aws-security-fundamentals/E71QQGTCRZ"
+method = "search-index"
+supports = "Title, duration and free access. An older listing calls it intermediate"
+
+[[resource]]
+id = "aws-shared-responsibility-model"
+title = "AWS Shared Responsibility Model"
+url = "https://skillbuilder.aws/learn/U8JSZPHHZG/aws-shared-responsibility-model/EFSKPGRPDT"
+kind = "course"
+level = "beginner"
+minutes = 6
+access = "free"
+skills = ["shared-responsibility"]
+outcomes = ["Say which security tasks belong to AWS and which to you"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Guide (July 2025). Not marked as paid there"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/faqs/"
+method = "search-index"
+supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "digital-classroom-aws-security-essentials"
+title = "Digital Classroom: AWS Security Essentials"
+url = "https://skillbuilder.aws/learn/FJ6DA94E52/digital-classroom--aws-security-essentials/BFYNGDAK74"
+kind = "course"
+level = "beginner"
+access = "unverified"
+services = ["AWS IAM"]
+skills = ["shared-responsibility", "iam-basics", "data-protection"]
+outcomes = ["Study the main AWS security controls in depth"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/FJ6DA94E52/digital-classroom--aws-security-essentials/BFYNGDAK74"
+method = "search-index"
+supports = "Title and link only"
+
+[[resource]]
+id = "docs-aws-key-management-service"
+title = "AWS Key Management Service"
+url = "https://docs.aws.amazon.com/kms/latest/developerguide/overview.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS KMS"]
+skills = ["data-protection"]
+outcomes = ["Explain key ownership, key policies and envelope encryption"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/kms/latest/developerguide/overview.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-conformance-packs-for-aws-config"
+title = "Conformance Packs for AWS Config"
+url = "https://docs.aws.amazon.com/config/latest/developerguide/conformance-packs.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Config"]
+skills = ["compliance-evidence"]
+outcomes = ["Check many rules together and keep the results"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/config/latest/developerguide/conformance-packs.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-encryption-best-practices-for-aws-services"
+title = "Encryption best practices for AWS services"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/encryption-best-practices/introduction.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS KMS"]
+skills = ["data-protection"]
+outcomes = ["Choose encryption settings by service"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/encryption-best-practices/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-macie"
+title = "Getting started with Macie"
+url = "https://docs.aws.amazon.com/macie/latest/user/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Macie"]
+skills = ["sensitive-data"]
+outcomes = ["Run a first discovery job"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/macie/latest/user/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-amazon-macie"
+title = "What is Amazon Macie?"
+url = "https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Macie"]
+skills = ["sensitive-data"]
+outcomes = ["Describe how sensitive data is found"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-artifact"
+title = "What is AWS Artifact?"
+url = "https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS Artifact"]
+skills = ["compliance-evidence"]
+outcomes = ["Get AWS audit reports to put beside your own evidence"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "sensitive-data-detection-with-amazon-macie"
+title = "Sensitive Data Detection with Amazon Macie"
+url = "https://skillbuilder.aws/learn/YHSRJK7HUX/sensitive-data-detection-with-amazon-macie/NQVVQHTAFV"
+kind = "course"
+level = "intermediate"
+access = "free"
+services = ["Amazon Macie"]
+skills = ["sensitive-data"]
+outcomes = ["Find personal and financial data in storage"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/YHSRJK7HUX/sensitive-data-detection-with-amazon-macie/NQVVQHTAFV"
+method = "search-index"
+supports = "title, level and free access. No duration was shown"

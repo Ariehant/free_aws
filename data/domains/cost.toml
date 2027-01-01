@@ -1,0 +1,95 @@
+schema_version = 1
+
+[domain]
+id = "cost"
+name = "Cloud cost management"
+order = 18
+group = "Build and run"
+summary = "Understanding the bill, cutting waste and planning spend."
+aws_categories = ["Cloud Financial Management", "Billing and Cost Management"]
+keywords = ["cost", "billing", "pricing", "finops", "savings plans", "cloud financial management", "budgets"]
+
+[[skill]]
+id = "billing-basics"
+name = "How AWS billing works"
+area = "Billing"
+level = "beginner"
+summary = "What is charged, what the free offers cover and how to set budgets."
+check = "read a bill and explain its three largest lines"
+requires = ["aws-account-safety"]
+
+[[skill]]
+id = "cost-visibility"
+name = "Cost visibility and allocation"
+area = "Analysis"
+level = "intermediate"
+summary = "Tags, Cost Explorer and cost data exports."
+check = "show what one team or product costs"
+requires = ["billing-basics"]
+
+[[skill]]
+id = "cost-optimization"
+name = "Cost optimisation"
+area = "Optimisation"
+level = "intermediate"
+summary = "Right-sizing, purchase commitments and removing waste."
+check = "find three savings and estimate each one"
+requires = ["cost-visibility"]
+recommends = ["ec2-cost-performance"]
+
+[[skill]]
+id = "finops"
+name = "FinOps practice"
+area = "Practice"
+level = "advanced"
+summary = "Making cost a shared, continuous engineering concern."
+check = "run a monthly cost review that leads to action"
+requires = ["cost-optimization"]
+
+[[project]]
+id = "cost-estimate"
+title = "Estimate before you build"
+level = "beginner"
+hours = 3
+cost = "local"
+skills = ["billing-basics"]
+brief = "Price a small application with the public AWS calculator, then list what could make the estimate wrong."
+criteria = [
+  "Covers compute, storage, data transfer and support",
+  "States assumptions for each line",
+  "Gives low, expected and high figures",
+]
+artifacts = ["Estimate with a shareable link", "Assumptions note"]
+free_option = "The AWS Pricing Calculator is public and needs no account."
+
+[[project]]
+id = "cost-report"
+title = "Cost report from raw data"
+level = "intermediate"
+hours = 8
+cost = "local"
+skills = ["cost-visibility", "cost-optimization"]
+brief = "Analyse a cost data export and explain where the money goes."
+criteria = [
+  "Untagged spend is quantified",
+  "Three savings are ranked by effort and value",
+  "The analysis can be rerun on next month",
+]
+artifacts = ["Notebook or script", "One-page summary"]
+free_option = "Use a synthetic or published sample cost file."
+
+[[project]]
+id = "finops-playbook"
+title = "FinOps playbook"
+level = "advanced"
+hours = 12
+cost = "local"
+skills = ["finops"]
+brief = "Write the playbook for a company that has just doubled its cloud bill."
+criteria = [
+  "Names owners and decisions for each review",
+  "Includes a unit cost, such as cost per order",
+  "Covers how commitments are approved",
+]
+artifacts = ["Playbook", "Unit-cost model"]
+free_option = "A document and spreadsheet exercise."

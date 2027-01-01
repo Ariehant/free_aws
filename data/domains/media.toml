@@ -1,0 +1,95 @@
+schema_version = 1
+
+[domain]
+id = "media"
+name = "Media services"
+order = 53
+group = "Applications"
+summary = "Processing, delivering and streaming video."
+aws_categories = ["Media Services"]
+keywords = ["media", "video", "streaming video", "mediaconvert", "medialive", "mediapackage", "ivs", "interactive video", "elemental"]
+
+[[skill]]
+id = "media-concepts"
+name = "Video fundamentals"
+area = "Concepts"
+level = "beginner"
+summary = "Codecs, containers, bitrates and adaptive streaming."
+check = "explain why a stream changes quality as you watch"
+without_aws = true
+requires = ["aws-core-services"]
+
+[[skill]]
+id = "video-on-demand"
+name = "Video on demand"
+area = "Workflows"
+level = "intermediate"
+summary = "Turning uploads into streams for every device."
+check = "convert an upload into an adaptive stream and play it"
+requires = ["media-concepts", "s3-basics"]
+
+[[skill]]
+id = "live-streaming"
+name = "Live streaming"
+area = "Workflows"
+level = "intermediate"
+summary = "Ingesting, packaging and delivering live video."
+check = "run a live stream and measure its delay"
+requires = ["media-concepts", "dns-cdn"]
+
+[[skill]]
+id = "media-architecture"
+name = "Media architecture"
+area = "Design"
+level = "advanced"
+summary = "Redundancy, protection and cost for large audiences."
+check = "design a live event that survives losing one input"
+requires = ["video-on-demand", "live-streaming"]
+
+[[project]]
+id = "adaptive-stream"
+title = "Adaptive stream by hand"
+level = "beginner"
+hours = 5
+cost = "local"
+skills = ["media-concepts"]
+brief = "Encode one short video at three qualities and play it as an adaptive stream."
+criteria = [
+  "The player switches quality when bandwidth drops",
+  "File sizes and quality are compared",
+  "Commands are documented",
+]
+artifacts = ["Encoded sample", "Notes"]
+free_option = "FFmpeg and an open-source player do everything locally."
+
+[[project]]
+id = "upload-to-stream"
+title = "Upload-to-stream pipeline"
+level = "intermediate"
+hours = 12
+cost = "billable"
+skills = ["video-on-demand"]
+brief = "Build a pipeline that turns each upload into a playable stream."
+criteria = [
+  "A broken file is reported, not published",
+  "Processing starts automatically",
+  "Cost per minute of video is reported",
+]
+artifacts = ["Pipeline code", "Cost note"]
+free_option = "Trigger FFmpeg from a local folder watcher."
+
+[[project]]
+id = "live-event"
+title = "Live event design and rehearsal"
+level = "advanced"
+hours = 18
+cost = "billable"
+skills = ["media-architecture", "live-streaming"]
+brief = "Design and rehearse a live event with a failing input."
+criteria = [
+  "Viewers keep watching when an input fails",
+  "Delay is measured",
+  "A cost estimate covers the audience size",
+]
+artifacts = ["Design document", "Rehearsal log"]
+free_option = "Rehearse with an open-source streaming server."

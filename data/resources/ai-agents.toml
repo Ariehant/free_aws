@@ -1,0 +1,266 @@
+schema_version = 1
+
+[[resource]]
+id = "amazon-bedrock-agentcore-getting-started"
+title = "Amazon Bedrock AgentCore Getting Started"
+url = "https://skillbuilder.aws/learn/SXMNDA9AJ1/amazon-bedrock-agentcore-getting-started/6SGJD8ZV9A"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+services = ["Amazon Bedrock AgentCore"]
+skills = ["genai-agents", "agent-tools"]
+outcomes = ["Name the parts an agent needs to run safely"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/SXMNDA9AJ1/amazon-bedrock-agentcore-getting-started/6SGJD8ZV9A"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "aws-agentic-ai-demonstrated"
+title = "AWS Agentic AI Demonstrated"
+url = "https://skillbuilder.aws/learn/GTGKXBWUGU/aws-agentic-ai-demonstrated/SJK9ZKVCYU"
+kind = "assessment"
+level = "advanced"
+minutes = 130
+access = "free"
+awards = "microcredential"
+services = ["Amazon Bedrock AgentCore"]
+skills = ["genai-agents"]
+outcomes = ["Move an agent system to a managed platform in a timed lab"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/GTGKXBWUGU/aws-agentic-ai-demonstrated/SJK9ZKVCYU"
+method = "search-index"
+supports = "Title and duration. The access tier and level were not shown; the level here is this project's judgement"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/"
+method = "search-index"
+supports = "free access to every microcredential"
+
+[[resource]]
+id = "building-production-ready-ai-agents-with-amazon-bedrock-agentcore"
+title = "Building Production-Ready AI Agents with Amazon Bedrock AgentCore"
+url = "https://skillbuilder.aws/learn/4G7V8NQB5B/building-productionready-ai-agents-with-amazon-bedrock-agentcore/7DY16CFWTC"
+kind = "course"
+level = "advanced"
+minutes = 630
+access = "free"
+services = ["Amazon Bedrock AgentCore"]
+skills = ["genai-agents", "genai-evaluation", "agent-operations"]
+outcomes = ["Deploy an agent with tools, memory, identity and monitoring"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/4G7V8NQB5B/building-productionready-ai-agents-with-amazon-bedrock-agentcore/7DY16CFWTC"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "docs-add-memory-to-your-amazon-bedrock-agentcore-agent"
+title = "Add memory to your Amazon Bedrock AgentCore agent"
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Bedrock AgentCore"]
+skills = ["genai-agents"]
+outcomes = ["Let an agent remember within and between sessions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-agentic-ai-lens"
+title = "Agentic AI Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentic-ai-lens.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["agent-operations", "genai-agents"]
+outcomes = ["Review an agent design against published good practice"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentic-ai-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-agentic-ai-patterns-and-workflows-on-aws"
+title = "Agentic AI patterns and workflows on AWS"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-patterns/introduction.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Bedrock"]
+skills = ["agent-tools", "agent-concepts"]
+outcomes = ["Choose a workflow pattern for an agent"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-patterns/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-amazon-bedrock-agentcore-gateway"
+title = "Amazon Bedrock AgentCore Gateway"
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon Bedrock AgentCore"]
+skills = ["agent-tools"]
+outcomes = ["Offer existing functions to an agent as tools"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-amazon-bedrock-agentcore-overview"
+title = "Amazon Bedrock AgentCore overview"
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Bedrock AgentCore"]
+skills = ["genai-agents"]
+outcomes = ["Map an agent's needs to AgentCore components"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-foundations-of-agentic-ai-on-aws"
+title = "Foundations of agentic AI on AWS"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-foundations/introduction.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+skills = ["agent-concepts"]
+outcomes = ["Explain what makes software an agent"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-foundations/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-get-started-with-agentcore-gateway"
+title = "Get started with AgentCore Gateway"
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway-quick-start.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["Amazon Bedrock AgentCore"]
+skills = ["agent-tools"]
+outcomes = ["Connect a first tool through a gateway"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway-quick-start.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-observability-audit-logging-and-tracing-for-your-agents"
+title = "Observability, audit logging, and tracing for your agents"
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Bedrock AgentCore", "Amazon CloudWatch"]
+skills = ["agent-operations"]
+outcomes = ["Trace the steps an agent took"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-provide-identity-and-credential-management-for-agent-applications"
+title = "Provide identity and credential management for agent applications"
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/identity.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon Bedrock AgentCore"]
+skills = ["agent-operations"]
+outcomes = ["Give an agent its own identity and limited credentials"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/identity.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "integrating-amazon-bedrock-powered-agents-with-model-context-protocol-servers"
+title = "Integrating Amazon Bedrock-Powered Agents with Model Context Protocol Servers Using the Strands Agents SDK"
+url = "https://skillbuilder.aws/learn/NJXS2NUZ8W/integrating-amazon-bedrock-powered-agents-with-model-context-protocol-servers-using-the-strands-agents-sdk/MGXHXB345A"
+kind = "course"
+level = "advanced"
+minutes = 180
+access = "free"
+services = ["Amazon Bedrock", "Strands Agents"]
+skills = ["agent-tools"]
+outcomes = ["Build a tool server and connect an agent to it"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/NJXS2NUZ8W/integrating-amazon-bedrock-powered-agents-with-model-context-protocol-servers-using-the-strands-agents-sdk/MGXHXB345A"
+method = "search-index"
+supports = "title, level, duration and free access"
+
+[[resource]]
+id = "introduction-to-agentic-ai-on-aws"
+title = "Introduction to Agentic AI on AWS"
+url = "https://skillbuilder.aws/learn/DNBD5MT8ZD/introduction-to-agentic-ai-on-aws/WAKAFK6UFY"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "free"
+services = ["Amazon Bedrock"]
+skills = ["agent-concepts"]
+outcomes = ["Tell kinds of agents apart and recognise common workflow patterns"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/DNBD5MT8ZD/introduction-to-agentic-ai-on-aws/WAKAFK6UFY"
+method = "search-index"
+supports = "title, level, duration and free access"
+
+[[resource]]
+id = "practice-set-aip-c01"
+title = "Official Practice Question Set: AWS Certified Generative AI Developer - Professional (AIP-C01)"
+url = "https://skillbuilder.aws/learn/HSEKTD11NX/official-practice-question-set-aws-certified--generative-ai-developer--professional-aipc01--english/ZDANP82P4V"
+kind = "assessment"
+level = "advanced"
+minutes = 48
+access = "free"
+skills = ["genai-agents"]
+outcomes = ["Check readiness for AIP-C01 with 20 AWS-written questions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/HSEKTD11NX/official-practice-question-set-aws-certified--generative-ai-developer--professional-aipc01--english/ZDANP82P4V"
+method = "search-index"
+supports = "title, question count, duration and free access"

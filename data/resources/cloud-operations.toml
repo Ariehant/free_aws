@@ -1,0 +1,221 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-application-signals"
+title = "Application Signals (Amazon CloudWatch)"
+url = "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Application-Monitoring-Sections.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["Amazon CloudWatch"]
+skills = ["observability"]
+outcomes = ["Set service-level objectives and follow a request"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Application-Monitoring-Sections.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-aws-systems-manager-patch-manager"
+title = "AWS Systems Manager Patch Manager"
+url = "https://docs.aws.amazon.com/systems-manager/latest/userguide/patch-manager.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Systems Manager"]
+skills = ["systems-manager"]
+outcomes = ["Patch servers on a schedule and check the result"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/systems-manager/latest/userguide/patch-manager.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-getting-started-with-cloudwatch-automatic-dashboards"
+title = "Getting started with CloudWatch automatic dashboards (Amazon CloudWatch)"
+url = "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GettingStarted.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["Amazon CloudWatch"]
+skills = ["monitoring-basics"]
+outcomes = ["Read the automatic dashboards for a running service"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GettingStarted.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-logging-and-monitoring-guide-for-application-owners"
+title = "Logging and monitoring guide for application owners"
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/logging-monitoring-for-application-owners/introduction.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["Amazon CloudWatch"]
+skills = ["monitoring-basics", "observability"]
+outcomes = ["Decide what an application should record"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/prescriptive-guidance/latest/logging-monitoring-for-application-owners/introduction.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-well-architected-operational-excellence"
+title = "Well-Architected: Operational excellence"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/framework/operational-excellence.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["observability"]
+outcomes = ["Judge how ready a team is to run what it built"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/framework/operational-excellence.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-systems-manager"
+title = "What is AWS Systems Manager?"
+url = "https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS Systems Manager"]
+skills = ["systems-manager", "ec2-fleet-operations"]
+outcomes = ["Choose the right tool for access, patching and commands"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-x-ray"
+title = "What is AWS X-Ray?"
+url = "https://docs.aws.amazon.com/xray/latest/devguide/aws-xray.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS X-Ray"]
+skills = ["observability"]
+outcomes = ["Trace a slow request through its services"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/xray/latest/devguide/aws-xray.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "practice-set-soa-c03"
+title = "Official Practice Question Set: AWS Certified CloudOps Engineer - Associate (SOA-C03)"
+url = "https://skillbuilder.aws/learn/P9D6ZEQPZD/official-practice-question-set-aws-certified--cloudops-engineer--associate-soac03--english/GSPTRV2VHG"
+kind = "assessment"
+level = "intermediate"
+access = "free"
+skills = ["systems-manager", "monitoring-basics", "audit-config"]
+outcomes = ["Check readiness for SOA-C03 with 20 AWS-written questions"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/P9D6ZEQPZD/official-practice-question-set-aws-certified--cloudops-engineer--associate-soac03--english/GSPTRV2VHG"
+method = "search-index"
+supports = "Title, question count and free access"
+
+[[resource]]
+id = "aws-cloudops-engineer-learning-plan-includes-labs"
+title = "AWS CloudOps Engineer Learning Plan (includes labs)"
+url = "https://skillbuilder.aws/search?searchText=aws-cloudops-engineer-learning-plan-includes-labs"
+kind = "learning-plan"
+level = "advanced"
+access = "subscription"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon CloudWatch", "AWS Systems Manager"]
+skills = ["observability", "systems-manager"]
+outcomes = ["Monitor, automate and troubleshoot running workloads"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/blogs/training-and-certification/september-2025-new-offerings/"
+method = "search-index"
+supports = "Title and level, listed by AWS under paid digital training"
+
+[[resource]]
+id = "aws-observability"
+title = "AWS Observability"
+url = "https://skillbuilder.aws/search?searchText=aws-observability"
+kind = "course"
+level = "intermediate"
+minutes = 300
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon CloudWatch", "AWS X-Ray"]
+skills = ["observability", "monitoring-basics"]
+outcomes = ["Connect metrics, logs and traces when something fails"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-observability"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the CloudOps Ramp-Up Guide (August 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-ecs-observability"
+title = "Amazon ECS Observability"
+url = "https://skillbuilder.aws/search?searchText=amazon-ecs-observability"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon ECS", "AWS X-Ray"]
+skills = ["observability"]
+outcomes = ["Collect logs and traces from containers without overspending"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-observability"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing. Access is not shown"
+
+[[resource]]
+id = "amazon-opensearch-service-building-observability-solutions"
+title = "Amazon OpenSearch Service - Building Observability Solutions"
+url = "https://skillbuilder.aws/search?searchText=amazon-opensearch-service-building-observability-solutions"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon OpenSearch Service"]
+narrow = true
+skills = ["observability"]
+outcomes = ["Collect and explore logs, metrics and traces in one place"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/courses/15779/getting-started-with-amazon-opensearch-service"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the OpenSearch Ramp-Up Guide (February 2025). Not marked as paid there; the course's own page was not checked"

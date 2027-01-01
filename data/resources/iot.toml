@@ -1,0 +1,187 @@
+schema_version = 1
+
+[[resource]]
+id = "docs-getting-started-with-aws-iot-core-tutorials"
+title = "Getting started with AWS IoT Core tutorials"
+url = "https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS IoT Core"]
+skills = ["iot-core"]
+outcomes = ["Connect a device or simulator over MQTT"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-internet-of-things-iot-lens"
+title = "Internet of Things (IoT) Lens"
+url = "https://docs.aws.amazon.com/wellarchitected/latest/iot-lens/iot-lens.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+skills = ["iot-fleet-security"]
+outcomes = ["Review an IoT system's design"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/wellarchitected/latest/iot-lens/iot-lens.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-security-best-practices-in-aws-iot-core"
+title = "Security best practices in AWS IoT Core"
+url = "https://docs.aws.amazon.com/iot/latest/developerguide/security-best-practices.html"
+kind = "documentation"
+level = "advanced"
+access = "free"
+services = ["AWS IoT Core"]
+skills = ["iot-fleet-security"]
+outcomes = ["Give each device its own identity and least privilege"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/iot/latest/developerguide/security-best-practices.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-tutorial-getting-started-with-aws-iot-greengrass-v2"
+title = "Tutorial: Getting started with AWS IoT Greengrass V2"
+url = "https://docs.aws.amazon.com/greengrass/v2/developerguide/getting-started.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+own_account = true
+services = ["AWS IoT Greengrass"]
+skills = ["greengrass-edge"]
+outcomes = ["Install the core software and deploy a component"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/greengrass/v2/developerguide/getting-started.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-iot"
+title = "What is AWS IoT?"
+url = "https://docs.aws.amazon.com/iot/latest/developerguide/what-is-aws-iot.html"
+kind = "documentation"
+level = "beginner"
+access = "free"
+services = ["AWS IoT Core"]
+skills = ["iot-concepts"]
+outcomes = ["Describe how devices, topics and rules fit together"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/iot/latest/developerguide/what-is-aws-iot.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-iot-sitewise"
+title = "What is AWS IoT SiteWise?"
+url = "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/what-is-sitewise.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS IoT SiteWise"]
+skills = ["iot-data", "industrial-concepts"]
+outcomes = ["Model equipment and store its measurements"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/what-is-sitewise.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "docs-what-is-aws-iot-twinmaker"
+title = "What is AWS IoT TwinMaker?"
+url = "https://docs.aws.amazon.com/iot-twinmaker/latest/guide/what-is-twinmaker.html"
+kind = "documentation"
+level = "intermediate"
+access = "free"
+services = ["AWS IoT TwinMaker"]
+skills = ["iot-data", "digital-twins"]
+outcomes = ["Explain what a digital twin adds to raw telemetry"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://docs.aws.amazon.com/iot-twinmaker/latest/guide/what-is-twinmaker.html"
+method = "official-page"
+supports = "Title and link. The page opens without signing in. AWS gives no reading time"
+
+[[resource]]
+id = "getting-started-with-aws-iot"
+title = "Getting Started with AWS IoT"
+url = "https://skillbuilder.aws/learn/KU97QVK2RE/getting-started-with-aws-iot/TQTAXWE81D"
+kind = "course"
+level = "beginner"
+minutes = 35
+access = "free"
+services = ["AWS IoT Core", "AWS IoT Greengrass"]
+skills = ["iot-concepts"]
+outcomes = ["Name the hardware and software parts of an IoT system"]
+verified_on = "2026-12-31"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/KU97QVK2RE/getting-started-with-aws-iot/TQTAXWE81D"
+method = "search-index"
+supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "managing-aws-iot-devices-at-scale"
+title = "Managing AWS IoT Devices at Scale"
+url = "https://skillbuilder.aws/search?searchText=managing-aws-iot-devices-at-scale"
+kind = "course"
+level = "intermediate"
+minutes = 210
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS IoT Device Management"]
+skills = ["iot-fleet-security"]
+outcomes = ["Organise, update and watch a large fleet of devices"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=handling-aws-iot-device-data-and-states"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the AWS IoT Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "handling-aws-iot-device-data-and-states"
+title = "Handling AWS IoT Device Data and States"
+url = "https://skillbuilder.aws/search?searchText=handling-aws-iot-device-data-and-states"
+kind = "course"
+level = "intermediate"
+minutes = 120
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS IoT Core"]
+skills = ["iot-data", "iot-core"]
+outcomes = ["Send device readings with publish and subscribe", "Keep a usable state for a device that is offline"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=handling-aws-iot-device-data-and-states"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder search listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the AWS IoT Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
