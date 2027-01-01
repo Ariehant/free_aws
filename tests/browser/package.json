@@ -2,5 +2,5 @@
   "private": true,
   "description": "Browser tests only. The website itself needs no Node.js.",
   "type": "module",
-  "dependencies": { "playwright": "1.63.0" }
+  "dependencies": { "playwright": "1.66.1" }
 }
