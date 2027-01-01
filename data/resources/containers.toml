@@ -42,16 +42,17 @@ title = "Amazon EKS Security"
 url = "https://skillbuilder.aws/learn/S7WEYE588V/amazon-eks-security/5YEKGYTDTF"
 kind = "course"
 level = "intermediate"
-access = "unverified"
+minutes = 60
+access = "free"
 services = ["Amazon EKS"]
 skills = ["eks-operations"]
 outcomes = ["Secure access, workloads and networking in a cluster"]
-verified_on = "2026-12-31"
+verified_on = "2027-01-01"
 
 [[resource.evidence]]
 url = "https://skillbuilder.aws/learn/S7WEYE588V/amazon-eks-security/5YEKGYTDTF"
 method = "search-index"
-supports = "Title and link only"
+supports = "Title, level, duration and free access"
 
 [[resource]]
 id = "aws-fargate-getting-started"
@@ -213,3 +214,22 @@ verified_on = "2027-01-01"
 url = "https://aws.amazon.com/blogs/training-and-certification/new-digital-courses-for-how-to-optimize-ai-compute-and-containers-on-aws/"
 method = "search-index"
 supports = "Title, level, duration and free enrolment, in AWS's announcement"
+
+[[resource]]
+id = "forensic-container-checkpointing-on-amazon-elastic-kubernetes-service-amazon-eks"
+title = "Forensic container checkpointing on Amazon Elastic Kubernetes Service (Amazon EKS)"
+url = "https://skillbuilder.aws/learn/R8UJ3A1A95/forensic-container-checkpointing-on-amazon-elastic-kubernetes-service-amazon-eks/WPSHGHRVBA"
+kind = "course"
+level = "advanced"
+minutes = 45
+access = "free"
+services = ["Amazon EKS", "Amazon ECR"]
+narrow = true
+skills = ["eks-operations", "incident-response"]
+outcomes = ["Save the memory and state of a suspect container before it is removed"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/R8UJ3A1A95/forensic-container-checkpointing-on-amazon-elastic-kubernetes-service-amazon-eks/WPSHGHRVBA"
+method = "search-index"
+supports = "Title, level, duration and free access"

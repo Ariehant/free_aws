@@ -179,3 +179,27 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/D29H5HEJFM/introduction-to-aws-cloudformation/485ZYHEYK2"
 method = "search-index"
 supports = "Title, level, duration and access, from the indexed copy of the page"
+
+[[resource]]
+id = "advanced-testing-practices-using-aws-devops-tools"
+title = "Advanced Testing Practices Using AWS DevOps Tools"
+url = "https://skillbuilder.aws/search?searchText=advanced-testing-practices-using-aws-devops-tools"
+kind = "course"
+level = "advanced"
+minutes = 150
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS CodeBuild", "AWS CodePipeline"]
+skills = ["ci-cd", "progressive-delivery"]
+outcomes = ["Put security, load and scheduled checks into a delivery pipeline"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/5741/advanced-testing-practices-using-aws-devops-tools"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Modernization Ramp-Up Guide (June 2025). Not marked as paid there; the course's own page was not checked"

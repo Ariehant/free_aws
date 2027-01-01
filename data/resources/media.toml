@@ -104,3 +104,95 @@ verified_on = "2027-01-01"
 url = "https://skillbuilder.aws/learn/ZVDKEU7RVW/introduction-to-aws-media-services-by-use-case/ZWRS9USC9H"
 method = "search-index"
 supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "aws-elemental-live-advanced"
+title = "AWS Elemental Live - Advanced"
+url = "https://skillbuilder.aws/learn/ZXMJX6G1H3/aws-elemental-live--advanced/ZGSY777JQJ"
+kind = "course"
+level = "intermediate"
+minutes = 120
+access = "free"
+services = ["AWS Elemental Live"]
+narrow = true
+skills = ["live-streaming", "media-architecture"]
+outcomes = ["Add captions, audio tracks, ad breaks and content protection to a live channel", "Keep a live channel on air when an input fails"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/ZXMJX6G1H3/aws-elemental-live--advanced/ZGSY777JQJ"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "create-streaming-video-with-captions-subtitles-and-audio-tracks-using-aws-ai-ser"
+title = "Create Streaming Video with Captions, Subtitles, and Audio Tracks using AWS AI Services"
+url = "https://skillbuilder.aws/search?searchText=create-streaming-video-with-captions-subtitles-and-audio-tracks-using-aws-ai-services"
+kind = "course"
+level = "intermediate"
+minutes = 30
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Transcribe", "Amazon Translate", "Amazon Polly"]
+skills = ["video-on-demand", "speech-language-ai"]
+outcomes = ["Generate captions, translated subtitles and dubbed audio for a video"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/courses/484/create-streaming-video-with-captions-subtitles-and-audio-tracks-using-aws-ai-services"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Media Services Ramp-Up Guide (September 2023). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "aws-elemental-live-conductor"
+title = "AWS Elemental Live - Conductor"
+url = "https://skillbuilder.aws/search?searchText=aws-elemental-live-conductor"
+kind = "course"
+level = "intermediate"
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Elemental Live"]
+narrow = true
+skills = ["live-streaming", "media-architecture"]
+outcomes = ["Control several live encoders from one place"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-elemental-live-advanced"
+method = "search-index"
+supports = "Title, in a Skill Builder listing. The level is from the guide"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Media Services Ramp-Up Guide (September 2023). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "aws-elemental-statmux"
+title = "AWS Elemental Statmux"
+url = "https://skillbuilder.aws/search?searchText=aws-elemental-statmux"
+kind = "course"
+level = "beginner"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Elemental Statmux"]
+narrow = true
+skills = ["live-streaming"]
+outcomes = ["Explain how several channels share one fixed-size broadcast link"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-elemental-live-advanced"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Media Services Ramp-Up Guide (September 2023). Not marked as paid there; the course's own page was not checked. The guide calls it intermediate"

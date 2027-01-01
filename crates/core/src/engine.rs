@@ -435,6 +435,11 @@ impl<'a> Builder<'a> {
             (Purpose::Certification, Kind::Course | Kind::LearningPlan) => 6,
             _ => 0,
         };
+        // One product or case should not stand in for a whole skill when
+        // something broader fits.
+        if r.narrow {
+            s -= 45;
+        }
         // A plan that earns a badge should be the way its skills are learned.
         if self.finishes_goal(&r.id) {
             s += 200;
@@ -518,6 +523,9 @@ impl<'a> Builder<'a> {
                     "Nothing at this step's level fits your settings."
                 }
             ));
+        }
+        if r.narrow {
+            out.push("Covers one product or case within this skill.".into());
         }
         if r.own_account {
             out.push("Uses your own AWS account, so cloud charges are possible.".into());

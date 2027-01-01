@@ -257,3 +257,119 @@ supports = "Title, link, level and duration, in the Salesforce on AWS Ramp-Up Gu
 url = "https://aws.amazon.com/training/faqs/"
 method = "search-index"
 supports = "Access: AWS states that self-paced digital courses on Skill Builder are free. This course's own page was not checked"
+
+[[resource]]
+id = "amazon-connect-implementing-chat-in-connect"
+title = "Amazon Connect: Implementing Chat in Connect"
+url = "https://skillbuilder.aws/learn/2MBV96P641/amazon-connect-implementing-chat-in-connect/BY6E9DTUYA"
+kind = "course"
+level = "intermediate"
+minutes = 60
+access = "free"
+services = ["Amazon Connect"]
+skills = ["connect-flows"]
+outcomes = ["Add live chat to a contact centre and route it to the right person"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-connect-creating-and-managing-amazon-connect-instances"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title and link, in the Amazon Connect Ramp-Up Guide (December 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-connect-implementing-task-on-connect"
+title = "Amazon Connect: Implementing Task on Connect"
+url = "https://skillbuilder.aws/learn/N2RP825A6M/amazon-connect-implementing-task-on-connect/QX99FKK5FK"
+kind = "course"
+level = "intermediate"
+access = "free"
+services = ["Amazon Connect"]
+skills = ["connect-flows", "connect-analytics"]
+outcomes = ["Create, route and report on follow-up work that is not a call or chat"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=introduction-to-amazon-connect-and-the-connect-control-panel-ccp"
+method = "search-index"
+supports = "Title and level, in a Skill Builder listing. The length shown there could not be matched to this course"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title and link, in the Amazon Connect Ramp-Up Guide (December 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-connect-troubleshooting"
+title = "Amazon Connect - Troubleshooting"
+url = "https://skillbuilder.aws/search?searchText=amazon-connect-troubleshooting"
+kind = "course"
+level = "intermediate"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Connect"]
+skills = ["connect-analytics", "connect-flows"]
+outcomes = ["Collect what is needed to solve a fault or hand it to AWS Support"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=troubleshooting-amazon-connect"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Amazon Connect Ramp-Up Guide (December 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-connect-troubleshooting-with-amazon-cloudwatch"
+title = "Amazon Connect - Troubleshooting with Amazon CloudWatch"
+url = "https://skillbuilder.aws/learn/GR8VYKNZMF/amazon-connect--troubleshooting-with-amazon-cloudwatch/WRA3UKYCZC"
+kind = "course"
+level = "advanced"
+minutes = 60
+access = "unverified"
+services = ["Amazon Connect", "Amazon CloudWatch"]
+skills = ["connect-analytics", "observability"]
+outcomes = ["Watch a contact centre with logs, dashboards and alarms"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=troubleshooting-amazon-connect"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing. It includes labs and its access is not shown"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Link, in the Amazon Connect Ramp-Up Guide (December 2025)"
+
+[[resource]]
+id = "amazon-connect-communications-specialist-learning-badge-plan"
+title = "Amazon Connect Communications Specialist Learning & Badge Plan"
+url = "https://skillbuilder.aws/learning-plan/KBRBGTSDJV/amazon-connect-communications-specialist-learning--badge-plan/8TNBGE9R6R"
+kind = "learning-plan"
+level = "intermediate"
+minutes = 1080
+access = "free"
+awards = "badge"
+services = ["Amazon Connect"]
+skills = ["connect-flows", "connect-basics"]
+outcomes = ["Set up and run the channels of a contact centre", "Prepare for the badge assessment"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-connect-developer-learning-badge-plan"
+method = "search-index"
+supports = "Title, and the pass mark of its badge assessment, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, link, level and duration, in the Amazon Connect Ramp-Up Guide (December 2025). Not marked as paid there; the plan's own page was not checked"

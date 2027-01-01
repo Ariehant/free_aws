@@ -240,3 +240,312 @@ supports = "Title, level and duration, in a Skill Builder search listing"
 url = "https://aws.amazon.com/training/ramp-up-guides/"
 method = "official-listing"
 supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "auditing-amazon-simple-storage-service-amazon-s3-security"
+title = "Auditing Amazon Simple Storage Service (Amazon S3) Security"
+url = "https://skillbuilder.aws/learn/531665225Z/auditing-amazon-simple-storage-service-amazon-s3-security/GSTPMRKYV1"
+kind = "course"
+level = "intermediate"
+minutes = 60
+access = "free"
+status_note = "The page copy we checked is from early 2025, so confirm the course is still offered."
+services = ["Amazon S3", "AWS CloudTrail", "AWS Config"]
+narrow = true
+skills = ["s3-lifecycle-security", "audit-config"]
+outcomes = ["Find out who reached stored data and how", "Spot buckets that are shared more widely than intended"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/531665225Z/auditing-amazon-simple-storage-service-amazon-s3-security/GSTPMRKYV1"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "aws-storage-gateway-deep-dive-volume-gateway"
+title = "AWS Storage Gateway Deep Dive: Volume Gateway"
+url = "https://skillbuilder.aws/search?searchText=aws-storage-gateway-deep-dive-volume-gateway"
+kind = "course"
+level = "advanced"
+minutes = 75
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Storage Gateway"]
+narrow = true
+skills = ["storage-architecture", "block-file-storage"]
+outcomes = ["Give on-premises servers block storage backed by the cloud"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-storage-gateway-primer-file-gateway"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Architect Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "aws-storage-gateway-deep-dive-amazon-s3-file-gateway"
+title = "AWS Storage Gateway Deep Dive: Amazon S3 File Gateway"
+url = "https://skillbuilder.aws/search?searchText=aws-storage-gateway-deep-dive-amazon-s3-file-gateway"
+kind = "course"
+level = "advanced"
+minutes = 65
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Storage Gateway", "Amazon S3"]
+narrow = true
+skills = ["storage-architecture", "block-file-storage"]
+outcomes = ["Connect on-premises file shares to object storage"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-storage-gateway-primer-file-gateway"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Architect Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "aws-storage-gateway-deep-dive-tape-gateway"
+title = "AWS Storage Gateway Deep Dive: Tape Gateway"
+url = "https://skillbuilder.aws/search?searchText=aws-storage-gateway-deep-dive-tape-gateway"
+kind = "course"
+level = "advanced"
+minutes = 75
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Storage Gateway"]
+narrow = true
+skills = ["backup-recovery", "storage-architecture"]
+outcomes = ["Replace physical backup tapes without changing the backup software"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-storage-gateway-primer-file-gateway"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "securing-and-protecting-your-data-in-amazon-simple-storage-service-amazon-s3"
+title = "Securing and Protecting Your Data in Amazon Simple Storage Service (Amazon S3)"
+url = "https://skillbuilder.aws/search?searchText=securing-and-protecting-your-data-in-amazon-simple-storage-service-amazon-s3"
+kind = "course"
+level = "advanced"
+minutes = 100
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon S3"]
+skills = ["s3-lifecycle-security"]
+outcomes = ["Combine access rules, encryption and versioning to protect stored data"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/external/view/elearning/4892/securing-and-protecting-your-data-in-amazon-simple-storage-service-amazon-s3"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Architect Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "managing-amazon-simple-storage-service-amazon-s3"
+title = "Managing Amazon Simple Storage Service (Amazon S3)"
+url = "https://skillbuilder.aws/search?searchText=managing-amazon-simple-storage-service-amazon-s3"
+kind = "course"
+level = "advanced"
+minutes = 90
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon S3"]
+skills = ["storage-architecture", "s3-lifecycle-security"]
+outcomes = ["Watch activity and growth across many buckets", "Automate routine changes to large numbers of objects"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=managing-amazon-simple-storage-service-amazon-s3"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-simple-storage-service-amazon-s3-cost-optimization"
+title = "Amazon Simple Storage Service (Amazon S3) Cost Optimization"
+url = "https://skillbuilder.aws/search?searchText=amazon-simple-storage-service-amazon-s3-cost-optimization"
+kind = "course"
+level = "advanced"
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon S3"]
+skills = ["storage-architecture", "cost-optimization"]
+outcomes = ["Find what drives a storage bill and forecast the next one"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=getting-started-with-amazon-simple-storage-service-amazon-s3"
+method = "search-index"
+supports = "Title and level, in a Skill Builder listing. The length is left out because the listing and the guide disagree"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Architect Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "deep-dive-managing-and-monitoring-amazon-elastic-block-store-amazon-ebs"
+title = "Deep Dive: Managing and Monitoring Amazon Elastic Block Store (Amazon EBS)"
+url = "https://skillbuilder.aws/search?searchText=deep-dive-managing-and-monitoring-amazon-elastic-block-store-amazon-ebs"
+kind = "course"
+level = "advanced"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon EBS"]
+skills = ["block-file-storage", "storage-architecture"]
+outcomes = ["Back up, restore, encrypt and watch volumes in daily use"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=deep-dive-amazon-elastic-block-store-amazon-ebs"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "deep-dive-amazon-elastic-block-store-amazon-ebs-performance-optimization"
+title = "Deep Dive: Amazon Elastic Block Store (Amazon EBS) Performance Optimization"
+url = "https://skillbuilder.aws/search?searchText=deep-dive-amazon-elastic-block-store-amazon-ebs-performance-optimization"
+kind = "course"
+level = "advanced"
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon EBS"]
+skills = ["storage-architecture", "block-file-storage"]
+outcomes = ["Work out the speed a volume can reach and find what is limiting it"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=deep-dive-amazon-elastic-block-store-amazon-ebs"
+method = "search-index"
+supports = "Title and level, in a Skill Builder listing. The length is left out because the listing and the guide disagree"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-fsx-for-netapp-ontap-primer"
+title = "Amazon FSx for NetApp ONTAP Primer"
+url = "https://skillbuilder.aws/search?searchText=amazon-fsx-for-netapp-ontap-primer"
+kind = "course"
+level = "intermediate"
+minutes = 75
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon FSx for NetApp ONTAP"]
+narrow = true
+skills = ["block-file-storage"]
+outcomes = ["Say when NetApp features are worth having in the cloud", "Create and manage a file system"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-fsx-for-netapp-ontap-primer"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-elastic-file-system-amazon-efs-primer"
+title = "Amazon Elastic File System (Amazon EFS) Primer"
+url = "https://skillbuilder.aws/search?searchText=amazon-elastic-file-system-amazon-efs-primer"
+kind = "course"
+level = "intermediate"
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon EFS"]
+skills = ["block-file-storage"]
+outcomes = ["Share one file system between many servers"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-rds-service-primer"
+method = "search-index"
+supports = "Title and level, in a Skill Builder listing. The length is left out because the listing and the guide disagree"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-simple-storage-service-s3-storage-classes-deep-dive"
+title = "Amazon Simple Storage Service (S3) Storage Classes Deep Dive"
+url = "https://skillbuilder.aws/search?searchText=amazon-simple-storage-service-amazon-s3-storage-classes-deep-dive"
+kind = "course"
+level = "intermediate"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon S3"]
+skills = ["s3-lifecycle-security", "cost-optimization"]
+outcomes = ["Match how often data is read to the cheapest suitable storage class"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=aws-storage-gateway-deep-dive-volume-gateway"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "amazon-elastic-block-store-amazon-ebs-primer"
+title = "Amazon Elastic Block Store (Amazon EBS) Primer"
+url = "https://skillbuilder.aws/search?searchText=amazon-elastic-block-store-amazon-ebs-primer"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon EBS"]
+skills = ["block-file-storage"]
+outcomes = ["Choose a volume type and attach it to a server", "Back up a volume with snapshots"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=introduction-to-amazon-elastic-block-store-amazon-ebs"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Architect Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"

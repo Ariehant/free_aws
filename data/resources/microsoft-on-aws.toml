@@ -186,3 +186,28 @@ verified_on = "2027-01-01"
 url = "https://skillbuilder.aws/search?searchText=aws-organizations-getting-started"
 method = "search-index"
 supports = "Title, level and free access, in a Skill Builder search listing. Duration was unclear"
+
+[[resource]]
+id = "amazon-fsx-for-windows-file-server-primer"
+title = "Amazon FSx for Windows File Server Primer"
+url = "https://skillbuilder.aws/search?searchText=amazon-fsx-for-windows-file-server-primer"
+kind = "course"
+level = "intermediate"
+minutes = 60
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon FSx for Windows File Server"]
+narrow = true
+skills = ["windows-workloads", "block-file-storage"]
+outcomes = ["Give Windows applications a managed shared drive"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-fsx-for-lustre-primer"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Storage Ramp-Up Guide (May 2024). Not marked as paid there; the course's own page was not checked"

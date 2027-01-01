@@ -88,3 +88,23 @@ verified_on = "2027-01-01"
 url = "https://skillbuilder.aws/learn/Q1BNHJ7SAJ/amazon-braket-quantum-application-development/T78HDSZYDD"
 method = "search-index"
 supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "amazon-braket-knowledge-badge-assessment"
+title = "Amazon Braket Knowledge Badge Assessment"
+url = "https://skillbuilder.aws/search?searchText=amazon-braket-badge-knowledge-badge-readiness-path"
+kind = "assessment"
+level = "intermediate"
+minutes = 90
+access = "unverified"
+awards = "badge"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon Braket"]
+skills = ["braket-basics", "quantum-hybrid"]
+outcomes = ["Show quantum computing knowledge with a score of 80% or more"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=amazon-braket-badge-knowledge-badge-readiness-path"
+method = "search-index"
+supports = "Title, level, duration and pass mark, in a Skill Builder listing. Access is not shown"

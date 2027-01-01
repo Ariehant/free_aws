@@ -42,6 +42,7 @@ Rules reviewers enforce:
 - If a duration is unknown, leave `minutes` out. Never estimate it.
 - If access is unclear, use `access = "unverified"`. The engine will not treat it as free.
 - When sources disagree, use the resource's own page and record the disagreement in the evidence.
+- If a resource covers one product or one case within its skills, set `narrow = true`. Paths then prefer something broader and offer this as an alternative.
 - Do not mark a subject as fully indexed. The coverage report works that out, and only against a published AWS count.
 
 ## Why this catalog is not a crawl
@@ -58,7 +59,7 @@ Records are found in three ways instead:
 
 Some courses appear only in a Ramp-Up Guide. They are recorded as free when the guide does not mark them as paid **and** AWS's training FAQ says self-paced digital courses are free. The evidence on each such record says that its own page was not checked.
 
-AWS retires courses without updating its guides, so a guide alone is not enough for a new record: the search index must also show the course in the current catalog.
+AWS retires courses without updating its guides, so a guide alone is not enough for a new record: the search index must also show the course in the current catalog. Search for one exact title at a time. [GUIDE_TITLES.md](GUIDE_TITLES.md) lists the titles already checked and not added.
 
 AWS's training blog announces new courses. Read it through the search index or in a browser, like the rest of `aws.amazon.com`. Do not download it with a script: the same terms apply.
 

@@ -111,3 +111,21 @@ verified_on = "2027-01-01"
 url = "https://explore.skillbuilder.aws/learn/course/422/game-server-hosting-on-aws"
 method = "search-index"
 supports = "Title, level and duration, on the course's old address. Access is not shown"
+
+[[resource]]
+id = "aws-for-games-learning-plan-databases"
+title = "AWS for Games Learning Plan: Databases"
+url = "https://skillbuilder.aws/search?searchText=aws-for-games-learning-plan-databases"
+kind = "learning-plan"
+level = "intermediate"
+minutes = 1225
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["game-backend", "database-choice"]
+outcomes = ["Choose a database for player, session and leaderboard data"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/search?searchText=database-learning-plan-aws-relational-database-services"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing. Access is not shown"

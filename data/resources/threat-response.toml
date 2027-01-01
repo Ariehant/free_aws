@@ -324,3 +324,68 @@ supports = "Title, level and duration, on the course's old address"
 url = "https://aws.amazon.com/training/ramp-up-guides/"
 method = "official-listing"
 supports = "Title, in the Security Ramp-Up Guide (July 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "aws-security-best-practices-monitoring-and-alerting"
+title = "AWS Security Best Practices: Monitoring and Alerting"
+url = "https://skillbuilder.aws/learn/S8ZA3HS5C9/aws-security-best-practices-monitoring-and-alerting/RUKNSXH4C5"
+kind = "course"
+level = "intermediate"
+minutes = 120
+access = "free"
+services = ["Amazon CloudWatch", "AWS CloudTrail"]
+skills = ["threat-detection", "monitoring-basics"]
+outcomes = ["Decide which network, user and API activity to log", "Turn logs into alerts somebody will act on"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/S8ZA3HS5C9/aws-security-best-practices-monitoring-and-alerting/RUKNSXH4C5"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "aws-security-incident-response-compromised-iam-credentials-use-case"
+title = "AWS Security Incident Response - Compromised IAM Credentials Use Case"
+url = "https://skillbuilder.aws/search?searchText=aws-security-incident-response-compromised-iam-credentials-use-case"
+kind = "course"
+level = "intermediate"
+minutes = 40
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS IAM", "AWS CloudTrail"]
+narrow = true
+skills = ["incident-response"]
+outcomes = ["Investigate and contain stolen access keys, step by step"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/17875/aws-security-incident-response-overview"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Security Ramp-Up Guide (July 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "threat-modeling-for-builders-workshop"
+title = "Threat Modeling for Builders Workshop"
+url = "https://skillbuilder.aws/search?searchText=threat-modeling-the-right-way-for-builders-workshop"
+kind = "course"
+level = "beginner"
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["security-architecture"]
+outcomes = ["Ask what could go wrong with a design and decide what to do about it"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/courses/13274/threat-modeling-the-right-way-for-builders-workshop"
+method = "search-index"
+supports = "Title and level, in a Skill Builder listing. The length is left out because the listing and the guide disagree"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Security Ramp-Up Guide (July 2024). Not marked as paid there; the course's own page was not checked. The guide calls it intermediate and uses a slightly longer title"

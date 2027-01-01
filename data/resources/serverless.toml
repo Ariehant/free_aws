@@ -238,3 +238,112 @@ verified_on = "2026-12-31"
 url = "https://skillbuilder.aws/learn/4WRYWST71V/official-practice-question-set-aws-certified-developerassociate-dvac03--english/2KZERPHP4Y"
 method = "search-index"
 supports = "Title, question count and free access"
+
+[[resource]]
+id = "observability-for-aws-step-functions"
+title = "Observability for AWS Step Functions"
+url = "https://skillbuilder.aws/learn/DUSC99149P/observability-for-aws-step-functions/BJYVETCN1C"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "free"
+services = ["AWS Step Functions"]
+narrow = true
+skills = ["step-functions", "serverless-production"]
+outcomes = ["Follow one run of a workflow and find the step that failed"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://skillbuilder.aws/learn/DUSC99149P/observability-for-aws-step-functions/BJYVETCN1C"
+method = "search-index"
+supports = "Title, level, duration and free access"
+
+[[resource]]
+id = "building-event-driven-applications-with-amazon-eventbridge"
+title = "Building Event-Driven Applications With Amazon EventBridge"
+url = "https://skillbuilder.aws/search?searchText=building-event-driven-applications-with-amazon-eventbridge"
+kind = "course"
+level = "intermediate"
+minutes = 120
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["Amazon EventBridge"]
+skills = ["event-driven"]
+outcomes = ["Connect services with events so that each can change on its own"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/external/view/elearning/119/amazon-eventbridge-overview-and-integration-with-saas-applications"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Modernization Ramp-Up Guide (June 2025). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "scaling-serverless-architectures"
+title = "Scaling Serverless Architectures"
+url = "https://skillbuilder.aws/search?searchText=scaling-serverless-architectures"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS Lambda"]
+skills = ["serverless-production"]
+outcomes = ["Shorten function start times and test a serverless design under load"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/70/architecting-serverless-solutions"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Architect Ramp-Up Guide (October 2024). Not marked as paid there; the course's own page was not checked"
+
+[[resource]]
+id = "deploying-serverless-applications"
+title = "Deploying Serverless Applications"
+url = "https://skillbuilder.aws/search?searchText=deploying-serverless-applications"
+kind = "course"
+level = "intermediate"
+minutes = 90
+access = "free"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+services = ["AWS SAM", "AWS Lambda"]
+skills = ["serverless-production", "ci-cd"]
+outcomes = ["Release a serverless application through an automated pipeline"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/external/view/elearning/12836/deploying-serverless-applications"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing"
+
+[[resource.evidence]]
+url = "https://aws.amazon.com/training/ramp-up-guides/"
+method = "official-listing"
+supports = "Title, in the Modernization Ramp-Up Guide (June 2025). Not marked as paid there; the course's own page was not checked. The guide gives a shorter length"
+
+[[resource]]
+id = "aws-solutions-architect-designing-a-serverless-architecture-with-event-driven-mi"
+title = "AWS Solutions Architect - Designing a Serverless Architecture with Event-Driven Microservices"
+url = "https://skillbuilder.aws/search?searchText=aws-solutions-architect-designing-a-serverless-architecture-with-event-driven-microservices"
+kind = "course"
+level = "intermediate"
+minutes = 360
+access = "unverified"
+status_note = "The link opens a Skill Builder search for this title, because we could not confirm the course's own address."
+skills = ["event-driven", "complex-design"]
+outcomes = ["Split an application into services that react to events"]
+verified_on = "2027-01-01"
+
+[[resource.evidence]]
+url = "https://explore.skillbuilder.aws/learn/course/70/architecting-serverless-solutions"
+method = "search-index"
+supports = "Title, level and duration, in a Skill Builder listing. Access is not shown"

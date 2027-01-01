@@ -1,7 +1,7 @@
 //! Learner scenarios run against the real catalog in `data/`.
 
 use pathway_core::engine::*;
-use pathway_core::model::{Access, Catalog, GoalKind, Level, Project, Status};
+use pathway_core::model::{Access, Catalog, GoalKind, Kind, Level, Project, Status};
 use std::collections::BTreeSet;
 use std::path::Path;
 
@@ -368,4 +368,44 @@ fn a_broad_field_means_all_of_its_parts() {
     // Two parts of one broad field are not a mixed project.
     assert!(!c.mixes_fields(&ids(&["iam-policies", "data-protection"])));
     assert!(c.mixes_fields(&ids(&["iam-policies", "rag"])));
+}
+
+/// A course about one product may fill a step only when nothing broader at the
+/// step's own level, and free, teaches the skill.
+#[test]
+fn a_narrow_course_never_replaces_a_broad_one() {
+    let c = catalog();
+    for d in &c.domains {
+        let p = run(
+            &c,
+            &Request {
+                skills: c.domain_targets(&d.id, Level::Advanced),
+                minutes_per_week: 300,
+                ..Request::default()
+            },
+        );
+        for s in p.steps.iter().filter(|s| s.kind == StepKind::Learn) {
+            let Some(r) = c.resources.get(&s.item).filter(|r| r.narrow) else {
+                continue;
+            };
+            for skill in &s.skills {
+                let level = c.skills[skill].level;
+                let broad = c.resources.values().find(|b| {
+                    !b.narrow
+                        && b.status == Status::Active
+                        && b.access == Access::Free
+                        && b.kind != Kind::Assessment
+                        && b.level == level
+                        && b.skills.first() == Some(skill)
+                });
+                assert!(
+                    broad.is_none(),
+                    "{}: {} teaches {skill} although {} is broader",
+                    d.id,
+                    r.id,
+                    broad.unwrap().id
+                );
+            }
+        }
+    }
 }
